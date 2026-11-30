@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="700" height="316" viewBox="0 0 700 316" font-family="-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" role="img" aria-labelledby="skt skd" xmlns="http://www.w3.org/2000/svg">
+<title id="skt">スキンズの18ホールの例</title>
+<desc id="skd">4人で18ホールを回った例。同点のホールはスキンが次に持ち越され、単独で勝ったホールでまとめて獲得する。最後の4ホールは同点が続き、持ち越した4ホール分は消える。</desc>
+<rect width="700" height="316" fill="#ffffff"/>
+<text x="28" y="28" font-size="16" font-weight="700" fill="#1c1c1e">4人・18ホール。同点は次へ持ち越し（上限なし）</text>
+<rect x="28" y="46" width="68" height="104" rx="8" fill="#eef1f5"/>
+<text x="62.0" y="70" text-anchor="middle" font-size="16" fill="#6e6e73">1H</text>
+<text x="62.0" y="112" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="62.0" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="100" y="46" width="68" height="104" rx="8" fill="#1479d2"/>
+<text x="134.0" y="70" text-anchor="middle" font-size="16" fill="#ffffff">2H</text>
+<text x="134.0" y="112" text-anchor="middle" font-size="30" font-weight="800" fill="#ffffff">A</text>
+<text x="134.0" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">×2</text>
+<rect x="172" y="46" width="68" height="104" rx="8" fill="#eef1f5"/>
+<text x="206.0" y="70" text-anchor="middle" font-size="16" fill="#6e6e73">3H</text>
+<text x="206.0" y="112" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="206.0" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="244" y="46" width="68" height="104" rx="8" fill="#eef1f5"/>
+<text x="278.0" y="70" text-anchor="middle" font-size="16" fill="#6e6e73">4H</text>
+<text x="278.0" y="112" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="278.0" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="316" y="46" width="68" height="104" rx="8" fill="#eef1f5"/>
+<text x="350.0" y="70" text-anchor="middle" font-size="16" fill="#6e6e73">5H</text>
+<text x="350.0" y="112" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="350.0" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="388" y="46" width="68" height="104" rx="8" fill="#1479d2"/>
+<text x="422.0" y="70" text-anchor="middle" font-size="16" fill="#ffffff">6H</text>
+<text x="422.0" y="112" text-anchor="middle" font-size="30" font-weight="800" fill="#ffffff">A</text>
+<text x="422.0" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">×4</text>
+<rect x="460" y="46" width="68" height="104" rx="8" fill="#eef1f5"/>
+<text x="494.0" y="70" text-anchor="middle" font-size="16" fill="#6e6e73">7H</text>
+<text x="494.0" y="112" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="494.0" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="532" y="46" width="68" height="104" rx="8" fill="#1479d2"/>
+<text x="566.0" y="70" text-anchor="middle" font-size="16" fill="#ffffff">8H</text>
+<text x="566.0" y="112" text-anchor="middle" font-size="30" font-weight="800" fill="#ffffff">A</text>
+<text x="566.0" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">×2</text>
+<rect x="604" y="46" width="68" height="104" rx="8" fill="#eef1f5"/>
+<text x="638.0" y="70" text-anchor="middle" font-size="16" fill="#6e6e73">9H</text>
+<text x="638.0" y="112" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="638.0" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="28" y="164" width="68" height="104" rx="8" fill="#eef1f5"/>
+<text x="62.0" y="188" text-anchor="middle" font-size="16" fill="#6e6e73">10H</text>
+<text x="62.0" y="230" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="62.0" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="100" y="164" width="68" height="104" rx="8" fill="#eef1f5"/>
+<text x="134.0" y="188" text-anchor="middle" font-size="16" fill="#6e6e73">11H</text>
+<text x="134.0" y="230" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="134.0" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="172" y="164" width="68" height="104" rx="8" fill="#1479d2"/>
+<text x="206.0" y="188" text-anchor="middle" font-size="16" fill="#ffffff">12H</text>
+<text x="206.0" y="230" text-anchor="middle" font-size="30" font-weight="800" fill="#ffffff">A</text>
+<text x="206.0" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">×4</text>
+<rect x="244" y="164" width="68" height="104" rx="8" fill="#eef1f5"/>
+<text x="278.0" y="188" text-anchor="middle" font-size="16" fill="#6e6e73">13H</text>
+<text x="278.0" y="230" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="278.0" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="316" y="164" width="68" height="104" rx="8" fill="#1479d2"/>
+<text x="350.0" y="188" text-anchor="middle" font-size="16" fill="#ffffff">14H</text>
+<text x="350.0" y="230" text-anchor="middle" font-size="30" font-weight="800" fill="#ffffff">B</text>
+<text x="350.0" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">×2</text>
+<rect x="388" y="164" width="68" height="104" rx="8" fill="#fdeee3"/>
+<text x="422.0" y="188" text-anchor="middle" font-size="16" fill="#6e6e73">15H</text>
+<text x="422.0" y="230" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="422.0" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="460" y="164" width="68" height="104" rx="8" fill="#fdeee3"/>
+<text x="494.0" y="188" text-anchor="middle" font-size="16" fill="#6e6e73">16H</text>
+<text x="494.0" y="230" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="494.0" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="532" y="164" width="68" height="104" rx="8" fill="#fdeee3"/>
+<text x="566.0" y="188" text-anchor="middle" font-size="16" fill="#6e6e73">17H</text>
+<text x="566.0" y="230" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="566.0" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<rect x="604" y="164" width="68" height="104" rx="8" fill="#fdeee3"/>
+<text x="638.0" y="188" text-anchor="middle" font-size="16" fill="#6e6e73">18H</text>
+<text x="638.0" y="230" text-anchor="middle" font-size="30" font-weight="800" fill="#6e6e73">–</text>
+<text x="638.0" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#6e6e73">持越</text>
+<path d="M388 270 V280 H672 V270" fill="none" stroke="#d9772b" stroke-width="2.5"/>
+<text x="530.0" y="302" text-anchor="middle" font-size="16" font-weight="700" fill="#b25a14">同点が4ホール続いて、4ホール分が消える</text>
+<text x="28" y="302" font-size="16" fill="#1c1c1e">A 12スキン ／ B 2スキン</text>
+</svg>

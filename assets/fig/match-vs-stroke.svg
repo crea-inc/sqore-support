@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="700" height="310" viewBox="0 0 700 310" font-family="-apple-system,'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" role="img" aria-labelledby="mst msd" xmlns="http://www.w3.org/2000/svg">
+<title id="mst">マッチプレーとストロークプレーで逆の結果になる例</title>
+<desc id="msd">同じ18ホールのスコアで、Bが全ホールでリードしたままマッチプレーは1アップでBの勝ち。合計打数はAが87打、Bが91打でストロークプレーはAの勝ち。</desc>
+<rect width="700" height="310" fill="#ffffff"/>
+<text x="28" y="28" font-size="16" font-weight="700" fill="#1c1c1e">同じ18ホールで比べる。棒はBのリード（アップ数）</text>
+<line x1="40" y1="126" x2="680" y2="126" stroke="#9aa3ad" stroke-width="1.5"/>
+<text x="34" y="131" text-anchor="end" font-size="15" fill="#6e6e73">0</text>
+<rect x="62" y="102" width="26" height="24" rx="3" fill="#1479d2"/>
+<text x="75.0" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">1</text>
+<text x="75.0" y="148" text-anchor="middle" font-size="15" fill="#6e6e73">1H</text>
+<rect x="96" y="78" width="26" height="48" rx="3" fill="#1479d2"/>
+<text x="109.0" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">2</text>
+<rect x="130" y="102" width="26" height="24" rx="3" fill="#1479d2"/>
+<text x="143.0" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">1</text>
+<text x="143.0" y="148" text-anchor="middle" font-size="15" fill="#6e6e73">3H</text>
+<rect x="164" y="78" width="26" height="48" rx="3" fill="#1479d2"/>
+<text x="177.0" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">2</text>
+<rect x="198" y="54" width="26" height="72" rx="3" fill="#1479d2"/>
+<text x="211.0" y="49" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">3</text>
+<rect x="232" y="78" width="26" height="48" rx="3" fill="#1479d2"/>
+<text x="245.0" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">2</text>
+<text x="245.0" y="148" text-anchor="middle" font-size="15" fill="#6e6e73">6H</text>
+<rect x="266" y="78" width="26" height="48" rx="3" fill="#1479d2"/>
+<text x="279.0" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">2</text>
+<rect x="300" y="78" width="26" height="48" rx="3" fill="#1479d2"/>
+<text x="313.0" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">2</text>
+<rect x="334" y="54" width="26" height="72" rx="3" fill="#1479d2"/>
+<text x="347.0" y="49" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">3</text>
+<text x="347.0" y="148" text-anchor="middle" font-size="15" fill="#6e6e73">9H</text>
+<rect x="368" y="78" width="26" height="48" rx="3" fill="#1479d2"/>
+<text x="381.0" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">2</text>
+<rect x="402" y="54" width="26" height="72" rx="3" fill="#1479d2"/>
+<text x="415.0" y="49" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">3</text>
+<rect x="436" y="78" width="26" height="48" rx="3" fill="#1479d2"/>
+<text x="449.0" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">2</text>
+<text x="449.0" y="148" text-anchor="middle" font-size="15" fill="#6e6e73">12H</text>
+<rect x="470" y="54" width="26" height="72" rx="3" fill="#1479d2"/>
+<text x="483.0" y="49" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">3</text>
+<rect x="504" y="78" width="26" height="48" rx="3" fill="#1479d2"/>
+<text x="517.0" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">2</text>
+<rect x="538" y="78" width="26" height="48" rx="3" fill="#1479d2"/>
+<text x="551.0" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">2</text>
+<text x="551.0" y="148" text-anchor="middle" font-size="15" fill="#6e6e73">15H</text>
+<rect x="572" y="102" width="26" height="24" rx="3" fill="#1479d2"/>
+<text x="585.0" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">1</text>
+<rect x="606" y="102" width="26" height="24" rx="3" fill="#1479d2"/>
+<text x="619.0" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">1</text>
+<rect x="640" y="102" width="26" height="24" rx="3" fill="#1479d2"/>
+<text x="653.0" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5cab">1</text>
+<text x="653.0" y="148" text-anchor="middle" font-size="15" fill="#6e6e73">18H</text>
+<rect x="28" y="178" width="330" height="112" rx="10" fill="#eaf3fb"/>
+<text x="44" y="206" font-size="16" font-weight="700" fill="#1c1c1e">マッチプレー</text>
+<text x="44" y="238" font-size="15" fill="#1c1c1e">取ったホール A 6 ／ B 7（引き分け 5）</text>
+<text x="44" y="272" font-size="22" font-weight="800" fill="#0b5cab">Bの勝ち（1アップ）</text>
+<rect x="372" y="178" width="300" height="112" rx="10" fill="#eaf3fb"/>
+<text x="388" y="206" font-size="16" font-weight="700" fill="#1c1c1e">ストロークプレー</text>
+<text x="388" y="238" font-size="15" fill="#1c1c1e">合計打数 A 87 ／ B 91</text>
+<text x="388" y="272" font-size="22" font-weight="800" fill="#0b5cab">Aの勝ち（4打差）</text>
+</svg>
