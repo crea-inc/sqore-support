@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2596e0">
+<title>ゴルフ場制覇マップ｜行ったゴルフ場を47都道府県の地図で記録するアプリ SQORE</title>
+<meta name="description" content="行ったゴルフ場を47都道府県の地図にするSQOREの「制覇マップ」。行った県が青く塗られ、県ごとの制覇率・行った都道府県の数・国内で行ったゴルフ場数が出ます。ほかのアプリの履歴のスクショからも追加でき無料。iPhone・Android対応。">
+<link rel="canonical" href="https://sqore-golf.com/app/course-conquest/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SQORE">
+<meta property="og:title" content="ゴルフ場制覇マップ｜行ったゴルフ場を47都道府県の地図で記録">
+<meta property="og:description" content="行った県が青く塗られ、県ごとの制覇率が出ます。ほかのゴルフアプリの履歴のスクショからも追加できます。無料・iPhone／Android。">
+<meta property="og:url" content="https://sqore-golf.com/app/course-conquest/">
+<meta property="og:image" content="https://sqore-golf.com/assets/og/og_app-course-conquest.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="行ったゴルフ場を47都道府県の地図で表すSQOREの制覇マップ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6777357472">
+<link rel="apple-touch-icon" href="../../assets/icon_180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon_32.png?v=5">
+<link rel="icon" type="image/png" sizes="180x180" href="../../assets/favicon_180.png?v=5">
+<link rel="stylesheet" href="../../rules/rules.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "SQORE",
+      "item": "https://sqore-golf.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ゴルフ場制覇マップ"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "制覇マップとは何ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "行ったゴルフ場を47都道府県の地図にして、行った県の数と県ごとの制覇率を出すSQOREの機能です。行った県が青く塗られ、色が濃いほど制覇率が高い県です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "制覇マップは無料で使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "無料で使えます。プレミアムに入っていなくても、制覇マップ・行ったゴルフ場の一覧・行ったゴルフ場の追加が使えます。並べ替えのうち「所要時間」だけはプレミアムです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "制覇率はどう計算しますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "その県のゴルフ場のうち、行ったゴルフ場の割合です。SQOREに入っている国内のゴルフ場（2026年12月時点で2,264か所）をもとに、県ごとに出します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "SQOREを使う前に行ったゴルフ場も入れられますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "入れられます。ほかのゴルフアプリの「ラウンド履歴」などのスクショを選ぶと、ゴルフ場の名前と日付を読み取って追加します。スクショが無いゴルフ場は、県の一覧から選んで追加できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "スクショの画像はどこかに送られますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "送られません。読み取りは端末の中だけで行い、画像はどこにも送りません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "スクショから追加すると、スコアも入りますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "スコアと日付が読めた回は、スコアの記録（合計だけ）として追加され、平均・ベストスコアにも入ります。日付だけ読めた回は、行った回数にだけ入ります。県の一覧から選んで追加した場合は、スコアの記録は増えません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "まだ行っていないゴルフ場も分かりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "分かります。行った県をタップして「行ったことがない」に切り替えると、その県でまだ行っていないゴルフ場の一覧が出ます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "海外のゴルフ場も記録できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "できます。楽天GORAに載っている海外のゴルフ場を選べ、行ったゴルフ場の一覧では「海外」にまとまります。47都道府県の数と国内のゴルフ場の数には入りません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "iPhoneとAndroidのどちらでも使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "どちらでも使えます。App StoreとGoogle Playで公開中です。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "ほかのゴルフアプリの履歴のスクショから、行ったゴルフ場をSQOREに追加する方法",
+  "description": "SQOREの「行ったゴルフ場を追加する」で、ほかのゴルフアプリのラウンド履歴のスクショからゴルフ場の名前と日付を読み取り、行ったゴルフ場と制覇マップに追加する手順。読み取りは端末の中だけで行い、画像は送らない。",
+  "inLanguage": "ja",
+  "image": "https://sqore-golf.com/assets/ss_conquest_add.webp",
+  "tool": {
+    "@type": "HowToTool",
+    "name": "SQORE（iPhone・Androidアプリ）"
+  },
+  "supply": {
+    "@type": "HowToSupply",
+    "name": "ほかのゴルフアプリのラウンド履歴を写したスクショ"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "履歴を開く",
+      "text": "ホームの「履歴」を開き、下のタブ「ゴルフ場」をタップします。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "「行ったゴルフ場を追加する」をタップ",
+      "text": "「行ったゴルフ場」画面にある「行ったゴルフ場を追加する」をタップします。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "スクショを選ぶ",
+      "text": "「ほかのアプリの履歴のスクショから」をタップし、ほかのゴルフアプリの「ラウンド履歴」などを写したスクショを選びます。何枚でも選べます。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "読み取った結果を確かめて追加する",
+      "text": "読み取ったゴルフ場の名前と日付が並びます。似た名前がいくつかある時は、候補から行った所を選びます。確かめたら追加します。"
+    }
+  ]
+}
+</script>
+<style>
+.hero-ss { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 22px 0 6px; }
+.hero-ss figure { margin: 0; text-align: center; }
+.hero-ss img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 22px rgba(11,92,171,.16); }
+.hero-ss figcaption { font-size: 11px; color: var(--gray); margin-top: 6px; line-height: 1.5; }
+@media (max-width: 560px) {
+  .hero-ss { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 16px 14px; margin: 22px -16px 6px; -webkit-overflow-scrolling: touch; }
+  .hero-ss figure { flex: 0 0 62%; scroll-snap-align: center; }
+}
+.steps { counter-reset: n; list-style: none; padding: 0; }
+.steps li { background: #fff; border-radius: 12px; padding: 14px 16px 14px 52px; margin: 10px 0; position: relative; box-shadow: 0 3px 14px rgba(11,92,171,.07); }
+.steps li::before { counter-increment: n; content: counter(n); position: absolute; left: 14px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.howto { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start; }
+.howto .steps { flex: 1 1 320px; margin: 0; }
+.rule-shot { flex: 0 1 218px; margin: 0 auto; text-align: center; }
+.rule-shot img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 22px rgba(11,92,171,.16); }
+.rule-shot figcaption { font-size: 11px; color: var(--gray); margin-top: 6px; line-height: 1.5; }
+</style>
+<link rel="stylesheet" href="../../assets/footer.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <img src="../../assets/icon_180.png" alt="SQOREアイコン">
+    <a href="../../">SQORE</a>
+    <span class="tag">ポイント自動計算アプリ</span>
+    <nav class="topnav"><a href="../../guide/">使い方</a><a href="../../rules/">ルール解説</a><a href="../../support/">サポート</a><a class="appget" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=app-course-conquest&mt=8">アプリ入手</a></nav>
+  </div>
+</header>
+<main>
+
+<div class="wrap">
+<nav class="crumb"><a href="../../">ホーム</a> › ゴルフ場制覇マップ</nav>
+
+<article>
+<h1>ゴルフ場制覇マップ｜行ったゴルフ場を47都道府県の地図で記録</h1>
+<p>制覇マップは、行ったゴルフ場を47都道府県の地図にして、行った県の数と県ごとの制覇率を出すSQOREの機能です。行ったゴルフ場の記録と都道府県の制覇を、1つの画面で見られます。</p>
+<p class="updated">iPhone・Android対応・無料</p>
+
+<div class="hero-ss">
+  <figure>
+    <img src="../../assets/ss_conquest_map.webp" alt="行ったゴルフ場を47都道府県の地図で表すSQOREの制覇マップ。行った県が青く塗られ、26 / 47 都道府県・国内 339 / 2,264 ゴルフ場と出ている" width="415" height="900">
+    <figcaption>行った県が青く塗られる制覇マップ</figcaption>
+  </figure>
+  <figure>
+    <img src="../../assets/ss_conquest_pref.webp" alt="制覇マップで千葉県をタップし、行った（100）と行ったことがない（81）の切り替えが出たSQOREの画面" loading="lazy" width="415" height="900">
+    <figcaption>県をタップすると、その県のゴルフ場だけに</figcaption>
+  </figure>
+  <figure>
+    <img src="../../assets/ss_conquest_rate.webp" alt="行ったゴルフ場を県ごとの制覇率の順に並べたSQOREの画面。千葉県 100 / 181・55%" loading="lazy" width="415" height="900">
+    <figcaption>県ごとの制覇率で並べ替え</figcaption>
+  </figure>
+</div>
+
+<p class="intro">「これまで何か所のゴルフ場に行ったか」「何県でプレーしたか」は、数えようとすると意外と出てきません。SQOREの制覇マップは、<strong>行ったゴルフ場を47都道府県の地図にまとめます</strong>。SQOREでスコアを入れたラウンドは自動で入り、アプリを使う前に行ったゴルフ場は、ほかのゴルフアプリの履歴のスクショや県の一覧から追加できます。</p>
+
+<div class="cta">
+  <p class="ttl">行ったゴルフ場を、47都道府県の地図に。</p>
+  <p>制覇マップと行ったゴルフ場の追加は無料で使えます。</p>
+  <div class="store-btns">
+    <a class="store-badge store-badge-apple" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=app-course-conquest&mt=8">
+      <img src="../../assets/badge_appstore_ja.svg" alt="App Store からダウンロード" width="136" height="50" loading="lazy" decoding="async">
+    </a>
+    <a class="store-badge store-badge-google" href="https://play.google.com/store/apps/details?id=com.sqore.app&referrer=utm_source%3Dsqore-golf%26utm_medium%3Dweb%26utm_campaign%3Dapp-course-conquest">
+      <img src="../../assets/badge_googleplay_ja.png" alt="Google Play で手に入れよう" width="168" height="65" loading="lazy" decoding="async">
+    </a>
+    <img class="qr-get" src="../../assets/qr_get.svg" alt="スマホで読み取るQRコード" width="74" height="74" loading="lazy" decoding="async">
+  </div>
+</div>
+
+<h2>制覇マップとは</h2>
+<p>制覇マップは、SQOREの「履歴」→下のタブ「ゴルフ場」で開く「行ったゴルフ場」画面の、いちばん上に出る地図です。47都道府県がタイルで日本の形に並び、行った県が青く塗られます。プレミアムに入っていなくても使えます。</p>
+<p>地図の上には、次の2つの数字が出ます。</p>
+<ul>
+  <li><strong>行った都道府県の数</strong>（例：26 / 47 都道府県）</li>
+  <li><strong>国内で行ったゴルフ場の数</strong>（例：国内 339 / 2,264 ゴルフ場）</li>
+</ul>
+<p>分母の2,264は、SQOREに入っている国内のゴルフ場の数です（2026年12月時点）。数字は例で、自分の記録に合わせて変わります。</p>
+
+<h2>制覇マップで見られること</h2>
+<h3>行った県が青く塗られる</h3>
+<p>1か所でも行ったゴルフ場がある県は、青く塗られます。色が濃いほど、その県の制覇率が高い県です。まだ行っていない県は塗られないので、次に行く県を決める時にも使えます。</p>
+<h3>県ごとの制覇率</h3>
+<p>県ごとに制覇率（%）が出ます。制覇率は、<strong>その県のゴルフ場のうち、行ったゴルフ場の割合</strong>です。たとえばゴルフ場が40か所ある県で10か所に行っていれば、制覇率は25%です。</p>
+<h3>行った都道府県の数と、国内で行ったゴルフ場の数</h3>
+<p>地図の上に「26 / 47 都道府県」「国内 339 / 2,264 ゴルフ場」のように出ます（数字は例）。47都道府県のうち何県でプレーしたか、国内のゴルフ場のうち何か所に行ったかが、この2行で分かります。</p>
+<h3>県をタップすると、その県のゴルフ場だけ出る</h3>
+<p>行った県をタップすると、下の一覧がその県のゴルフ場だけになります。一覧には、ゴルフ場ごとに<strong>行った回数</strong>と<strong>前回の日付</strong>が出ます。</p>
+<h3>その県でまだ行っていないゴルフ場を見る</h3>
+<p>県を選ぶと、地図のすぐ下に「行った（N）｜行ったことがない（N）」の切り替えが出ます。「行ったことがない」をタップすると、その県でまだ行っていないゴルフ場の一覧に変わります。県の制覇まであと何か所かが、ここで分かります。</p>
+<h3>並べ替え</h3>
+<p>行ったゴルフ場の一覧は、次の順に並べ替えられます。</p>
+<ul>
+  <li>最近行った順</li>
+  <li>都道府県</li>
+  <li>制覇率</li>
+  <li>所要時間（そのゴルフ場でのラウンドの所要時間。プレミアム）</li>
+</ul>
+<p>「行ったゴルフ場」画面には、ゴルフ場ごとの平均スコアとベストスコアを並べた「<a href="../../score/">ゴルフ場別の成績（平均・ベスト順）</a>」への入口もあります。</p>
+
+<h2>制覇マップの見方（早見表）</h2>
+<div class="table-scroll">
+<table>
+  <thead><tr><th>画面に出るもの</th><th>意味</th></tr></thead>
+  <tbody>
+    <tr><td>青く塗られた県</td><td>行ったゴルフ場が1か所以上ある県</td></tr>
+    <tr><td>色の濃さ</td><td>濃いほど、その県の制覇率が高い</td></tr>
+    <tr><td>県ごとの制覇率（%）</td><td>その県のゴルフ場のうち、行ったゴルフ場の割合</td></tr>
+    <tr><td>◯ / 47 都道府県</td><td>行った都道府県の数</td></tr>
+    <tr><td>国内 ◯ / 2,264 ゴルフ場</td><td>国内で行ったゴルフ場の数（分母はSQOREに入っている国内のゴルフ場の数）</td></tr>
+    <tr><td>回数・前回の日付</td><td>ゴルフ場ごとの行った回数と、最後に行った日</td></tr>
+    <tr><td>海外</td><td>海外のゴルフ場。47都道府県・国内の数には入らない</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>行ったゴルフ場の入れ方は3つ</h2>
+<div class="table-scroll">
+<table>
+  <thead><tr><th>入れ方</th><th>入るもの</th><th>スコアの記録</th></tr></thead>
+  <tbody>
+    <tr><td>SQOREでラウンドする</td><td>スコアを入れたラウンドのゴルフ場が自動で入る</td><td>あり</td></tr>
+    <tr><td>ほかのゴルフアプリの履歴のスクショから</td><td>読み取ったゴルフ場と日付。回数が書いてある画面なら回数</td><td>スコアと日付が読めた回だけ、合計の記録として追加</td></tr>
+    <tr><td>県の一覧から選ぶ</td><td>タップして印を付けたゴルフ場</td><td>増えない</td></tr>
+  </tbody>
+</table>
+</div>
+<h3>SQOREでラウンドする（自動）</h3>
+<p>SQOREで<a href="../../guide/">スコアを入れたラウンド</a>のゴルフ場は、何もしなくても「行ったゴルフ場」と制覇マップに入ります。</p>
+<h3>ほかのゴルフアプリの履歴のスクショから追加する</h3>
+<p>これまで別のアプリでスコアを付けていた人は、そのアプリの「ラウンド履歴」などの画面をスクショに撮って選ぶと、SQOREがゴルフ場の名前と日付を読み取ります。</p>
+<ul>
+  <li>スクショは何枚でも選べます。</li>
+  <li><strong>読み取りは端末の中だけで行い、画像はどこにも送りません。</strong></li>
+  <li>スコアと日付が読めた回は、スコアの記録（合計だけ）として追加され、平均・ベストスコアにも入ります。</li>
+  <li>日付だけ読めた回も、行った回数に入ります。</li>
+  <li>ゴルフ場ごとの回数が書いてある画面なら、その回数が行った回数に入ります。</li>
+  <li>似た名前のゴルフ場がいくつかある時は、候補から選びます。</li>
+</ul>
+<h3>県の一覧から選んで追加する</h3>
+<p>スクショが無いゴルフ場は、県を選び、その県のゴルフ場の一覧で行った所をタップして印を付けます。この方法ではスコアの記録は増えず、「行ったゴルフ場」の一覧と制覇マップだけに出ます。</p>
+
+<h2>スクショから追加する手順</h2>
+<div class="howto">
+<ol class="steps">
+  <li><strong>履歴を開く</strong> — ホームの「履歴」を開き、下のタブ「ゴルフ場」をタップします。</li>
+  <li><strong>「行ったゴルフ場を追加する」をタップ</strong> — 「行ったゴルフ場」画面にある「行ったゴルフ場を追加する」をタップします。</li>
+  <li><strong>スクショを選ぶ</strong> — 「ほかのアプリの履歴のスクショから」をタップし、ほかのゴルフアプリの「ラウンド履歴」などを写したスクショを選びます。何枚でも選べます。</li>
+  <li><strong>読み取った結果を確かめて追加する</strong> — 読み取ったゴルフ場の名前と日付が並びます。似た名前がいくつかある時は、候補から行った所を選びます。確かめたら追加します。</li>
+</ol>
+<figure class="rule-shot">
+  <img src="../../assets/ss_conquest_add.webp" alt="SQOREの「行ったゴルフ場を追加する」画面。ほかのアプリの履歴のスクショから追加する方法と、県から選ぶ方法が並んでいる" loading="lazy" width="415" height="900">
+  <figcaption>「行ったゴルフ場を追加する」。スクショからと、県から選ぶ、の2つ</figcaption>
+</figure>
+</div>
+
+<div class="cta">
+  <p class="ttl">前のアプリで行ったゴルフ場も、スクショから追加できます</p>
+  <p>読み取りは端末の中だけ。画像はどこにも送りません。</p>
+  <div class="store-btns">
+    <a class="store-badge store-badge-apple" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=app-course-conquest&mt=8">
+      <img src="../../assets/badge_appstore_ja.svg" alt="App Store からダウンロード" width="136" height="50" loading="lazy" decoding="async">
+    </a>
+    <a class="store-badge store-badge-google" href="https://play.google.com/store/apps/details?id=com.sqore.app&referrer=utm_source%3Dsqore-golf%26utm_medium%3Dweb%26utm_campaign%3Dapp-course-conquest">
+      <img src="../../assets/badge_googleplay_ja.png" alt="Google Play で手に入れよう" width="168" height="65" loading="lazy" decoding="async">
+    </a>
+    <img class="qr-get" src="../../assets/qr_get.svg" alt="スマホで読み取るQRコード" width="74" height="74" loading="lazy" decoding="async">
+  </div>
+</div>
+
+<h2>海外のゴルフ場と、名前が変わったゴルフ場</h2>
+<p><strong>海外のゴルフ場</strong>も選べます。楽天GORAに載っている海外のゴルフ場が対象で、行ったゴルフ場の一覧では「海外」にまとまります。47都道府県の数と国内のゴルフ場の数には入りません。</p>
+<p><strong>名前が変わったゴルフ場</strong>は、前の名前でも検索に出ます。昔の名前で覚えているゴルフ場も探せます。</p>
+
+<h2>よくある質問</h2>
+<div class="faq">
+  <details>
+    <summary>制覇マップとは何ですか？</summary>
+    <p>行ったゴルフ場を47都道府県の地図にして、行った県の数と県ごとの制覇率を出すSQOREの機能です。行った県が青く塗られ、色が濃いほど制覇率が高い県です。</p>
+  </details>
+  <details>
+    <summary>制覇マップは無料で使えますか？</summary>
+    <p>無料で使えます。プレミアムに入っていなくても、制覇マップ・行ったゴルフ場の一覧・行ったゴルフ場の追加が使えます。並べ替えのうち「所要時間」だけはプレミアムです。</p>
+  </details>
+  <details>
+    <summary>制覇率はどう計算しますか？</summary>
+    <p>その県のゴルフ場のうち、行ったゴルフ場の割合です。SQOREに入っている国内のゴルフ場（2026年12月時点で2,264か所）をもとに、県ごとに出します。</p>
+  </details>
+  <details>
+    <summary>SQOREを使う前に行ったゴルフ場も入れられますか？</summary>
+    <p>入れられます。ほかのゴルフアプリの「ラウンド履歴」などのスクショを選ぶと、ゴルフ場の名前と日付を読み取って追加します。スクショが無いゴルフ場は、県の一覧から選んで追加できます。</p>
+  </details>
+  <details>
+    <summary>スクショの画像はどこかに送られますか？</summary>
+    <p>送られません。読み取りは端末の中だけで行い、画像はどこにも送りません。</p>
+  </details>
+  <details>
+    <summary>スクショから追加すると、スコアも入りますか？</summary>
+    <p>スコアと日付が読めた回は、スコアの記録（合計だけ）として追加され、平均・ベストスコアにも入ります。日付だけ読めた回は、行った回数にだけ入ります。県の一覧から選んで追加した場合は、スコアの記録は増えません。</p>
+  </details>
+  <details>
+    <summary>まだ行っていないゴルフ場も分かりますか？</summary>
+    <p>分かります。行った県をタップして「行ったことがない」に切り替えると、その県でまだ行っていないゴルフ場の一覧が出ます。</p>
+  </details>
+  <details>
+    <summary>海外のゴルフ場も記録できますか？</summary>
+    <p>できます。楽天GORAに載っている海外のゴルフ場を選べ、行ったゴルフ場の一覧では「海外」にまとまります。47都道府県の数と国内のゴルフ場の数には入りません。</p>
+  </details>
+  <details>
+    <summary>iPhoneとAndroidのどちらでも使えますか？</summary>
+    <p>どちらでも使えます。App StoreとGoogle Playで公開中です。</p>
+  </details>
+</div>
+
+<div class="related">
+  <h2>あわせて読む</h2>
+  <ul>
+    <li><a href="../../score/">SQOREのスコア管理機能<small>記録できることと分析できること</small></a></li>
+    <li><a href="../../course/search/">車で◯分以内のゴルフ場を探す<small>空き枠のあるプランだけを出すゴルフ場検索</small></a></li>
+    <li><a href="../../guide/">SQOREの使い方<small>チェックインからラウンドの記録まで6ステップ</small></a></li>
+    <li><a href="../../rules/">ゴルフの握り・ゲームルール解説の一覧<small>オリンピック・ラスベガス・ナッソーなど定番の遊び方</small></a></li>
+    <li><a href="../../course/">ゴルフ場選びの記事一覧<small>設備・風呂・コース選びを実地で調べた記事</small></a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <p class="ttl">次のラウンドから、地図が塗られていきます</p>
+  <p>SQOREはゴルフのスコア記録とゲームのポイント計算がまとまった無料アプリです。</p>
+  <div class="store-btns">
+    <a class="store-badge store-badge-apple" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=app-course-conquest&mt=8">
+      <img src="../../assets/badge_appstore_ja.svg" alt="App Store からダウンロード" width="136" height="50" loading="lazy" decoding="async">
+    </a>
+    <a class="store-badge store-badge-google" href="https://play.google.com/store/apps/details?id=com.sqore.app&referrer=utm_source%3Dsqore-golf%26utm_medium%3Dweb%26utm_campaign%3Dapp-course-conquest">
+      <img src="../../assets/badge_googleplay_ja.png" alt="Google Play で手に入れよう" width="168" height="65" loading="lazy" decoding="async">
+    </a>
+    <img class="qr-get" src="../../assets/qr_get.svg" alt="スマホで読み取るQRコード" width="74" height="74" loading="lazy" decoding="async">
+  </div>
+</div>
+</article>
+</div>
+
+</main>
+
+<footer class="sf">
+  <div class="sf-in">
+    <div class="sf-brand">
+      <a class="sf-logo" href="../../"><img src="../../assets/icon_180.png" alt="" width="36" height="36" loading="lazy">SQORE</a>
+      <p>ゴルフの握りのポイントとスコアを、打数を入れるだけで自動計算する無料アプリ。iPhone・Android対応。</p>
+    </div>
+    <nav class="sf-cols" aria-label="サイト内のページ">
+      <div>
+        <p class="sf-h">アプリ</p>
+        <ul>
+          <li><a href="../../guide/">使い方</a></li>
+          <li><a href="../../score/">スコア管理</a></li>
+          <li><a href="../../course/search/">ゴルフ場検索</a></li>
+          <li><a href="../../app/course-conquest/">ゴルフ場制覇マップ</a></li>
+          <li><a href="../../app/las-vegas-olympic/">2ゲーム同時進行のデモ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="sf-h">ゲームのルール</p>
+        <ul>
+          <li><a href="../../rules/">ルール解説の一覧</a></li>
+          <li><a href="../../rules/las-vegas.html">ラスベガス</a></li>
+          <li><a href="../../rules/olympic.html">オリンピック</a></li>
+          <li><a href="../../rules/nassau.html">ナッソー</a></li>
+          <li><a href="../../rules/new-peria.html">新ペリア</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="sf-h">コラム</p>
+        <ul>
+          <li><a href="../../column/">コラムの一覧</a></li>
+          <li><a href="../../column/#rules">ゲームのルール</a></li>
+          <li><a href="../../column/#compe">コンペ・新ペリア</a></li>
+          <li><a href="../../column/#score">スコアとハンディキャップ</a></li>
+          <li><a href="../../column/#course">ゴルフ場選び</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="sf-h">サポート</p>
+        <ul>
+          <li><a href="../../news/">お知らせ</a></li>
+          <li><a href="../../support/">サポート・お問い合わせ</a></li>
+          <li><a href="../../privacy/">プライバシーポリシー</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="sf-bottom">© 株式会社クレア</div>
+</footer>
+
+<div class="dl-bar">
+  <img src="../../assets/icon_180.png" alt="">
+  <span class="txt"><b>SQORE</b>ゴルフ場制覇マップ</span>
+  <a class="get" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=app-course-conquest&mt=8">入手</a>
+</div>
+<script>
+/* ヘッダーの出し入れ。下スクロールで隠し、上スクロールで戻す。 */
+(function () {
+  var h = document.querySelector('header.site');
+  if (!h) return;
+  var last = 0;
+  addEventListener('scroll', function () {
+    var y = window.scrollY > 0 ? window.scrollY : 0;
+    if (y > last && y > 140) h.classList.add('hide');
+    else if (y < last) h.classList.remove('hide');
+    last = y;
+  }, { passive: true });
+})();
+</script>
+<script>(function(){if(!/Android/i.test(navigator.userAgent))return;var u='https://play.google.com/store/apps/details?id=com.sqore.app&referrer=utm_source%3Dsqore-golf%26utm_medium%3Dweb%26utm_campaign%3Dapp-course-conquest';Array.prototype.forEach.call(document.querySelectorAll('.dl-bar a.get,a.appget'),function(a){a.href=u;});})();</script>
+<script src="../../assets/demo-motion.js" defer></script>
+</body>
+</html>
