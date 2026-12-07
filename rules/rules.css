@@ -147,6 +147,22 @@ th { background: #eaf3fc; color: var(--blue-deep); font-size: 13px; }
 .rule-cards p { font-size: 13px; color: var(--gray); }
 
 
+
+/* 差し色(青だけで単調にならないように、黄色と芝の緑をポイントで使う) */
+:root { --green: #2e9e5b; --green-deep: #1f7a44; --marker: #ffe58a; --coral: #ef6a4c; }
+article > p:not(.intro) strong, article > ul li strong, article > ol li strong { background: linear-gradient(transparent 60%, var(--marker) 60%); padding: 0 1px; }
+.intro { border-left-color: var(--yellow); background: #fffdf4; }
+h2 { border-left: none; padding-left: 0; padding-bottom: 8px; border-bottom: 3px solid #e3eefa; position: relative; }
+h2::after { content: ""; position: absolute; left: 0; bottom: -3px; width: 64px; height: 3px; background: var(--yellow); border-radius: 2px; }
+h3 { color: var(--green-deep); padding-left: 18px; position: relative; }
+h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px; height: 10px; border-radius: 50%; background: var(--green); }
+.example { border-left: 4px solid var(--green); }
+.example .ttl { color: var(--green-deep); }
+.toc { border-top: 3px solid var(--yellow); }
+.toc li::marker { color: var(--yellow); font-weight: 800; }
+.faq summary::before { content: "Q"; display: inline-block; width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 50%; background: var(--coral); color: #fff; font-size: 12px; font-weight: 800; margin-right: 8px; }
+.related a { border-left: 4px solid var(--green); }
+
 /* mobile: ヘッダーを追従させ、下スクロールで隠す/上スクロールで出す(常時占有しない) */
 @media (max-width: 640px) {
   header.site {
