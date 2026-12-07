@@ -1,0 +1,34 @@
+<svg viewBox="0 0 520 414" role="img" aria-labelledby="ovmt ovmd" xmlns="http://www.w3.org/2000/svg">
+<title id="ovmt">80前後の1人が、相手の人数と腕前ごとにポイントをプラスで終える割合</title>
+<desc id="ovmd">相手1人（90前後）なら90%、相手2人（90前後）なら46%、相手3人（90前後）なら18%。相手3人が100前後なら71%、110前後なら97%。</desc>
+<rect width="520" height="414" fill="#ffffff"/>
+<text x="28" y="32" font-size="19" font-weight="700" fill="#1c1c1e">80前後の1人がプラスで終える割合</text>
+<text x="28" y="58" font-size="15" fill="#6e6e73">1対多数ホールベスト・10pt・キャリー上限3</text>
+<text x="28" y="106" font-size="17" font-weight="700" fill="#1c1c1e">相手1人（90前後）</text>
+<text x="28" y="127" font-size="15" fill="#6e6e73">ベスト平均 90.2打</text>
+<rect x="236" y="92" width="200" height="30" rx="4" fill="#eef2f6"/>
+<rect x="236" y="92" width="180.0" height="30" rx="4" fill="#1479d2"/>
+<text x="448" y="115" font-size="19" font-weight="800" fill="#0b5cab">90%</text>
+<text x="28" y="164" font-size="17" font-weight="700" fill="#1c1c1e">相手2人（90前後×2）</text>
+<text x="28" y="185" font-size="15" fill="#6e6e73">ベスト平均 80.1打</text>
+<rect x="236" y="150" width="200" height="30" rx="4" fill="#eef2f6"/>
+<rect x="236" y="150" width="92.0" height="30" rx="4" fill="#d64545"/>
+<text x="448" y="173" font-size="19" font-weight="800" fill="#b02a2a">46%</text>
+<text x="28" y="222" font-size="17" font-weight="700" fill="#1c1c1e">相手3人（90前後×3）</text>
+<text x="28" y="243" font-size="15" fill="#6e6e73">ベスト平均 75.7打</text>
+<rect x="236" y="208" width="200" height="30" rx="4" fill="#eef2f6"/>
+<rect x="236" y="208" width="36.0" height="30" rx="4" fill="#d64545"/>
+<text x="448" y="231" font-size="19" font-weight="800" fill="#b02a2a">18%</text>
+<text x="28" y="280" font-size="17" font-weight="700" fill="#1c1c1e">相手3人（100前後×3）</text>
+<text x="28" y="301" font-size="15" fill="#6e6e73">ベスト平均 83.6打</text>
+<rect x="236" y="266" width="200" height="30" rx="4" fill="#eef2f6"/>
+<rect x="236" y="266" width="142.0" height="30" rx="4" fill="#1479d2"/>
+<text x="448" y="289" font-size="19" font-weight="800" fill="#0b5cab">71%</text>
+<text x="28" y="338" font-size="17" font-weight="700" fill="#1c1c1e">相手3人（110前後×3）</text>
+<text x="28" y="359" font-size="15" fill="#6e6e73">ベスト平均 91.2打</text>
+<rect x="236" y="324" width="200" height="30" rx="4" fill="#eef2f6"/>
+<rect x="236" y="324" width="194.0" height="30" rx="4" fill="#1479d2"/>
+<text x="448" y="347" font-size="19" font-weight="800" fill="#0b5cab">97%</text>
+<line x1="336.0" y1="84" x2="336.0" y2="374" stroke="#9aa3ad" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="336.0" y="396" text-anchor="middle" font-size="15" fill="#6e6e73">50%（互角）</text>
+</svg>
