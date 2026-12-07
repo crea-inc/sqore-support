@@ -1,0 +1,43 @@
+<svg font-family="-apple-system,'Hiragino Sans',sans-serif" viewBox="0 0 560 436" role="img" aria-labelledby="rtlt rtld" xmlns="http://www.w3.org/2000/svg">
+<title id="rtlt">スタート順ごとのハーフの時間</title>
+<desc id="rtld">最初の組はどの間隔でも約2時間2分。最後の組は6分間隔で3時間7分、7分間隔で2時間39分、8分間隔で2時間18分、10分間隔で2時間5分。</desc>
+<rect width="560" height="436" fill="#ffffff"/>
+<text x="24" y="32" font-size="19" font-weight="700" fill="#1c1c1e">スタートの順番と、ハーフにかかる時間</text>
+<text x="24" y="56" font-size="15" font-weight="400" fill="#6e6e73">同じコース・同じ速さの組。受付150分・試しの計算1万回の平均</text>
+<line x1="58" y1="350.0" x2="430" y2="350.0" stroke="#e5e8ec" stroke-width="1"/>
+<text x="50" y="355.0" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="end">2:00</text>
+<line x1="58" y1="312.0" x2="430" y2="312.0" stroke="#e5e8ec" stroke-width="1"/>
+<text x="50" y="317.0" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="end">2:10</text>
+<line x1="58" y1="274.0" x2="430" y2="274.0" stroke="#e5e8ec" stroke-width="1"/>
+<text x="50" y="279.0" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="end">2:20</text>
+<line x1="58" y1="236.0" x2="430" y2="236.0" stroke="#e5e8ec" stroke-width="1"/>
+<text x="50" y="241.0" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="end">2:30</text>
+<line x1="58" y1="198.0" x2="430" y2="198.0" stroke="#e5e8ec" stroke-width="1"/>
+<text x="50" y="203.0" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="end">2:40</text>
+<line x1="58" y1="160.0" x2="430" y2="160.0" stroke="#e5e8ec" stroke-width="1"/>
+<text x="50" y="165.0" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="end">2:50</text>
+<line x1="58" y1="122.0" x2="430" y2="122.0" stroke="#e5e8ec" stroke-width="1"/>
+<text x="50" y="127.0" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="end">3:00</text>
+<line x1="58" y1="84.0" x2="430" y2="84.0" stroke="#e5e8ec" stroke-width="1"/>
+<text x="50" y="89.0" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="end">3:10</text>
+<text x="58.0" y="372" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="middle">1</text>
+<text x="120.0" y="372" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="middle">5</text>
+<text x="197.5" y="372" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="middle">10</text>
+<text x="275.0" y="372" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="middle">15</text>
+<text x="352.5" y="372" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="middle">20</text>
+<text x="430.0" y="372" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="middle">25</text>
+<text x="244.0" y="394" font-size="14" font-weight="400" fill="#6e6e73" text-anchor="middle">何番目にスタートした組か</text>
+<polyline points="58.0,341.4 73.5,325.0 89.0,312.1 104.5,300.6 120.0,289.7 135.5,279.1 151.0,268.7 166.5,258.7 182.0,248.6 197.5,238.7 213.0,229.0 228.5,219.4 244.0,209.5 259.5,200.1 275.0,190.3 290.5,180.9 306.0,171.4 321.5,161.8 337.0,152.1 352.5,142.5 368.0,133.2 383.5,123.7 399.0,114.2 414.5,104.8 430.0,95.6" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="430.0" cy="95.6" r="4" fill="#7a1f1f"/>
+<text x="438.0" y="100.55747737699011" font-size="14" font-weight="700" fill="#7a1f1f">6分間隔 3:07</text>
+<polyline points="58.0,341.4 73.5,328.2 89.0,318.9 104.5,311.0 120.0,303.8 135.5,296.9 151.0,290.2 166.5,283.9 182.0,277.5 197.5,271.4 213.0,265.6 228.5,259.7 244.0,253.6 259.5,248.0 275.0,242.0 290.5,236.3 306.0,230.6 321.5,224.8 337.0,219.0 352.5,213.2 368.0,207.6 383.5,201.9" fill="none" stroke="#d64545" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="383.5" cy="201.9" r="4" fill="#d64545"/>
+<text x="391.5" y="206.86071383418445" font-size="14" font-weight="700" fill="#d64545">7分間隔 2:39</text>
+<polyline points="58.0,341.4 73.5,331.1 89.0,324.8 104.5,320.0 120.0,316.0 135.5,312.4 151.0,309.2 166.5,306.4 182.0,303.5 197.5,300.9 213.0,298.6 228.5,296.4 244.0,293.9 259.5,291.9 275.0,289.5 290.5,287.5 306.0,285.5 321.5,283.3 337.0,281.2" fill="none" stroke="#1479d2" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="337.0" cy="281.2" r="4" fill="#1479d2"/>
+<text x="345.0" y="286.2133231514083" font-size="14" font-weight="700" fill="#1479d2">8分間隔 2:18</text>
+<polyline points="58.0,341.4 73.5,335.5 89.0,333.3 104.5,332.4 120.0,331.9 135.5,331.5 151.0,331.3 166.5,331.5 182.0,331.2 197.5,331.2 213.0,331.5 228.5,331.6 244.0,331.3 259.5,331.6 275.0,331.3" fill="none" stroke="#7fb0dd" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="275.0" cy="331.3" r="4" fill="#7fb0dd"/>
+<text x="283.0" y="349.2836293110988" font-size="14" font-weight="700" fill="#7fb0dd">10分間隔 2:05</text>
+<text x="24" y="420" font-size="14" font-weight="400" fill="#6e6e73">最初の組はどの間隔でも約2:02。間隔が短いほど後ろの組が長くかかる</text>
+</svg>

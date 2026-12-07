@@ -1,0 +1,48 @@
+<svg font-family="-apple-system,'Hiragino Sans',sans-serif" viewBox="0 0 500 408" role="img" aria-labelledby="rtht rthd" xmlns="http://www.w3.org/2000/svg">
+<title id="rtht">ホールごとのティーでの待ち</title>
+<desc id="rthd">7分間隔では、待ちの大半がパー3の4番（約12.6分）と7番（約3.8分）でできる。2番を2打目でグリーンを狙える短いパー5にすると、2番の待ちが約21分になる。</desc>
+<rect width="500" height="408" fill="#ffffff"/>
+<text x="24" y="32" font-size="19" font-weight="700" fill="#1c1c1e">待ちはどのホールでできるか（7分間隔）</text>
+<text x="24" y="56" font-size="15" font-weight="400" fill="#6e6e73">ティーで前の組が空くのを待った時間・全組の平均（分）</text>
+<rect x="40" y="296.3" width="40" height="3.7" rx="3" fill="#9aa3ad"/>
+<text x="60.0" y="288.27061330234744" font-size="15" font-weight="400" fill="#6e6e73" text-anchor="middle">0.4</text>
+<text x="60.0" y="322" font-size="14" font-weight="700" fill="#1c1c1e" text-anchor="middle">1番</text>
+<text x="60.0" y="340" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="middle">パー4</text>
+<rect x="92" y="106.0" width="40" height="194.0" fill="none" stroke="#d64545" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="112.0" y="97.98576350180633" font-size="16" font-weight="800" fill="#b02a2a" text-anchor="middle">21</text>
+<rect x="92" y="293.6" width="40" height="6.4" rx="3" fill="#9aa3ad"/>
+<text x="112.0" y="285.5648082924584" font-size="15" font-weight="400" fill="#6e6e73" text-anchor="middle">0.7</text>
+<text x="112.0" y="322" font-size="14" font-weight="700" fill="#1c1c1e" text-anchor="middle">2番</text>
+<text x="112.0" y="340" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="middle">パー5</text>
+<rect x="144" y="290.2" width="40" height="9.8" rx="3" fill="#9aa3ad"/>
+<text x="164.0" y="282.2289165677382" font-size="15" font-weight="400" fill="#6e6e73" text-anchor="middle">1.1</text>
+<text x="164.0" y="322" font-size="14" font-weight="700" fill="#1c1c1e" text-anchor="middle">3番</text>
+<text x="164.0" y="340" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="middle">パー4</text>
+<rect x="196" y="185.8" width="40" height="114.2" rx="3" fill="#d64545"/>
+<text x="216.0" y="177.79581353478716" font-size="15" font-weight="800" fill="#b02a2a" text-anchor="middle">12.6</text>
+<text x="216.0" y="322" font-size="14" font-weight="700" fill="#1c1c1e" text-anchor="middle">4番</text>
+<text x="216.0" y="340" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="middle">パー3</text>
+<rect x="248" y="298.0" width="40" height="2.0" rx="3" fill="#9aa3ad"/>
+<text x="268.0" y="290" font-size="15" font-weight="400" fill="#6e6e73" text-anchor="middle">0.1</text>
+<text x="268.0" y="322" font-size="14" font-weight="700" fill="#1c1c1e" text-anchor="middle">5番</text>
+<text x="268.0" y="340" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="middle">パー4</text>
+<rect x="300" y="298.0" width="40" height="2.0" rx="3" fill="#9aa3ad"/>
+<text x="320.0" y="289.9522726092943" font-size="15" font-weight="400" fill="#6e6e73" text-anchor="middle">0.2</text>
+<text x="320.0" y="322" font-size="14" font-weight="700" fill="#1c1c1e" text-anchor="middle">6番</text>
+<text x="320.0" y="340" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="middle">パー4</text>
+<rect x="352" y="265.2" width="40" height="34.8" rx="3" fill="#d64545"/>
+<text x="372.0" y="257.187097514382" font-size="15" font-weight="800" fill="#b02a2a" text-anchor="middle">3.8</text>
+<text x="372.0" y="322" font-size="14" font-weight="700" fill="#1c1c1e" text-anchor="middle">7番</text>
+<text x="372.0" y="340" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="middle">パー3</text>
+<rect x="404" y="298.0" width="40" height="2.0" rx="3" fill="#9aa3ad"/>
+<text x="424.0" y="290" font-size="15" font-weight="400" fill="#6e6e73" text-anchor="middle">0.1</text>
+<text x="424.0" y="322" font-size="14" font-weight="700" fill="#1c1c1e" text-anchor="middle">8番</text>
+<text x="424.0" y="340" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="middle">パー5</text>
+<rect x="456" y="297.7" width="40" height="2.3" rx="3" fill="#9aa3ad"/>
+<text x="476.0" y="289.7197287008003" font-size="15" font-weight="400" fill="#6e6e73" text-anchor="middle">0.3</text>
+<text x="476.0" y="322" font-size="14" font-weight="700" fill="#1c1c1e" text-anchor="middle">9番</text>
+<text x="476.0" y="340" font-size="13" font-weight="400" fill="#6e6e73" text-anchor="middle">パー4</text>
+<line x1="34" y1="300" x2="502" y2="300" stroke="#9aa3ad" stroke-width="1.5"/>
+<rect x="24" y="360" width="16" height="12" fill="#d64545"/><text x="46" y="371" font-size="14" font-weight="400" fill="#1c1c1e">パー3（1組ずつしか入れない）</text>
+<rect x="24" y="382" width="16" height="12" fill="none" stroke="#d64545" stroke-width="2" stroke-dasharray="4 3"/><text x="46" y="393" font-size="14" font-weight="400" fill="#1c1c1e">2番を短いパー5にして、2打目で待つ場合</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg font-family="-apple-system,'Hiragino Sans',sans-serif" viewBox="0 0 520 530" role="img" aria-labelledby="wdst wdsd" xmlns="http://www.w3.org/2000/svg">
+<title id="wdst">天気で飛距離がどれだけ変わるか</title>
+<desc id="wdsd">気温35℃から約2℃でドライバーのキャリーが12ヤード減。冷えたボールでドライバー5.6ヤード・7番5.4ヤード減。濡れたフェースでドライバー6.5ヤード減、58度は6.5ヤード伸びて止まらない。毎秒約13mの向かい風でキャリー75ヤード減、追い風で44ヤード増。</desc>
+<rect width="520" height="530" fill="#ffffff"/>
+<text x="24" y="32" font-size="19" font-weight="700" fill="#1c1c1e">飛距離はどれだけ変わるか（ヤード）</text>
+<text x="24" y="56" font-size="15" font-weight="400" fill="#6e6e73">試験・計算の数字。打った人はプロ、またはプロ並みの飛距離</text>
+<text x="24" y="98" font-size="16" font-weight="700" fill="#1c1c1e">気温35℃→約2℃</text>
+<text x="24" y="118" font-size="14" font-weight="400" fill="#6e6e73">ドライバーのキャリー</text>
+<rect x="270" y="84" width="110" height="26" rx="4" fill="#d64545"/>
+<text x="264.0" y="103" font-size="17" font-weight="800" fill="#b02a2a" text-anchor="end">−12</text>
+<text x="24" y="150" font-size="16" font-weight="700" fill="#1c1c1e">ボールを冷やす(約3℃)</text>
+<text x="24" y="170" font-size="14" font-weight="400" fill="#6e6e73">ドライバー</text>
+<rect x="329" y="136" width="51" height="26" rx="4" fill="#d64545"/>
+<text x="322.6666666666667" y="155" font-size="17" font-weight="800" fill="#b02a2a" text-anchor="end">−5.6</text>
+<text x="24" y="202" font-size="16" font-weight="700" fill="#1c1c1e">ボールを冷やす(約3℃)</text>
+<text x="24" y="222" font-size="14" font-weight="400" fill="#6e6e73">7番アイアン</text>
+<rect x="330" y="188" width="50" height="26" rx="4" fill="#d64545"/>
+<text x="324.5" y="207" font-size="17" font-weight="800" fill="#b02a2a" text-anchor="end">−5.4</text>
+<text x="24" y="254" font-size="16" font-weight="700" fill="#1c1c1e">フェースが濡れる</text>
+<text x="24" y="274" font-size="14" font-weight="400" fill="#6e6e73">ドライバーのキャリー</text>
+<rect x="320" y="240" width="60" height="26" rx="4" fill="#d64545"/>
+<text x="314.4166666666667" y="259" font-size="17" font-weight="800" fill="#b02a2a" text-anchor="end">−6.5</text>
+<text x="24" y="306" font-size="16" font-weight="700" fill="#1c1c1e">フェースが濡れる</text>
+<text x="24" y="326" font-size="14" font-weight="400" fill="#6e6e73">58度。伸びて止まらない</text>
+<rect x="380" y="292" width="60" height="26" rx="4" fill="#1479d2"/>
+<text x="445.5833333333333" y="311" font-size="17" font-weight="800" fill="#0b5cab">+6.5</text>
+<line x1="380" y1="78" x2="380" y2="334" stroke="#9aa3ad" stroke-width="1.5"/>
+<text x="24" y="366" font-size="17" font-weight="700" fill="#1c1c1e">風（毎秒約13m・ドライバーのキャリー）</text>
+<text x="24" y="411" font-size="16" font-weight="700" fill="#1c1c1e">向かい風</text>
+<rect x="140" y="392" width="150" height="26" rx="4" fill="#d64545"/>
+<text x="148.0" y="412" font-size="17" font-weight="800" fill="#ffffff">−75</text>
+<text x="24" y="451" font-size="16" font-weight="700" fill="#1c1c1e">追い風</text>
+<rect x="290" y="432" width="88" height="26" rx="4" fill="#1479d2"/>
+<text x="384.0" y="451" font-size="17" font-weight="800" fill="#0b5cab">+44</text>
+<line x1="290" y1="392" x2="290" y2="470" stroke="#9aa3ad" stroke-width="1.5"/>
+<text x="24" y="494" font-size="14" font-weight="400" fill="#6e6e73">風の段は目盛りが違います。向かい風の損は追い風の得の約1.7倍</text>
+<text x="24" y="514" font-size="14" font-weight="400" fill="#6e6e73">出典: GOLF.com(Rice・Ping)、Honda GOLF、みんなのゴルフダイジェスト</text>
+</svg>

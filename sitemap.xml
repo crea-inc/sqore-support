@@ -31,13 +31,13 @@
   </url>
   <url>
     <loc>https://sqore-golf.com/score/bogey-on.html</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sqore-golf.com/score/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -79,7 +79,7 @@
   </url>
   <url>
     <loc>https://sqore-golf.com/course/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -90,8 +90,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://sqore-golf.com/course/round-time.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sqore-golf.com/course/sauna-gaikiyoku.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -228,8 +234,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sqore-golf.com/score/weather.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sqore-golf.com/score/par-on.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
