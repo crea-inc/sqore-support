@@ -199,6 +199,7 @@ h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px
 .nw{white-space:nowrap}
 .table-scroll table.wide { min-width: 620px; }
 .rule-cards.solo img { height: 240px; }
+.rule-cards.solo img.manga { height: auto; }
 
 /* 記事中のアプリ・関連カード */
 .score-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; max-width: 720px; margin: 14px auto 0; }
