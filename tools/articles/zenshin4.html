@@ -1,0 +1,142 @@
+<figure class="figure">
+<img src="../assets/photo/manga-zenshin4.webp" width="1200" height="675" alt="ティーグラウンドで、前の特設ティーを指す人と後ろを指す人のあいだで迷うゴルファーのイラスト" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block">
+<figcaption>OBを打った後、打ち直すか、前の特設ティーへ進むか。</figcaption>
+</figure>
+<p class="intro">OBの後に<strong>前進4打（プレーイング4）と打ち直しのどちらが得か</strong>を、平均スコア90の人の「残り距離から上がりまでの平均打数」の式で計算しました（前提は<a href="#method">検証方法</a>）。結果は、<strong>ミドルとロングは前進4打が0.3〜1打得</strong>、<strong>ショートは特設ティーの場所とホールの長さで損得が入れかわる</strong>（前進3打ならいつも得）でした。ミドルとロングの分かれ目は<strong>「特設ティーがティーより約150ヤード前にあるか」</strong>です。</p>
+
+<h2>前進4打（プレーイング4）とは</h2>
+<p>前進4打は、<strong>ティーショットがOB（または紛失球）になった時、前にある特設ティーから4打目として打つ</strong>ゴルフ場のローカルルールです。ゴルフ規則にはない、進行を早めるための決まりで、黄色のティーマーカーで示されることが多いです。</p>
+<div class="table-scroll">
+<table>
+  <tr><th></th><th>どこから</th><th>何打目</th></tr>
+  <tr><td>打ち直し（規則どおり）</td><td>ティーグラウンド</td><td>3打目（OBの1打＋罰1打）</td></tr>
+  <tr><td><strong>前進4打</strong></td><td>前の特設ティー</td><td><strong>4打目</strong></td></tr>
+  <tr><td>前進3打</td><td>前の特設ティー（池越えのショートなど）</td><td>3打目</td></tr>
+</table>
+</div>
+<p>使い方はゴルフ場ごとに違います。</p>
+<ul>
+  <li><strong>義務か、選べるか</strong>：「特設ティーからプレーしなければならない」とするコースと、「プレーすることができる」とするコースがあります。</li>
+  <li><strong>ショートの扱い</strong>：OBでもショートは前進3打にするコースと、前進4打にするコースがあります。池の場合は前進3打が多いです。</li>
+  <li><strong>使えない日</strong>：クラブ選手権や月例杯などの競技会では使えないとするコースが多いです。</li>
+  <li><strong>特設ティーの場所</strong>：決まりはありません。解説記事などの目安では、ミドルはグリーンまで残り100〜150ヤード、ロングは200〜250ヤード、ショートはグリーンのそばです。ショートの特設ティーは、パターで打てるグリーン脇から残り40ヤードほどまで、コースによってまちまちです。</li>
+</ul>
+<p class="note">打ち直しと選べるのは「できる」のコースだけです。義務のコースでは、特設ティーへ進みます。</p>
+
+<h2>計算の考え方</h2>
+<p>OBの後、上がりまでにかかる打数はこうなります。</p>
+<div class="example">
+  <p class="ttl">比べる式</p>
+  <p><strong>打ち直し ＝ 2打 ＋ ティーから上がりまでの平均打数</strong><br>
+  <strong>前進4打 ＝ 3打 ＋ 特設ティーから上がりまでの平均打数</strong></p>
+  <p class="note" style="margin-top:8px">前進4打は1打多く数えるかわりに、前から打てます。つまり<strong>「ティーから打つより、特設ティーから打つほうが1打以上少なく済む」なら前進4打が得</strong>です。</p>
+</div>
+<p>「その距離から何打で上がるか」の平均には、ショットの記録を何万打も集めたコロンビア大学のBroadie教授の研究の数字を使いました。<strong>平均スコア90の人がティーから打つと、平均で「2.79＋0.0066×ホールのヤード」打</strong>かかります。<strong>100ヤード前に進むごとに0.66打ずつ減る</strong>ということです。この平均には、もう一度OBを打つ場合も含まれています。</p>
+
+<h2>ショート・ミドル・ロング別の結果</h2>
+<figure class="figure">
+<svg font-family="-apple-system,'Hiragino Sans',sans-serif" viewBox="0 0 440 380" width="440" height="380" role="img" aria-labelledby="z4t z4d" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;max-width:560px;display:block;margin:0 auto"><title id="z4t">OBの後、打ち直しと前進4打で上がりまでにかかる打数</title><desc id="z4d">平均スコア90の人の場合。PAR4とPAR5は前進4打のほうが少ない。PAR3は特設ティーが残り15ヤードなら前進4打が少し得。</desc><rect width="440" height="380" fill="#fff"/><text x="8" y="30" font-size="18" font-weight="700" fill="#1d1d1f">PAR3 160ヤード</text><text x="176" y="30" font-size="15" fill="#6e6e73">特設ティー 残り15</text><text x="84" y="63" text-anchor="end" font-size="16" fill="#1d1d1f">打ち直し</text><rect x="92" y="44" width="181.9" height="27" rx="6" fill="#9aa7b4"/><text x="279.9" y="64" font-size="16" font-weight="700" fill="#9aa7b4">5.85打</text><text x="84" y="97" text-anchor="end" font-size="16" fill="#1d1d1f">前進4打</text><rect x="92" y="78" width="177.3" height="27" rx="6" fill="#1479d2"/><text x="275.3" y="98" font-size="16" font-weight="700" fill="#1479d2">5.70打</text><text x="84" y="131" text-anchor="end" font-size="16" fill="#1d1d1f">前進3打</text><rect x="92" y="112" width="146.2" height="27" rx="6" fill="#0b5cab"/><text x="244.2" y="132" font-size="16" font-weight="700" fill="#0b5cab">4.70打</text><text x="8" y="176" font-size="18" font-weight="700" fill="#1d1d1f">PAR4 400ヤード</text><text x="176" y="176" font-size="15" fill="#6e6e73">特設ティー 残り150</text><text x="84" y="209" text-anchor="end" font-size="16" fill="#1d1d1f">打ち直し</text><rect x="92" y="190" width="231.2" height="27" rx="6" fill="#9aa7b4"/><text x="329.2" y="210" font-size="16" font-weight="700" fill="#9aa7b4">7.43打</text><text x="84" y="243" text-anchor="end" font-size="16" fill="#1d1d1f">前進4打</text><rect x="92" y="224" width="210.9" height="27" rx="6" fill="#1479d2"/><text x="308.9" y="244" font-size="16" font-weight="700" fill="#1479d2">6.78打</text><text x="8" y="288" font-size="18" font-weight="700" fill="#1d1d1f">PAR5 520ヤード</text><text x="176" y="288" font-size="15" fill="#6e6e73">特設ティー 残り250</text><text x="84" y="321" text-anchor="end" font-size="16" fill="#1d1d1f">打ち直し</text><rect x="92" y="302" width="255.8" height="27" rx="6" fill="#9aa7b4"/><text x="353.8" y="322" font-size="16" font-weight="700" fill="#9aa7b4">8.22打</text><text x="84" y="355" text-anchor="end" font-size="16" fill="#1d1d1f">前進4打</text><rect x="92" y="336" width="231.5" height="27" rx="6" fill="#1479d2"/><text x="329.5" y="356" font-size="16" font-weight="700" fill="#1479d2">7.44打</text></svg>
+<figcaption>平均スコア90の人が、OBの後に上がるまでにかかる打数（OBの1打・罰打を含む）。短いほど得です。<br><span class="note">Broadie（2011）の式「2.79＋0.0066×ヤード」から計算。ショートの特設ティー（残り15ヤード）からは、ハンデ15の人の寄せの平均（2.7打）を使っています。</span></figcaption>
+</figure>
+<div class="table-scroll">
+<table>
+  <tr><th>ホール</th><th>特設ティー</th><th>打ち直し</th><th>前進4打</th><th>差</th></tr>
+  <tr><td>PAR3 160ヤード</td><td class="nw">残り15</td><td>5.85打</td><td>5.70打</td><td><strong>0.15打得</strong></td></tr>
+  <tr><td>PAR4 340ヤード</td><td class="nw">残り150</td><td>7.03打</td><td>6.78打</td><td><strong>0.25打得</strong></td></tr>
+  <tr><td>PAR4 400ヤード</td><td class="nw">残り150</td><td>7.43打</td><td>6.78打</td><td><strong>0.65打得</strong></td></tr>
+  <tr><td>PAR4 400ヤード</td><td class="nw">残り120</td><td>7.43打</td><td>6.58打</td><td><strong>0.85打得</strong></td></tr>
+  <tr><td>PAR5 520ヤード</td><td class="nw">残り250</td><td>8.22打</td><td>7.44打</td><td><strong>0.78打得</strong></td></tr>
+  <tr><td>PAR5 520ヤード</td><td class="nw">残り200</td><td>8.22打</td><td>7.11打</td><td><strong>1.11打得</strong></td></tr>
+</table>
+</div>
+
+<h3>ショート（PAR3）：特設ティーの場所とホールの長さで、損得が入れかわる</h3>
+<p>ショートの特設ティーは、<strong>パターで打てるグリーン脇</strong>のこともあれば、<strong>残り40ヤードの寄せ</strong>が残る所のこともあります。打ち直しのほうも、100ヤードのショートと180ヤードのショートでは別物です。そこで、<strong>ティーからの距離4つ×特設ティーの場所3つ</strong>で計算しました。</p>
+<p class="note">表の数字は、OBの後に上がるまでの平均打数です（平均スコア90の人）。</p>
+<div class="table-scroll">
+<style>.z4par3 th,.z4par3 td{padding:8px 7px}</style>
+<table class="z4par3">
+  <tr><th rowspan="2">長さ</th><th rowspan="2">打ち直し</th><th colspan="3">前進4打（特設ティーの場所）</th></tr>
+  <tr><th>パターで<br>打てる所</th><th>残り<br>15ヤード</th><th>残り<br>40ヤード</th></tr>
+  <tr><td class="nw">100ヤード</td><td>5.45</td><td>5.50<br><small class="nw">ほぼ同じ</small></td><td>5.70<br><small class="nw">0.25打損</small></td><td>6.05<br><small class="nw">0.60打損</small></td></tr>
+  <tr><td class="nw">130ヤード</td><td>5.65</td><td><strong>5.50</strong><br><small class="nw">0.15打得</small></td><td>5.70<br><small class="nw">ほぼ同じ</small></td><td>6.05<br><small class="nw">0.41打損</small></td></tr>
+  <tr><td class="nw">160ヤード</td><td>5.85</td><td><strong>5.50</strong><br><small class="nw">0.35打得</small></td><td><strong>5.70</strong><br><small class="nw">0.15打得</small></td><td>6.05<br><small class="nw">0.21打損</small></td></tr>
+  <tr><td class="nw">180ヤード</td><td>5.98</td><td><strong>5.50</strong><br><small class="nw">0.48打得</small></td><td><strong>5.70</strong><br><small class="nw">0.28打得</small></td><td>6.05<br><small class="nw">ほぼ同じ</small></td></tr>
+</table>
+</div>
+<p>前進4打が得になるのは、<strong>ショートが次の長さより長いとき</strong>です。</p>
+<div class="table-scroll">
+<table>
+  <tr><th>特設ティーの場所</th><th>前進4打が得になるショートの長さ</th></tr>
+  <tr><td>パターで打てるグリーン脇</td><td><strong>約110ヤードより長い</strong></td></tr>
+  <tr><td>グリーンまで残り15ヤード</td><td><strong>約140ヤードより長い</strong></td></tr>
+  <tr><td>グリーンまで残り40ヤード</td><td><strong>約190ヤードより長い</strong>（ほとんどのショートで打ち直しが得）</td></tr>
+</table>
+</div>
+<p>100ヤード前後の短いショートは、打ち直してもグリーンを狙いやすいので、特設ティーがどこでも前進4打は得になりません。逆に、残り40ヤードの寄せが残る特設ティーは、180ヤードの長いショートでもやっと五分です。<strong>ショートで前進4打を選べるときは、「ホールの長さ」と「特設ティーからパターで打てるか」を見て決めます</strong>。</p>
+<p><strong>前進3打なら、どの組み合わせでも打ち直しより0.4〜1.5打得</strong>です。ショートを前進3打にしているコースでは、迷わず前に進んでかまいません。</p>
+<p class="note">特設ティーからの平均打数は、パターで打てる所がハンデ15の人のピンまで約50フィートのパット（2.50打）、残り15ヤードがハンデ15の人のグリーン脇からの寄せ（Arccos、約2.7打）、残り40ヤードは表が見つからなかったので式（3.05打）です。寄せやパットが得意な人ほど、前進4打の得は大きくなります。</p>
+
+<h3>ミドル（PAR4）：前進4打が得。短いミドルでは差が小さい</h3>
+<p>400ヤードのミドルで、特設ティーが残り150ヤードなら、<strong>前進4打が0.65打得</strong>です。特設ティーが残り120ヤードなら0.85打まで広がります。</p>
+<p>ただし<strong>短いミドルでは差が縮まります</strong>。340ヤードで特設ティーが残り150ヤードだと、前に進めるのは190ヤードだけで、得は0.25打です。</p>
+
+<h3>ロング（PAR5）：前進4打がいちばん得</h3>
+<p>520ヤードのロングで、特設ティーが残り250ヤードなら<strong>0.78打得</strong>、残り200ヤードなら<strong>1.11打得</strong>です。前に進める距離が長いので、3つの中でいちばん差が出ます。</p>
+
+<h2>分かれ目は「150ヤード前」</h2>
+<p>式から逆算すると、平均スコア90の人は<strong>特設ティーがティーより約150ヤード（152ヤード）以上前にあれば前進4打が得</strong>です。ミドルとロングの特設ティーは、たいていこれより前にあります。</p>
+<div class="table-scroll">
+<table>
+  <tr><th>腕前</th><th>100ヤード進むと減る打数</th><th>前進4打が得になる距離</th></tr>
+  <tr><td>平均スコア90の人</td><td>0.66打</td><td><strong>約150ヤード前から</strong></td></tr>
+  <tr><td>ツアープロ</td><td>0.41打</td><td>約240ヤード前から</td></tr>
+</table>
+</div>
+<p>プロで計算すると、400ヤードのミドル（特設ティー残り150）でも差は0.04打で、ほとんど変わりません。<strong>上手な人ほど遠くからでも打数が増えにくいので、前に進む得が小さくなる</strong>のです。逆に、<strong>平均スコアが100、110の人ほど1ヤードの重みが大きく、前進4打の得は90の人より大きくなります</strong>（この腕前の数字は公開されていないので、向きだけを書いています）。</p>
+
+<h2>2打罰でフェアウェイから打つ決まり（E-5）との違い</h2>
+<p>2019年のゴルフ規則から、<strong>OBや紛失球のとき、2打罰で、球がなくなった辺りのフェアウェイの横から打てるローカルルール</strong>（モデルローカルルールE-5）があります。ゴルフ場や競技が採用している時だけ使えます。R&amp;Aは、仲間内のラウンドや一般の競技向きで、プロやトップアマの競技には向かないとしています。</p>
+<p>400ヤードのミドルで、200ヤード地点の辺りでOBになった場合を同じ式で計算すると、こうなります。</p>
+<div class="table-scroll">
+<table>
+  <tr><th>やり方</th><th>上がりまで</th></tr>
+  <tr><td>打ち直し</td><td>7.43打</td></tr>
+  <tr><td>2打罰でフェアウェイの横から（4打目、残り200）</td><td>7.11打</td></tr>
+  <tr><td><strong>前進4打（特設ティー残り150）</strong></td><td><strong>6.78打</strong></td></tr>
+</table>
+</div>
+<p>E-5は打ち直しより得ですが、特設ティーが球より前にあるなら、前進4打のほうがさらに得です。</p>
+
+<h2>まとめ：迷ったらこう決める</h2>
+<div class="example">
+  <p class="ttl">平均スコア90前後の人の目安</p>
+  <p><strong>ミドル・ロング</strong>：選べるなら前進4打。特設ティーがティーから150ヤード以上前なら得です。<br>
+  <strong>短いミドル</strong>（特設ティーが近い）：差は小さいので、どちらでもかまいません。<br>
+  <strong>ショート</strong>：前進3打なら前へ。前進4打は、特設ティーからパターで打てて、ホールが110ヤードより長いなら前へ。残り40ヤードの寄せが残るなら、打ち直しのほうが得です。</p>
+</div>
+<p>どのホールでOBが多いかを知っておくと、そもそもOBを打たない打ち方を選べます。一番の得は、前進4打を使わずに済むことです。</p>
+
+<h2>SQOREでの見方</h2>
+<div class="app-shot flip">
+  <div>
+    <p class="ttl">そのホールのOB率が、打つ前に出る</p>
+    <p>iPhone・Androidアプリの<a href="../">SQORE</a>は、同じゴルフ場を回ると、スコア画面にいま打つホールの<strong>自分の平均スコアとOB率</strong>を出します。ラウンドを保存していけば自動で貯まり、設定はいりません。</p>
+    <p><strong>「このホールは3回に1回OBを打っている」</strong>と分かれば、ドライバーを置いて刻む、という判断を打つ前にできます。タップすると、そのとき使ったクラブやティーショットの方向まで1ラウンドずつさかのぼれます（ホールごとの過去の記録はプレミアム）。</p>
+  </div>
+  <div class="shots">
+    <img src="../assets/ss8.webp" alt="いま打つホールの自分の平均スコアとOB率をスコア画面に自動表示するSQOREの画面" loading="lazy" width="415" height="900">
+    <img src="../assets/ss9.webp" alt="同じホールで過去に使ったクラブ・ティーショットの方向・OB・打数・パット数を1ラウンドずつ遡れるSQOREのホール履歴画面" loading="lazy" width="415" height="900">
+  </div>
+</div>
+
+<h2 id="method">この記事の検証方法</h2>
+<ul>
+  <li>平均スコア90の人の平均打数は、Broadie（2011）の論文にある式「2.79＋0.0066×ヤード」（ティーから上がりまで）を使いました。プロは同じ論文の表の値です。</li>
+  <li>特設ティーからの平均打数にも同じ式を使いました。プロの表では、ティーとフェアウェイで同じ距離なら差は0.01打しかないためです（160ヤードで2.99打と2.98打）。</li>
+  <li>ショートのグリーン近くの特設ティーは、この式では粗くなるので、ハンデ15の人の数字を使いました。パターで打てる所はピンまで約50フィートからのパット数（2.50打。Broadieの方式によるハンデ別の表、golfity.com）、残り15ヤードはArccosのハンデ15の人の約15ヤードのラフからの平均（2.68打）です。ハンデ15の人の160ヤードの平均（3.86打）は、平均スコア90の人の式（3.85打）とほぼ同じなので、同じ腕前として扱いました。残り40ヤードは表が見つからなかったので式で計算しています。</li>
+  <li>打ち直しは「2打＋ティーからの平均」、前進4打は「3打＋特設ティーからの平均」で出しています。</li>
+  <li>特設ティーの場所は、解説記事などにある目安の距離で置いています。実際の場所はゴルフ場ごとに違います。</li>
+  <li>平均スコア100・110の人の数字は、公開された資料が見つからなかったので計算していません。</li>
+</ul>
+<p class="note">出典：Mark Broadie「Assessing Golfer Performance on the PGA TOUR」（2011）。前進4打の扱いは各ゴルフ場のローカルルールのページ、E-5はR&amp;A「Committee Procedures」のモデルローカルルールE-5によります。</p>
