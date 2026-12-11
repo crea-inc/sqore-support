@@ -31,7 +31,7 @@
   "description": "ゴルフのオリンピック（握り）のルールと点数の計算方法。配点は金4・銀3・銅2・鉄1（ダイヤ5）、精算は「（自分の合計点×人数）−全員の合計点」。1ホールの早見表、3人のとき、火消し（消しゴム）などのローカルルールまで。",
   "inLanguage": "ja",
   "datePublished": "2026-07-12",
-  "dateModified": "2026-11-30",
+  "dateModified": "2026-12-11",
   "author": { "@type": "Organization", "name": "株式会社クレア" },
   "publisher": { "@type": "Organization", "name": "SQORE" },
   "mainEntityOfPage": "https://sqore-golf.com/rules/olympic.html"
@@ -155,7 +155,7 @@
 <main>
 <article>
 <h1>ゴルフの握り「オリンピック」のルールと計算方法</h1>
-<p class="updated">SQORE編集部 ｜ 2026年11月10日更新</p>
+<p class="updated">SQORE編集部 ｜ 2026年12月11日更新</p>
 
 <figure class="figure">
 <img src="../assets/photo/olympic-photo.webp" width="1200" height="675" alt="ピンの立ったカップのふちに止まったゴルフボール" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block">
@@ -346,6 +346,52 @@
     <li><strong>減点のルール（くず鉄など）</strong>: 「ポイント修正」にマイナスで入れて確定し、反映させるゲームを聞かれたら「オリンピック」を選びます。入れた点数がそのままオリンピックの点に足し引きされます（精算の式は通りません）。</li>
   </ul>
 </div>
+
+<h2 id="lose">メダルが取れない人の理由 — 遠くに乗せるか、寄せが残るか</h2>
+<p>オリンピックで負けが込む人には、<strong>グリーンには乗るけれどピンから遠い</strong>型と、<strong>グリーンを外して寄せが残る</strong>型があります。メダルの点数に「その距離から1パットで入る割合」を掛けると、理由が見えます（点数はアプリの既定の配点で、標準の配点の10倍です）。</p>
+<div class="table-scroll">
+<style>.olylose td:first-child{white-space:nowrap}</style>
+<table class="olylose">
+  <tr><th>位置</th><th>点数</th><th>1パットで入る割合</th><th>点数×入る割合</th></tr>
+  <tr><td>金・15m</td><td>40</td><td>1%</td><td>0.4</td></tr>
+  <tr><td>金・10m</td><td>40</td><td>2%</td><td>0.8</td></tr>
+  <tr><td>銀・6m</td><td>30</td><td>6%</td><td>1.9</td></tr>
+  <tr><td>銅・3m</td><td>20</td><td>25%</td><td>5.0</td></tr>
+  <tr><td>鉄・1.5m</td><td>10</td><td>62%</td><td>6.2</td></tr>
+  <tr><td>鉄・1m</td><td>10</td><td>80%</td><td>8.0</td></tr>
+</table>
+</div>
+<p>金は点数が一番高いのに、10メートルより遠いとほとんど入りません。<strong>10メートルの金より、1メートルの鉄のほうが10倍取れます</strong>。遠くに乗せた人は「金の権利があるのに取れない」ホールを重ねていきます。</p>
+<p>4人で18ホールを回す計算でも同じでした。ほかの3人は「ふつう」の人のまま、1人だけ打ち方を変えて10万ラウンドを回しています。</p>
+<div class="table-scroll">
+<table>
+  <tr><th>1人目の打ち方</th><th>精算の平均</th><th>負けで終わる</th><th>金の位置にいた</th></tr>
+  <tr><td>ふつう</td><td>±0</td><td>51%</td><td>25%</td></tr>
+  <tr><td>遠くに乗せがち</td><td><strong>−38</strong></td><td><strong>62%</strong></td><td>40%</td></tr>
+  <tr><td>ぎりぎり外しがち</td><td>+40</td><td>39%</td><td>17%</td></tr>
+</table>
+</div>
+<p>遠くに乗せがちな人は、金の位置にいた回数が一番多いのに、一番負けています。</p>
+<p>一方、グリーンを外すこと自体は損ではありません。外した人は寄せたあとの位置で順番が決まるので、寄せがピンに近ければ、入りやすい鉄や銅の位置に回ります。損か得かを分けるのは<strong>寄せの距離</strong>です。</p>
+<div class="table-scroll">
+<table>
+  <tr><th>外した人の寄せ（真ん中の値）</th><th>精算の平均</th><th>負けで終わる</th></tr>
+  <tr><td>2m</td><td>+89</td><td>26%</td></tr>
+  <tr><td>3m（ほかの3人と同じ）</td><td>+40</td><td>40%</td></tr>
+  <tr><td>4m</td><td>+3</td><td>50%</td></tr>
+  <tr><td>5m</td><td>−29</td><td>59%</td></tr>
+  <tr><td>6m</td><td>−51</td><td>66%</td></tr>
+</table>
+</div>
+<p>寄せが3メートル以内に止まるなら、無理にグリーンに乗せるより得です。<strong>4メートルを超えて残る人は、外すたびに損をします</strong>。オリンピックで点を取るのは、乗せた回数ではなく、1パットで届く距離に置いた回数です。</p>
+<h3>計算の確かめ方</h3>
+<ul>
+  <li>1パットで入る割合は、Shot Scope のハンデ別のデータ（6フィート＝約1.8メートル以内でスクラッチ87%・25ハンデ73%、6〜18フィート＝約1.8〜5.5メートルで31%・11%、18フィートより遠いとスクラッチ4%・15ハンデより上1%）の間に入るように、平均90前後の人として置きました。</li>
+  <li>「ふつう」の人：グリーンに乗る割合35%（乗った時の距離は真ん中で8メートル）、外したら寄せは真ん中で3メートル、チップイン2%。「遠くに乗せがち」は乗る割合45%・真ん中13メートル、「ぎりぎり外しがち」は乗る割合15%です。距離には毎回ばらつきを付けています。</li>
+  <li>全員がグリーンに乗ったあと、遠い順に金・銀・銅・鉄。配点はアプリの既定（ダイヤ50・金40・銀30・銅20・鉄10）、精算は（自分の合計点×4）−全員の合計点です。昇格・火消し・加点と減点のルールは入れていません。</li>
+  <li>計算のスクリプトはサイトのリポジトリの tools/nigiri_lose_sim.py です。</li>
+</ul>
+<p class="note">出典：MyGolfSpy「Shot Scope Case Study – Three-Putting Stats By Handicap」</p>
 
 <h2>アプリならメダルをタップするだけ</h2>
 <div class="app-shot">
