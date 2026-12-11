@@ -1,6 +1,6 @@
 <figure class="figure">
-<img src="../assets/photo/manga-double-par.webp" width="1200" height="675" alt="指を折って打数を数える人と、スコアカードを見て笑う友だちのイラスト" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block">
-<figcaption>PAR4で8打。これがダブルパーです。</figcaption>
+<img src="../assets/photo/double-par-photo.webp" width="1200" height="675" alt="バンカーから砂を飛ばして打つゴルファー" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block">
+<figcaption>大叩きのホールは、どこで打ち切る？（写真：Unsplash）</figcaption>
 </figure>
 <p class="intro"><strong>ダブルパーとは、そのホールのパーの2倍の打数のこと</strong>です。PAR3なら6打、PAR4なら8打、PAR5なら10打。よく似た<strong>ダブルボギー（パー＋2打）とは別物</strong>で、PAR5では3打も違います。ふだんのラウンドでは聞かない言葉ですが、<strong>コンペの打ち切り、新ペリアのハンデ計算、握りのルール</strong>の3つの場面で出てきます。それぞれで何が変わるのかをまとめます。</p>
 
@@ -19,6 +19,11 @@
   <p class="ttl">PAR3だけは、トリプルボギーと同じ数</p>
   <p>PAR3の6打は、パー＋3（トリプルボギー）でもあり、パー×2（ダブルパー）でもあります。握りで<strong>トリプルボギー以上とダブルパーに違う点</strong>を付けているときは、どちらで数えるかを先に決めておくと揉めません（→ <a href="point.html">ポイント制のルール</a>）。</p>
 </div>
+
+<figure class="figure">
+<img src="../assets/photo/manga-double-par.webp" width="1200" height="675" alt="指を折って打数を数える人と、スコアカードを見て笑う友だちのイラスト" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block">
+<figcaption>PAR4で8打。これがダブルパーです。</figcaption>
+</figure>
 
 <h2>ダブルパーが出てくる3つの場面</h2>
 
