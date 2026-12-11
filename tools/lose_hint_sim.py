@@ -106,6 +106,44 @@ def olympic(rounds=100_000):
               f"  単独で一番 {most_strict / lost:.1%}")
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and "leadoff" not in __import__("sys").argv:
     vegas()
     olympic()
+
+
+def leadoff(rounds=100_000):
+    """D 1番手のホール(1年分): 打つ順1・4番手が組む既定で、1番手(前のホールで一番少なかった人)の
+    ホールとほかのホールの、1ホールあたりの点の平均。最初のホール(前のホールが無い)は数えない。
+    2026-12-11 の結果(3万ラウンド): どの腕前でも1番手のほうが +0.2〜0.7pt 良い=不利ではないので、アプリには入れない。
+    `python3 tools/lose_hint_sim.py leadoff`"""
+    rng = random.Random(SEED + 30)
+    S, V = TYPES["安定"], TYPES["波あり"]
+    fields = {
+        "同じ腕前": [S, S, V, V],
+        "自分が5打うまい": [S] + [blend_shift(o, 0.28) for o in (S, V, S)],
+        "自分が5打下手": [S] + [blend_shift(o, -0.28) for o in (S, V, S)],
+        "自分が波あり・同じ腕前": [V, S, S, V],
+    }
+    print("\n1番手のホール(自分=0番の人)")
+    for name, dists in fields.items():
+        lead, other = [], []
+        for _ in range(rounds):
+            order = list(range(4))
+            rng.shuffle(order)
+            carry = 1
+            for k, par in enumerate(PARS):
+                s = [draw(rng, d, par) for d in dists]
+                A = [order[0], order[3]]
+                B = [order[1], order[2]]
+                r = vegas_hole([s[j] for j in A], [s[j] for j in B], par, carry=carry, detail=True)
+                mine = r["final"] if 0 in A else -r["final"]
+                if k > 0:
+                    (lead if order[0] == 0 else other).append(mine)
+                carry = carry + 1 if r["tie"] else 1
+                order = sorted(order, key=lambda i: (s[i], order.index(i)))
+        print(f"  [{name}] 1番手 {st.mean(lead):+.2f}pt({len(lead) / rounds:.1f}H/R)"
+              f"  ほか {st.mean(other):+.2f}pt  差 {st.mean(lead) - st.mean(other):+.2f}pt")
+
+
+if __name__ == "__main__" and "leadoff" in __import__("sys").argv:
+    leadoff(30_000)
