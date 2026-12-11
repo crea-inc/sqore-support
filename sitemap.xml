@@ -198,8 +198,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sqore-golf.com/rules/compe-tie.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sqore-golf.com/rules/nearpin.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
