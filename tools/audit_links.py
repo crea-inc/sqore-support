@@ -114,8 +114,7 @@ def ld_types(blocks):
 def collect():
     pages = {}
     for dp, dn, fn in os.walk(ROOT):
-        # tools/articles は記事の元ファイル(本文の断片)でページではない
-        dn[:] = [d for d in dn if not d.startswith(".") and os.path.relpath(os.path.join(dp, d), ROOT) != os.path.join("tools", "articles")]
+        dn[:] = [d for d in dn if not d.startswith(".")]
         for f in fn:
             if not f.endswith(".html"):
                 continue

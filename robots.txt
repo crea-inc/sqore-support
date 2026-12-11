@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /tools/articles/
 
 Sitemap: https://sqore-golf.com/sitemap.xml

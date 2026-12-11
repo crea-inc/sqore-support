@@ -1,11 +1,11 @@
-"""記事を <記事名>.json(題・説明文・質問など)と <記事名>.html(本文)から丸ごと組み立て、サイトの記事ファイルを書き換える。
+"""記事を <記事名>.json(題・説明文・質問など)と <記事名>.body(本文。サイトにページとして出ないよう .html にしない)から丸ごと組み立て、サイトの記事ファイルを書き換える。
 使い方: python3 tools/articles/build.py <記事名>
 本番の記事を直接直したら、ここの元ファイルにも同じ直しを入れる(作り直すと元ファイルの中身に戻るため)。"""
 import json, re, sys, os, html
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 A = os.path.dirname(os.path.abspath(__file__))
 spec = json.load(open(f'{A}/{sys.argv[1]}.json'))
-body = open(f'{A}/{sys.argv[1]}.html').read()
+body = open(f'{A}/{sys.argv[1]}.body').read()
 folder, slug = spec['path'].split('/')
 tpl_path, tpl_ct = {'score': ('score/bogey-on.html', 'score-bogey-on'), 'rules': ('rules/point.html', 'rules-point')}[folder]
 t = open(f'{R}/{tpl_path}').read()
