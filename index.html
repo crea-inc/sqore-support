@@ -227,8 +227,15 @@
     .topnav a { font-size: 11px; }
     .topnav .brand { font-size: 15px; gap: 6px; }
   }
-  @media (max-width: 440px) {
-    .topnav .brand { font-size: 0; gap: 0; }
+  /* スマホ: アイコンを外して「SQORE」の下に読み方「スコア」を添える(記事と同じ・12/13) */
+  @media (max-width: 640px) {
+    .topnav .brand img { display: none; }
+    .topnav .brand { font-size: 16px; line-height: 1.05; flex-direction: column; gap: 0; }
+    .topnav .brand::after { content: "スコア"; font-size: 10px; font-weight: 700; letter-spacing: .12em; opacity: .85; margin-top: 1px; }
+    .topnav { flex-wrap: nowrap; }
+  }
+  @media (max-width: 389px) {
+    .topnav .brand { font-size: 15px; }
   }
 
   /* ===== Hero ===== */
@@ -568,7 +575,7 @@
     <span class="brand"><img src="assets/icon_180.png" alt="">SQORE</span>
     <a href="guide/">使い方</a>
     <a href="score/">スコア管理</a>
-    <a href="rules/">ルール解説</a>
+    <a href="rules/">ルール</a>
     <a href="course/">ゴルフ場選び</a>
     <a href="column/">コラム</a>
     <a href="#pricing">料金</a>

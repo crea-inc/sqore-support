@@ -36,17 +36,20 @@
   }
   /* 読む人は40〜60代が多いので、スマホでは本文を18pxに(記事と同じ・12/13) */
   @media (max-width: 640px) { p, li { font-size: 18px; line-height: 1.85; } }
-  /* 帯を1行に詰める(記事と同じ・12/13): 「SQORE」の字はアイコンに重ねて隠す(押すとトップへ) */
+  /* 帯を1行に詰める(記事と同じ・12/13): アイコンを外して「SQORE」の下に読み方「スコア」を添える */
   @media (max-width: 640px) {
     header:first-of-type { padding: 8px 0 !important; }
-    header:first-of-type > div { position: relative; padding: 0 20px !important; gap: 10px !important; }
-    header:first-of-type > div > a { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; font-size: 0 !important; }
-    header:first-of-type nav { margin-left: auto; gap: 0 11px !important; flex-wrap: wrap; justify-content: flex-end; line-height: 1.4; }
+    header:first-of-type > div { padding: 0 16px !important; gap: 8px !important; }
+    header:first-of-type > div > img { display: none !important; }
+    header:first-of-type > div > a { font-size: 16px !important; line-height: 1.05; display: flex; flex-direction: column; align-items: center; flex: none; }
+    header:first-of-type > div > a::after { content: "スコア"; font-size: 10px; font-weight: 700; letter-spacing: .12em; opacity: .85; margin-top: 1px; }
+    header:first-of-type nav { margin-left: auto; gap: 0 11px !important; flex-wrap: nowrap; justify-content: flex-end; line-height: 1.4; }
     header:first-of-type nav a { white-space: nowrap; font-size: 13px !important; padding-block: 3px; }
   }
   @media (max-width: 380px) {
+    header:first-of-type > div > a { font-size: 15px !important; }
     header:first-of-type nav { gap: 0 8px !important; }
-    header:first-of-type nav a { font-size: 12px !important; }
+    header:first-of-type nav a { font-size: 12.5px !important; }
   }
 </style>
 <script type="application/ld+json">
@@ -135,7 +138,7 @@
     <a href="../" style="color: #fff; font-weight: 800; letter-spacing: .06em; font-size: 18px; text-decoration: none;">SQORE</a>
     <nav style="margin-left: auto; display: flex; gap: 18px;">
       <a href="../guide/" style="color: #fff; font-size: 13px; font-weight: 700; text-decoration: none;">使い方</a>
-      <a href="../rules/" style="color: #fff; font-size: 13px; font-weight: 700; text-decoration: none;">ルール解説</a>
+      <a href="../rules/" style="color: #fff; font-size: 13px; font-weight: 700; text-decoration: none;">ルール</a>
       <a href="../column/" style="color: #fff; font-size: 13px; font-weight: 700; text-decoration: none;">コラム</a>
       <a href="../support/" style="color: #fff; font-size: 13px; font-weight: 700; text-decoration: none;">サポート</a>
     </nav>
