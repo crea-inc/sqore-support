@@ -35,7 +35,37 @@
 
 <h2>ショート・ミドル・ロング別の結果</h2>
 <figure class="figure">
-<svg font-family="-apple-system,'Hiragino Sans',sans-serif" viewBox="0 0 440 380" width="440" height="380" role="img" aria-labelledby="z4t z4d" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;max-width:560px;display:block;margin:0 auto"><title id="z4t">OBの後、打ち直しと前進4打で上がりまでにかかる打数</title><desc id="z4d">平均スコア90の人の場合。PAR4とPAR5は前進4打のほうが少ない。PAR3は特設ティーが残り15ヤードなら前進4打が少し得。</desc><rect width="440" height="380" fill="#fff"/><text x="8" y="30" font-size="18" font-weight="700" fill="#1d1d1f">PAR3 160ヤード</text><text x="176" y="30" font-size="15" fill="#6e6e73">特設ティー 残り15</text><text x="84" y="63" text-anchor="end" font-size="16" fill="#1d1d1f">打ち直し</text><rect x="92" y="44" width="181.9" height="27" rx="6" fill="#9aa7b4"/><text x="279.9" y="64" font-size="16" font-weight="700" fill="#9aa7b4">5.85打</text><text x="84" y="97" text-anchor="end" font-size="16" fill="#1d1d1f">前進4打</text><rect x="92" y="78" width="177.3" height="27" rx="6" fill="#1479d2"/><text x="275.3" y="98" font-size="16" font-weight="700" fill="#1479d2">5.70打</text><text x="84" y="131" text-anchor="end" font-size="16" fill="#1d1d1f">前進3打</text><rect x="92" y="112" width="146.2" height="27" rx="6" fill="#0b5cab"/><text x="244.2" y="132" font-size="16" font-weight="700" fill="#0b5cab">4.70打</text><text x="8" y="176" font-size="18" font-weight="700" fill="#1d1d1f">PAR4 400ヤード</text><text x="176" y="176" font-size="15" fill="#6e6e73">特設ティー 残り150</text><text x="84" y="209" text-anchor="end" font-size="16" fill="#1d1d1f">打ち直し</text><rect x="92" y="190" width="231.2" height="27" rx="6" fill="#9aa7b4"/><text x="329.2" y="210" font-size="16" font-weight="700" fill="#9aa7b4">7.43打</text><text x="84" y="243" text-anchor="end" font-size="16" fill="#1d1d1f">前進4打</text><rect x="92" y="224" width="210.9" height="27" rx="6" fill="#1479d2"/><text x="308.9" y="244" font-size="16" font-weight="700" fill="#1479d2">6.78打</text><text x="8" y="288" font-size="18" font-weight="700" fill="#1d1d1f">PAR5 520ヤード</text><text x="176" y="288" font-size="15" fill="#6e6e73">特設ティー 残り250</text><text x="84" y="321" text-anchor="end" font-size="16" fill="#1d1d1f">打ち直し</text><rect x="92" y="302" width="255.8" height="27" rx="6" fill="#9aa7b4"/><text x="353.8" y="322" font-size="16" font-weight="700" fill="#9aa7b4">8.22打</text><text x="84" y="355" text-anchor="end" font-size="16" fill="#1d1d1f">前進4打</text><rect x="92" y="336" width="231.5" height="27" rx="6" fill="#1479d2"/><text x="329.5" y="356" font-size="16" font-weight="700" fill="#1479d2">7.44打</text></svg>
+<svg font-family="-apple-system,'Hiragino Sans',sans-serif" viewBox="0 0 360 448" role="img" aria-labelledby="z4t z4d" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;margin:0 auto">
+<title id="z4t">OBの後、打ち直しと前進4打で上がりまでにかかる打数</title><desc id="z4d">平均スコア90の人の場合。PAR4とPAR5は前進4打のほうが少ない。PAR3は特設ティーが残り15ヤードなら前進4打が少し得。</desc>
+<rect width="360" height="448" fill="#fff"/>
+<text x="16" y="34" font-size="19" font-weight="700" fill="#1d1d1f">PAR3 160ヤード</text>
+<text x="16" y="56" font-size="16" fill="#6e6e73">特設ティー 残り15</text>
+<text x="78" y="89" font-size="16" fill="#1d1d1f" text-anchor="end">打ち直し</text>
+<rect x="86" y="70" width="140.4" height="26" rx="6" fill="#9aa7b4"/>
+<text x="232.4" y="90" font-size="16" font-weight="700" fill="#9aa7b4">5.85打</text>
+<text x="78" y="123" font-size="16" fill="#1d1d1f" text-anchor="end">前進4打</text>
+<rect x="86" y="104" width="136.8" height="26" rx="6" fill="#1479d2"/>
+<text x="228.8" y="124" font-size="16" font-weight="700" fill="#1479d2">5.70打</text>
+<text x="78" y="157" font-size="16" fill="#1d1d1f" text-anchor="end">前進3打</text>
+<rect x="86" y="138" width="112.8" height="26" rx="6" fill="#0b5cab"/>
+<text x="204.8" y="158" font-size="16" font-weight="700" fill="#0b5cab">4.70打</text>
+<text x="16" y="198" font-size="19" font-weight="700" fill="#1d1d1f">PAR4 400ヤード</text>
+<text x="16" y="220" font-size="16" fill="#6e6e73">特設ティー 残り150</text>
+<text x="78" y="253" font-size="16" fill="#1d1d1f" text-anchor="end">打ち直し</text>
+<rect x="86" y="234" width="178.3" height="26" rx="6" fill="#9aa7b4"/>
+<text x="270.3" y="254" font-size="16" font-weight="700" fill="#9aa7b4">7.43打</text>
+<text x="78" y="287" font-size="16" fill="#1d1d1f" text-anchor="end">前進4打</text>
+<rect x="86" y="268" width="162.7" height="26" rx="6" fill="#1479d2"/>
+<text x="254.7" y="288" font-size="16" font-weight="700" fill="#1479d2">6.78打</text>
+<text x="16" y="328" font-size="19" font-weight="700" fill="#1d1d1f">PAR5 520ヤード</text>
+<text x="16" y="350" font-size="16" fill="#6e6e73">特設ティー 残り250</text>
+<text x="78" y="383" font-size="16" fill="#1d1d1f" text-anchor="end">打ち直し</text>
+<rect x="86" y="364" width="197.3" height="26" rx="6" fill="#9aa7b4"/>
+<text x="289.3" y="384" font-size="16" font-weight="700" fill="#9aa7b4">8.22打</text>
+<text x="78" y="417" font-size="16" fill="#1d1d1f" text-anchor="end">前進4打</text>
+<rect x="86" y="398" width="178.6" height="26" rx="6" fill="#1479d2"/>
+<text x="270.6" y="418" font-size="16" font-weight="700" fill="#1479d2">7.44打</text>
+</svg>
 <figcaption>平均スコア90の人が、OBの後に上がるまでにかかる打数（OBの1打・罰打を含む）。短いほど得です。<br><span class="note">Broadie（2011）の式「2.79＋0.0066×ヤード」から計算。ショートの特設ティー（残り15ヤード）からは、ハンデ15の人の寄せの平均（2.7打）を使っています。</span></figcaption>
 </figure>
 <div class="table-scroll">

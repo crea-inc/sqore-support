@@ -41,12 +41,12 @@ h1 { font-size: 27px; font-weight: 800; line-height: 1.4; margin: 18px 0 6px; }
 .updated { font-size: 12px; color: var(--gray); margin-bottom: 18px; }
 .intro {
   background: #fff; border-left: 4px solid var(--blue); border-radius: 0 12px 12px 0;
-  padding: 16px 20px; font-size: 15px; margin-bottom: 28px;
+  padding: 16px 20px; font-size: 17px; margin-bottom: 28px;
   box-shadow: 0 3px 14px rgba(11,92,171,.07);
 }
 h2 { font-size: 21px; font-weight: 800; margin: 40px 0 12px; padding-left: 12px; border-left: 5px solid var(--blue); line-height: 1.4; }
-h3 { font-size: 16px; font-weight: 700; margin: 22px 0 6px; color: var(--blue-deep); }
-p, li { font-size: 15px; }
+h3 { font-size: 18px; font-weight: 700; margin: 22px 0 6px; color: var(--blue-deep); }
+p, li { font-size: 17px; }
 ul, ol { padding-left: 24px; margin: 10px 0; }
 li { margin: 4px 0; }
 
@@ -54,22 +54,23 @@ li { margin: 4px 0; }
   background: #fff; border-radius: 14px; padding: 18px 22px; margin: 14px 0;
   box-shadow: 0 3px 14px rgba(11,92,171,.07);
 }
-.example .ttl { font-weight: 800; color: var(--blue-deep); font-size: 14px; margin-bottom: 8px; }
-.example p { font-size: 14px; }
+.example .ttl { font-weight: 800; color: var(--blue-deep); font-size: 16px; margin-bottom: 8px; }
+.example p { font-size: 16px; }
 
-table { border-collapse: collapse; width: 100%; margin: 12px 0; background: #fff; border-radius: 10px; overflow: hidden; font-size: 14px; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; background: #fff; border-radius: 10px; overflow: hidden; font-size: 15px; }
 th, td { padding: 8px 12px; border-bottom: 1px solid #eef1f5; text-align: left; }
-th { background: #eaf3fc; color: var(--blue-deep); font-size: 13px; }
+th { background: #eaf3fc; color: var(--blue-deep); font-size: 14px; }
 .table-scroll { overflow-x: auto; }
 
-.note { font-size: 13px; color: var(--gray); }
+.note { font-size: 14px; color: var(--gray); }
 
 .figure {
   background: #fff; border-radius: 14px; padding: 14px 16px 8px; margin: 18px 0;
   box-shadow: 0 3px 14px rgba(11,92,171,.07);
 }
-.figure svg { width: 100%; height: auto; display: block; }
-.figure figcaption { font-size: 13px; color: var(--gray); margin-top: 6px; line-height: 1.7; }
+.figure svg { width: 100%; max-width: 520px; height: auto; display: block; margin: 0 auto; }
+/* 図はスマホ幅(viewBox の横 360)で描く。パソコンでは 520px まで */
+.figure figcaption { font-size: 14px; color: var(--gray); margin-top: 6px; line-height: 1.7; }
 .figure figcaption strong { color: var(--blue-deep); }
 
 .toc {
@@ -78,7 +79,7 @@ th { background: #eaf3fc; color: var(--blue-deep); font-size: 13px; }
 }
 .toc .ttl { font-weight: 800; color: var(--blue-deep); font-size: 14px; margin-bottom: 8px; }
 .toc ol { margin: 0; padding-left: 20px; }
-.toc li { font-size: 14px; margin: 3px 0; }
+.toc li { font-size: 16px; margin: 3px 0; }
 .toc a { color: var(--ink); text-decoration: none; }
 .toc a:hover { color: var(--blue); text-decoration: underline; }
 
@@ -121,8 +122,8 @@ th { background: #eaf3fc; color: var(--blue-deep); font-size: 13px; }
 }
 
 .faq details { background: #fff; border-radius: 12px; padding: 14px 18px; margin: 10px 0; box-shadow: 0 3px 14px rgba(11,92,171,.07); }
-.faq summary { font-weight: 700; font-size: 14px; cursor: pointer; }
-.faq p { font-size: 14px; color: var(--gray); margin-top: 8px; }
+.faq summary { font-weight: 700; font-size: 16px; cursor: pointer; }
+.faq p { font-size: 16px; color: var(--gray); margin-top: 8px; }
 
 .related { margin-top: 40px; }
 .related ul { list-style: none; padding: 0; display: grid; gap: 8px; }
@@ -236,9 +237,9 @@ h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px
 @keyframes sq-bump { 40% { transform: scale(1.28); } }
 @keyframes sq-flash { from { background-color: #fff3c4; } }
 
-/* スマホでは本文を iPhone の標準(17pt)に近づける。小さい字は14px より下にしない */
+/* 読む人は40〜60代が多い。スマホの本文は18px・小さい字も14px より下にしない */
 @media (max-width: 640px) {
-  .intro, p, li { font-size: 17px; line-height: 1.85; }
+  .intro, p, li { font-size: 18px; line-height: 1.85; }
   h1 { font-size: 25px; }
   h2 { font-size: 21px; }
   h3 { font-size: 18px; }

@@ -8,23 +8,24 @@
 <h2>打数は悪くないのに負けるラウンドは、どのくらいある？</h2>
 <p>ラスベガスで自分の点がマイナスで終わったラウンドを集め、そのうち自分の打数が4人の平均以下だった割合を出しました。</p>
 <figure class="figure">
-<svg viewBox="0 0 700 300" role="img" aria-labelledby="nlt nld" xmlns="http://www.w3.org/2000/svg"><title id="nlt">負けたラウンドのうち、打数が4人の平均以下だった割合</title><desc id="nld">ほかの3人が5打下手なら82％、同じ腕前なら42％、5打うまいなら8％。</desc><rect width="700" height="300" fill="#ffffff"/>
-<text x="24" y="36" font-size="19" fill="#1d1d1f" font-weight="700">負けたラウンドのうち、打数が4人の平均以下だった割合</text>
-<text x="24" y="92" font-size="17" fill="#1d1d1f">ほかの3人が</text>
-<text x="24" y="114" font-size="17" fill="#1d1d1f">5打下手</text>
-<rect x="150" y="74" width="440" height="46" rx="8" fill="#eaf3fc"/>
-<rect x="150" y="74" width="361" height="46" rx="8" fill="#0b5cab"/>
-<text x="604" y="106" font-size="24" fill="#0b5cab" font-weight="700">82%</text>
-<text x="24" y="172" font-size="17" fill="#1d1d1f">ほかの3人と</text>
-<text x="24" y="194" font-size="17" fill="#1d1d1f">同じ腕前</text>
-<rect x="150" y="154" width="440" height="46" rx="8" fill="#eaf3fc"/>
-<rect x="150" y="154" width="185" height="46" rx="8" fill="#0b5cab"/>
-<text x="604" y="186" font-size="24" fill="#0b5cab" font-weight="700">42%</text>
-<text x="24" y="252" font-size="17" fill="#1d1d1f">ほかの3人が</text>
-<text x="24" y="274" font-size="17" fill="#1d1d1f">5打うまい</text>
-<rect x="150" y="234" width="440" height="46" rx="8" fill="#eaf3fc"/>
-<rect x="150" y="234" width="35" height="46" rx="8" fill="#0b5cab"/>
-<text x="604" y="266" font-size="24" fill="#0b5cab" font-weight="700">8%</text>
+<svg viewBox="0 0 360 360" role="img" aria-labelledby="nlt nld" xmlns="http://www.w3.org/2000/svg">
+<title id="nlt">負けたラウンドのうち、打数が4人の平均以下だった割合</title>
+<desc id="nld">ほかの3人が5打下手なら82％、同じ腕前なら42％、5打うまいなら8％。</desc>
+<rect width="360" height="360" fill="#ffffff"/>
+<text x="20" y="30" font-size="20" font-weight="700" fill="#1d1d1f">負けたラウンドのうち、</text>
+<text x="20" y="56" font-size="20" font-weight="700" fill="#1d1d1f">打数が4人の平均以下だった割合</text>
+<text x="20" y="100" font-size="18" fill="#1d1d1f">ほかの3人が5打下手</text>
+<rect x="20" y="112" width="250" height="42" rx="8" fill="#eaf3fc"/>
+<rect x="20" y="112" width="205.0" height="42" rx="8" fill="#0b5cab"/>
+<text x="282" y="144" font-size="26" font-weight="700" fill="#0b5cab">82%</text>
+<text x="20" y="188" font-size="18" fill="#1d1d1f">ほかの3人と同じ腕前</text>
+<rect x="20" y="200" width="250" height="42" rx="8" fill="#eaf3fc"/>
+<rect x="20" y="200" width="105.0" height="42" rx="8" fill="#0b5cab"/>
+<text x="282" y="232" font-size="26" font-weight="700" fill="#0b5cab">42%</text>
+<text x="20" y="276" font-size="18" fill="#1d1d1f">ほかの3人が5打うまい</text>
+<rect x="20" y="288" width="250" height="42" rx="8" fill="#eaf3fc"/>
+<rect x="20" y="288" width="20.0" height="42" rx="8" fill="#0b5cab"/>
+<text x="282" y="320" font-size="26" font-weight="700" fill="#0b5cab">8%</text>
 </svg>
 <figcaption>ラスベガス（アプリの既定ルール）で各10万ラウンド。打数の分け方は仮に決めたもので、実際のラウンドの記録を集めた数字ではありません。</figcaption>
 </figure>
