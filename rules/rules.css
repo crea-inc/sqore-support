@@ -235,3 +235,20 @@ h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px
 @keyframes sq-pop { from { opacity: 0; transform: scale(.6) rotate(-9deg); } 60% { opacity: 1; } to { transform: scale(1) rotate(-2deg); } }
 @keyframes sq-bump { 40% { transform: scale(1.28); } }
 @keyframes sq-flash { from { background-color: #fff3c4; } }
+
+/* スマホでは本文を iPhone の標準(17pt)に近づける。小さい字は14px より下にしない */
+@media (max-width: 640px) {
+  .intro, p, li { font-size: 17px; line-height: 1.85; }
+  h1 { font-size: 25px; }
+  h2 { font-size: 21px; }
+  h3 { font-size: 18px; }
+  .example .ttl, .toc .ttl, .app-shot .ttl { font-size: 16px; }
+  .example p, .toc li, .app-shot p, .faq summary, .faq p, .related a, .cta p { font-size: 16px; }
+  table { font-size: 15px; }
+  th { font-size: 14px; }
+  .note, .figure figcaption, .cta .score-note { font-size: 14px; }
+  .related a small, .app-shot .cap, .updated, nav.crumb { font-size: 13px; }
+  .rule-cards p { font-size: 15px; }
+  .score-links a .rt { font-size: 16px; }
+  .score-links a .rd { font-size: 14px; }
+}
