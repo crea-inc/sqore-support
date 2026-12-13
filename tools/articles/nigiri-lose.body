@@ -1,5 +1,10 @@
 <p class="intro"><strong>ゴルフの握りは、打数が悪くなくても負けます。</strong>同じ腕前の4人でラスベガスを10万ラウンド計算すると、<strong>負けたラウンドの42％は、自分の打数が4人の平均以下</strong>でした（毎ホールをボギー前後でまとめる人の場合。波がある人は28％）。<br><br>負け方には型があります。ラスベガスの<strong>組み合わせ</strong>、<strong>キャリー中の大たたき</strong>、オリンピックの<strong>メダルの色</strong>、ホールベストの<strong>たまったホール</strong>の4つです。どのくらい起きるのか、打ち方を変えるべきなのかを、アプリと同じ式の計算とルールから確かめました。</p>
 
+<figure class="figure">
+<img src="../assets/photo/nigiri-lose-photo.webp" width="1200" height="675" alt="晴れた日のグリーンでプレーする3人のゴルファー" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block">
+<figcaption>同じ組で回っても、握りの勝ち負けは打数だけでは決まりません。（写真：Unsplash）</figcaption>
+</figure>
+
 <h2>打数は悪くないのに負けるラウンドは、どのくらいある？</h2>
 <p>ラスベガスで自分の点がマイナスで終わったラウンドを集め、そのうち自分の打数が4人の平均以下だった割合を出しました。</p>
 <figure class="figure">
@@ -32,6 +37,11 @@
 </table>
 </div>
 <p>同じ腕前の4人なら、全部のラウンドの約5回に1回は「打数は平均以下なのに負け」です。相手より5打うまくても3回に1回は負け、その8割は打数が平均以下です。</p>
+
+<figure class="figure">
+<img src="../assets/photo/manga-nigiri-lose.webp" width="1200" height="675" alt="ラウンド後のカートの横で、笑う3人の中、白い紙を見て首をかしげるゴルファーのイラスト" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block">
+<figcaption>打数は悪くないのに、握りは負け。よくある型を4つに分けました。</figcaption>
+</figure>
 
 <h2>型1：ラスベガスの組み合わせ</h2>
 <p>ラスベガスは2人1組で、チームの打数を並べた2桁の数字を比べます。アプリの既定では、組は打つ順の1・4番目と2・3番目で、打つ順は前のホールの打数で入れ替わります。つまり、<strong>誰と組むかはホールごとに変わり、自分では選べません</strong>。</p>
