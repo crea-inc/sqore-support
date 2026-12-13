@@ -114,7 +114,7 @@
 </script>
 <style>
   /* 機能比較表: SQOREの列を色で分け、記号は色で見分ける */
-  table.cmp { font-size: 13px; }
+  table.cmp { font-size: 15px; }
   /* 項目名の行をスクロール中も上に残す。角の丸めはセル側で行う（表のoverflow:hiddenがあると貼り付かないため） */
   table.cmp { overflow: visible; border-collapse: separate; border-spacing: 0; }
   .table-scroll:has(> table.cmp) { overflow: visible; }  /* 320px幅でもはみ出さないので横スクロール箱を外す */
@@ -127,19 +127,24 @@
   table.cmp th:first-child, table.cmp td:first-child { text-align: left; padding-left: 12px; font-weight: 700; color: var(--ink); width: 34%; }
   table.cmp th.sq, table.cmp td.sq { background: #eef6ff; }
   table.cmp th.sq { background: var(--blue); color: #fff; }
-  table.cmp tr.grp td { background: #f4f7fb; color: var(--gray); font-size: 12px; font-weight: 700; text-align: left; padding: 5px 12px; }
+  table.cmp tr.grp td { background: #f4f7fb; color: var(--gray); font-size: 14px; font-weight: 700; text-align: left; padding: 5px 12px; }
   table.cmp .o { color: #1a8a4a; font-weight: 700; font-size: 15px; }
   table.cmp .t { color: #c27c00; font-weight: 700; font-size: 15px; }
   table.cmp .x { color: #b9c0ca; font-size: 15px; }
-  table.cmp small { display: block; font-size: 11px; color: var(--gray); line-height: 1.4; margin-top: 2px; }
+  table.cmp small { display: block; font-size: 13px; color: var(--gray); line-height: 1.4; margin-top: 2px; }
   @media (max-width: 600px) {
-    table.cmp { font-size: 12px; table-layout: fixed; }
+    table.cmp { font-size: 13px; table-layout: fixed; }
     table.cmp th, table.cmp td { padding: 7px 3px; }
     table.cmp th:first-child, table.cmp td:first-child { padding-left: 8px; width: 30%; }
-    table.cmp th { font-size: 11px; }
-    table.cmp small { font-size: 10px; letter-spacing: -.02em; }
+    table.cmp th { font-size: 13px; }
+    table.cmp small { font-size: 12px; letter-spacing: -.02em; }
   }
-  .cmp-legend { font-size: 12px; color: var(--gray); margin-top: -4px; }
+  @media (max-width: 380px) {  /* 360幅で「数字キー」が途中で切れないように */
+    table.cmp { font-size: 12px; }
+    table.cmp th { font-size: 12px; }
+    table.cmp small { font-size: 11px; }
+  }
+  .cmp-legend { font-size: 14px; color: var(--gray); margin-top: -4px; }
 </style>
 <link rel="stylesheet" href="../assets/footer.css">
 </head>

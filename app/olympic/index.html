@@ -117,8 +117,8 @@
 .steps li { background: #fff; border-radius: 12px; padding: 14px 16px 14px 52px; margin: 10px 0; position: relative; box-shadow: 0 3px 14px rgba(11,92,171,.07); }
 .steps li::before { counter-increment: n; content: counter(n); position: absolute; left: 14px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
 .demo-wrap { margin: 22px 0; }
-.demo-cap { text-align: center; font-size: 14px; font-weight: 800; color: var(--blue-deep); margin-bottom: 10px; }
-.demo-cap small { display: block; font-weight: 400; font-size: 12px; color: var(--gray); margin-top: 2px; }
+.demo-cap { text-wrap: balance; text-align: center; font-size: 16px; font-weight: 800; color: var(--blue-deep); margin-bottom: 10px; }
+.demo-cap small { display: block; font-weight: 400; font-size: 14px; color: var(--gray); margin-top: 2px; }
 .phone { max-width: 360px; margin: 0 auto; background: #111; border-radius: 46px; padding: 10px; box-shadow: 0 18px 44px rgba(11,44,71,.35); }
 .screen { position: relative; border-radius: 38px; overflow: hidden; background: linear-gradient(180deg, #2596e0, #0b5cab); -webkit-user-select: none; user-select: none; }
 .sb { display: flex; justify-content: space-between; color: #fff; font-size: 13px; font-weight: 700; padding: 12px 24px 0; }
@@ -180,18 +180,18 @@
 .stamp .card .num { font-size: 18px; font-weight: 800; color: #1c1c1e; margin: 2px 0; }
 .stamp .card .pt { font-size: 17px; font-weight: 800; color: var(--blue-deep); }
 .stamp .card .note2 { font-size: 11px; color: var(--gray); margin-top: 4px; }
-.demo-note { font-size: 13px; color: var(--gray); margin-top: 12px; text-align: center; }
+.demo-note { font-size: 15px; color: var(--gray); margin-top: 12px; text-align: center; }
 .demo-rules { max-width: 380px; margin: 14px auto 0; background: #fff; border-radius: 14px; padding: 14px 18px; box-shadow: 0 3px 14px rgba(11,92,171,.07); }
-.demo-rules .t { font-size: 13px; font-weight: 800; color: var(--blue-deep); text-align: center; margin-bottom: 8px; }
+.demo-rules .t { font-size: 16px; font-weight: 800; color: var(--blue-deep); text-align: center; margin-bottom: 8px; }
 .rules-pair { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: flex-start; margin-top: 14px; }
 .rules-pair .demo-rules { margin: 0; flex: 1 1 300px; }
 .rules-pair .cards { flex: 1 1 300px; max-width: 380px; display: grid; gap: 14px; }
 .rules-pair .cards .demo-rules { max-width: none; }
 .rule-shot { flex: 0 1 218px; margin: 0; text-align: center; }
 .rule-shot img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 22px rgba(11,92,171,.16); }
-.rule-shot figcaption { font-size: 11px; color: var(--gray); margin-top: 6px; line-height: 1.5; }
-.demo-rules h2.t { font-size: 13px; font-weight: 800; color: var(--blue-deep); text-align: center; margin: 0 0 8px; padding: 0; border: none; }
-.demo-rules .dr { display: flex; gap: 10px; font-size: 12.5px; padding: 4px 0; border-bottom: 1px solid #f0f2f5; }
+.rule-shot figcaption { font-size: 14px; color: var(--gray); margin-top: 6px; line-height: 1.5; }
+.demo-rules h2.t { font-size: 16px; font-weight: 800; color: var(--blue-deep); text-align: center; margin: 0 0 8px; padding: 0; border: none; }
+.demo-rules .dr { display: flex; gap: 10px; font-size: 14px; padding: 4px 0; border-bottom: 1px solid #f0f2f5; }
 .demo-rules .dr:last-child { border-bottom: none; }
 .demo-rules .dr b { flex: none; width: 84px; color: var(--gray); font-weight: 700; }
 .demo-rules .dr span { color: #1c1c1e; }
@@ -209,7 +209,7 @@
 .oc-seg button[aria-pressed="true"] { background: #fff; color: var(--blue-deep); box-shadow: 0 2px 6px rgba(0,0,0,.12); }
 .oc-sheet { padding: 12px; }
 .oc-card { background: #fff; border-radius: 14px; padding: 4px 12px; margin-bottom: 10px; }
-.oc-sec { font-size: 11px; font-weight: 700; color: #7c8794; margin: 8px 2px 4px; }
+.oc-sec { font-size: 13px; font-weight: 700; color: #7c8794; margin: 8px 2px 4px; }
 .oc-pts { padding: 10px 12px 10px; }
 .oc-pts-g, .oc-mrow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
 .oc-app[data-oc-n="2"] .oc-pts-g, .oc-app[data-oc-n="3"] .oc-pts-g,
@@ -220,7 +220,7 @@
 .oc-pt input { width: 100%; min-width: 0; font-family: inherit; font-size: 16px; font-weight: 800; color: #1c1c1e; text-align: center; border: 1.5px solid #dde3ea; border-radius: 10px; padding: 5px 0; background: #f7f9fb; -moz-appearance: textfield; appearance: textfield; }
 .oc-pt input::-webkit-outer-spin-button, .oc-pt input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 .oc-pt input:focus { outline: none; border-color: var(--blue); background: #fff; }
-.oc-pnote { font-size: 11px; color: var(--gray); margin-top: 8px; text-align: center; line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+.oc-pnote { font-size: 13px; color: var(--gray); margin-top: 8px; text-align: center; line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
 .oc-ic { width: 14px; height: 14px; border-radius: 50%; flex: none; display: inline-block; }
 .oc-ic-d { border-radius: 2px; transform: rotate(45deg) scale(.82); background: #00a6d9; }
 .oc-ic-g { background: #d19b26; } .oc-ic-s { background: #8c949e; } .oc-ic-b { background: #b0713b; } .oc-ic-i { background: #3a3a3c; }
@@ -266,7 +266,7 @@
 .oc-msg { font-size: 14px; font-weight: 700; color: #c0392b; text-align: center; padding: 6px 0; }
 .oc-reset { display: block; margin: 0 auto 4px; background: none; border: none; color: #7c8794; font-family: inherit; font-size: 13px; font-weight: 700; padding: 8px 16px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .oc-go { max-width: 480px; margin: 16px auto 0; background: #fff; border-radius: 16px; padding: 18px 18px 20px; border-top: 3px solid var(--blue); box-shadow: 0 3px 14px rgba(11,92,171,.07); text-align: center; }
-.oc-go p { font-size: 14px; }
+.oc-go p { font-size: 16px; }
 .oc-go .oc-go-t { font-size: 15px; font-weight: 800; color: var(--blue-deep); margin-bottom: 4px; }
 @media (prefers-reduced-motion: no-preference) {
   .oc-tile, .oc-minus, .oc-calc { transition: transform .12s ease, background-color .15s, border-color .15s; }

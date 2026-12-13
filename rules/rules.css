@@ -22,9 +22,9 @@ header.site {
 header.site .wrap { display: flex; align-items: center; gap: 12px; }
 header.site img { width: 34px; height: 34px; border-radius: 8px; }
 header.site a { color: #fff; text-decoration: none; font-weight: 800; letter-spacing: .06em; font-size: 18px; }
-header.site .tag { font-size: 12px; opacity: .85; }
+header.site .tag { font-size: 13px; opacity: .85; }
 header.site nav.topnav { margin-left: auto; display: flex; gap: 16px; flex-wrap: wrap; justify-content: flex-end; row-gap: 2px; }
-header.site nav.topnav a { font-size: 13px; font-weight: 700; letter-spacing: 0; white-space: nowrap; padding-block: 4px; }
+header.site nav.topnav a { font-size: 14px; font-weight: 700; letter-spacing: 0; white-space: nowrap; padding-block: 4px; }
 header.site nav.topnav a:hover { text-decoration: underline; }
 @media (max-width: 560px) {
   header.site .tag { display: none; }
@@ -32,13 +32,13 @@ header.site nav.topnav a:hover { text-decoration: underline; }
   header.site nav.topnav a { font-size: 12px; }
 }
 
-nav.crumb { font-size: 12px; color: var(--gray); padding: 14px 0 0; }
+nav.crumb { font-size: 14px; color: var(--gray); padding: 14px 0 0; }
 nav.crumb a { color: var(--blue); text-decoration: none; padding-block: 5px; }
 nav.crumb a:hover { text-decoration: underline; }
 
 article { padding: 8px 0 56px; }
 h1 { font-size: 27px; font-weight: 800; line-height: 1.4; margin: 18px 0 6px; }
-.updated { font-size: 12px; color: var(--gray); margin-bottom: 18px; }
+.updated { font-size: 14px; color: var(--gray); margin-bottom: 18px; }
 .intro {
   background: #fff; border-left: 4px solid var(--blue); border-radius: 0 12px 12px 0;
   padding: 16px 20px; font-size: 17px; margin-bottom: 28px;
@@ -61,10 +61,12 @@ li { margin: 4px 0; }
 
 table { border-collapse: collapse; width: 100%; margin: 12px 0; background: #fff; border-radius: 10px; overflow: hidden; font-size: 15px; }
 th, td { padding: 8px 12px; border-bottom: 1px solid #eef1f5; text-align: left; }
-th { background: #eaf3fc; color: var(--blue-deep); font-size: 14px; }
+th { background: #eaf3fc; color: var(--blue-deep); font-size: 15px; }
+table small { font-size: 13px; }
+@media (max-width: 380px) { table small { font-size: smaller; } }  /* 360幅で表が数pxだけ横に動かないように */
 .table-scroll { overflow-x: auto; }
 
-.note { font-size: 14px; color: var(--gray); }
+.note { font-size: 15px; color: var(--gray); }
 
 .figure {
   background: #fff; border-radius: 14px; padding: 14px 16px 8px; margin: 18px 0;
@@ -72,14 +74,14 @@ th { background: #eaf3fc; color: var(--blue-deep); font-size: 14px; }
 }
 .figure svg { width: 100%; max-width: 520px; height: auto; display: block; margin: 0 auto; }
 /* 図はスマホ幅(viewBox の横 360)で描く。パソコンでは 520px まで */
-.figure figcaption { font-size: 14px; color: var(--gray); margin-top: 6px; line-height: 1.7; }
+.figure figcaption { font-size: 15px; color: var(--gray); margin-top: 6px; line-height: 1.7; }
 .figure figcaption strong { color: var(--blue-deep); }
 
 .toc {
   background: #fff; border-radius: 14px; padding: 16px 20px; margin: 22px 0 30px;
   box-shadow: 0 3px 14px rgba(11,92,171,.07);
 }
-.toc .ttl { font-weight: 800; color: var(--blue-deep); font-size: 14px; margin-bottom: 8px; }
+.toc .ttl { font-weight: 800; color: var(--blue-deep); font-size: 15px; margin-bottom: 8px; }
 .toc ol { margin: 0; padding-left: 20px; }
 .toc li { font-size: 16px; margin: 3px 0; }
 .toc a { color: var(--ink); text-decoration: none; }
@@ -94,8 +96,8 @@ th { background: #eaf3fc; color: var(--blue-deep); font-size: 14px; }
 }
 .app-shot img { width: 195px; flex: none; border-radius: 12px; box-shadow: 0 6px 18px rgba(11,92,171,.18); }
 .app-shot .ttl { font-weight: 800; color: var(--blue-deep); font-size: 15px; margin-bottom: 8px; }
-.app-shot p { font-size: 14px; }
-.app-shot .cap { font-size: 12px; color: var(--gray); margin-top: 8px; }
+.app-shot p { font-size: 16px; }
+.app-shot .cap { font-size: 14px; color: var(--gray); margin-top: 8px; }
 @media (max-width: 560px) {
   .app-shot { flex-direction: column-reverse; gap: 16px; }
   .app-shot img { width: min(190px, 54vw); align-self: center; }
@@ -106,8 +108,8 @@ th { background: #eaf3fc; color: var(--blue-deep); font-size: 14px; }
   color: #fff; border-radius: 18px; padding: 28px 24px; text-align: center; margin: 44px 0 0;
 }
 .cta .ttl { font-size: 19px; font-weight: 800; }
-.cta p { font-size: 14px; opacity: .95; margin-top: 6px; }
-.cta .score-note { font-size: 13px; opacity: .88; margin-top: 10px; }
+.cta p { font-size: 16px; opacity: .95; margin-top: 6px; }
+.cta .score-note { font-size: 15px; opacity: .88; margin-top: 10px; }
 .cta .score-note a { color: #fff; text-decoration: underline; font-weight: 700; }
 /* 公式ストアバッジ。Google の PNG は上下に透過余白(250px 中 192px が実バッジ)が
    焼き込まれているため、表示高さは Apple の 250/192 倍にして見た目の高さを揃える */
@@ -131,11 +133,11 @@ th { background: #eaf3fc; color: var(--blue-deep); font-size: 14px; }
 .related ul { list-style: none; padding: 0; display: grid; gap: 8px; }
 .related a {
   display: block; background: #fff; border-radius: 10px; padding: 12px 16px;
-  color: var(--blue-deep); font-weight: 700; font-size: 14px; text-decoration: none;
+  color: var(--blue-deep); font-weight: 700; font-size: 15px; text-decoration: none;
   box-shadow: 0 3px 14px rgba(11,92,171,.07);
 }
 .related a:hover { background: #eaf3fc; }
-.related a small { display: block; font-weight: 400; color: var(--gray); font-size: 12px; }
+.related a small { display: block; font-weight: 400; color: var(--gray); font-size: 14px; }
 
 /* rules index cards */
 .rule-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 24px 0; }
@@ -148,7 +150,7 @@ th { background: #eaf3fc; color: var(--blue-deep); font-size: 14px; }
 .rule-cards h2, .rule-cards p { padding: 0 20px; }
 .rule-cards a:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(11,92,171,.14); }
 .rule-cards h2 { border: none; margin: 14px 0 4px; font-size: 17px; color: var(--blue-deep); }
-.rule-cards p { font-size: 13px; color: var(--gray); }
+.rule-cards p { font-size: 15px; color: var(--gray); }
 
 
 
@@ -204,7 +206,7 @@ h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px
     align-items: center; gap: 12px; padding: 8px 10px 8px 12px;
   }
   .dl-bar img { width: 40px; height: 40px; border-radius: 9px; }
-  .dl-bar .txt { color: #fff; font-size: 12px; line-height: 1.4; flex: 1; }
+  .dl-bar .txt { color: #fff; font-size: 13px; line-height: 1.4; flex: 1; }
   .dl-bar .txt b { font-size: 14px; display: block; }
   .dl-bar a.get {
     background: var(--blue); color: #fff; text-decoration: none; font-weight: 800;
@@ -223,8 +225,8 @@ h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px
 .score-links a { display: grid; grid-template-columns: 96px 1fr; column-gap: 12px; align-items: center; padding: 12px 16px; text-decoration: none; text-align: left; background: #fff; border-radius: 14px; box-shadow: 0 4px 18px rgba(11,92,171,.08); border-top: 3px solid var(--blue); }
 .score-links a img { grid-row: 1 / 3; width: 104px; height: 56px; object-fit: contain; border-radius: 7px; background: #f4f8fc; padding: 3px; }
 .score-links a .rt, .score-links a .rd { grid-column: 2; }
-.score-links a .rt { display: block; font-size: 14px; font-weight: 700; color: var(--ink); line-height: 1.5; }
-.score-links a .rd { display: block; font-size: 12px; font-weight: 400; color: var(--gray); margin-top: 2px; line-height: 1.5; }
+.score-links a .rt { display: block; font-size: 16px; font-weight: 700; color: var(--ink); line-height: 1.5; }
+.score-links a .rd { display: block; font-size: 14px; font-weight: 400; color: var(--gray); margin-top: 2px; line-height: 1.5; }
 .score-links a:hover .rt { color: var(--blue); }
 
 /* 動き。端末で「視差効果を減らす」をオンにしている人には出さない */
@@ -263,8 +265,8 @@ h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px
   .example p, .toc li, .app-shot p, .faq summary, .faq p, .related a, .cta p { font-size: 16px; }
   table { font-size: 15px; }
   th { font-size: 14px; }
-  .note, .figure figcaption, .cta .score-note { font-size: 14px; }
-  .related a small, .app-shot .cap, .updated, nav.crumb { font-size: 13px; }
+  .note, .figure figcaption, .cta .score-note { font-size: 15px; }
+  .related a small, .app-shot .cap, .updated, nav.crumb { font-size: 14px; }
   .rule-cards p { font-size: 15px; }
   .score-links a .rt { font-size: 16px; }
   .score-links a .rd { font-size: 14px; }
