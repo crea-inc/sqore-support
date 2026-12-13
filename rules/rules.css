@@ -268,4 +268,7 @@ h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px
   .rule-cards p { font-size: 15px; }
   .score-links a .rt { font-size: 16px; }
   .score-links a .rd { font-size: 14px; }
+  /* ページの中で字の大きさを書いている部品も本文と同じに(score・ゴルフ場検索・使い方・デモの一覧が14pxのまま残っていた・12/13) */
+  body .feature p, body .plainlist li, body .checklist li, body .steps li, body .step p { font-size: 17px; line-height: 1.8; }
+  body .shot-row figcaption, body .shot-wide figcaption { font-size: 14px; }
 }
