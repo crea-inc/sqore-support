@@ -400,6 +400,12 @@
   .score-list li::before { content: "✓"; position: absolute; left: 4px; top: 14px; color: #fff; background: var(--blue); border-radius: 50%; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; }
   .score-list li strong { color: var(--blue-deep); }
   @media (max-width: 600px) { .score-shots img { width: min(150px, 42vw); } }
+  /* スコア管理の一覧は長いので、パソコンでは画像を上にそろえて読み進めてもついてくるように(12/14 真ん中に浮いて上下が空いていた) */
+  @media (min-width: 960px) {
+    #score .score-inner { align-items: flex-start; flex-wrap: nowrap; }
+    #score .score-list { max-width: 480px; }
+    #score .score-shots { position: sticky; top: 96px; }
+  }
 
   /* このホールの過去成績(差別化の目玉なので大きめのカード) */
   .hole-hist {
@@ -413,12 +419,13 @@
     background: var(--blue); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .08em;
     border-radius: 999px; padding: 4px 16px; white-space: nowrap;
   }
-  .hole-hist-text { max-width: 430px; }
+  .hole-hist-text { flex: 1 1 360px; max-width: 440px; min-width: 0; }
   .hole-hist-text h3 { font-size: 24px; line-height: 1.45; color: var(--blue-deep); }
   .hole-hist-text h3 .accent { display: inline; }
   .hole-hist-text .hh-lead { font-size: 17px; margin: 12px 0 4px; }
   .hole-hist-shots { display: flex; gap: 18px; flex: none; }
-  .hole-hist-shots img { width: 250px; border-radius: 22px; box-shadow: 0 12px 32px rgba(11,92,171,.25); }
+  /* 箱の中は約860px。画像250px×2だと文と並ばず下へ落ちていた(12/14)。210px×2なら文と横に並ぶ */
+  .hole-hist-shots img { width: 210px; border-radius: 22px; box-shadow: 0 12px 32px rgba(11,92,171,.25); }
   @media (max-width: 600px) {
     .hole-hist { padding: 36px 20px 28px; }
     .hole-hist-text h3 { font-size: 21px; }
