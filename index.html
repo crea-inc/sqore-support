@@ -558,13 +558,13 @@
   .faq details > :not(summary) { animation: sq-open .28s ease both; }
   /* スクロールで画面に入ったら下からふわっと出す（印を付けるのはスクリプト） */
   .rv { opacity: 0; }
-  .rv.in { opacity: 1; animation: sq-up .7s cubic-bezier(.2, .8, .2, 1) var(--d, 0s) backwards; }
+  .rv.in { opacity: 1; animation: sq-up .8s cubic-bezier(.2, .8, .2, 1) var(--d, 0s) backwards; }
 }
 @keyframes sq-rise { from { translate: 0 70px; } }
 @keyframes sq-pop-in { from { opacity: 0; scale: .85; } }
 @keyframes sq-float { 50% { translate: 0 -6px; } }
 @keyframes sq-open { from { opacity: 0; transform: translateY(-4px); } }
-@keyframes sq-up { from { opacity: 0; translate: 0 28px; } }
+@keyframes sq-up { from { opacity: 0; translate: 0 44px; } }
 </style>
 <link rel="stylesheet" href="assets/footer.css">
 </head>
@@ -1121,7 +1121,7 @@
         e.target.classList.add('in');
         io.unobserve(e.target);
       });
-  }, { rootMargin: '0px 0px -8% 0px' });
+  }, { rootMargin: '0px 0px -20% 0px' });  /* 画面の下2割まで上がってから動かす(早いと見る前に終わる・12/13) */
   var els = [];
   document.querySelectorAll(sel).forEach(function (el) {
     if (el.closest('.hero') || el.getBoundingClientRect().top < vh) return;
