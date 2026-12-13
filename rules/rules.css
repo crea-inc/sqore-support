@@ -176,6 +176,18 @@ h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px
     box-shadow: 0 2px 12px rgba(0,0,0,.18);
   }
   header.site.hide { transform: translateY(-115%); }
+  /* 帯を1行に詰める(12/13 「ヘッダースペースとりすぎ」): 「SQORE」の字はアイコンに重ねて隠し(押すとトップへ)、
+     「アプリ入手」は画面下の帯にあるので隠す。狭い機種で折れても行の間は詰める */
+  header.site { padding: 8px 0; }
+  header.site .wrap { position: relative; gap: 10px; }
+  header.site .wrap > a:not(.appget) { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; font-size: 0; }
+  header.site nav.topnav { gap: 0 11px; line-height: 1.4; }
+  header.site nav.topnav a { font-size: 13px; padding-block: 3px; }
+  header.site nav.topnav a.appget { display: none; }
+}
+@media (max-width: 380px) {
+  header.site nav.topnav { gap: 0 8px; }
+  header.site nav.topnav a { font-size: 12px; }
 }
 
 /* mobile: App Store導線を画面下に常駐(枠+半透明。トップページと同じ形) */

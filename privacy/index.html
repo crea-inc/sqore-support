@@ -35,6 +35,18 @@
   }
   /* 読む人は40〜60代が多いので、スマホでは本文を18pxに(記事と同じ・12/13) */
   @media (max-width: 640px) { p, li { font-size: 18px; line-height: 1.85; } }
+  /* 帯を1行に詰める(記事と同じ・12/13): 「SQORE」の字はアイコンに重ねて隠す(押すとトップへ) */
+  @media (max-width: 640px) {
+    header:first-of-type { padding: 8px 0 !important; }
+    header:first-of-type > div { position: relative; padding: 0 20px !important; gap: 10px !important; }
+    header:first-of-type > div > a { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; font-size: 0 !important; }
+    header:first-of-type nav { margin-left: auto; gap: 0 11px !important; flex-wrap: wrap; justify-content: flex-end; line-height: 1.4; }
+    header:first-of-type nav a { white-space: nowrap; font-size: 13px !important; padding-block: 3px; }
+  }
+  @media (max-width: 380px) {
+    header:first-of-type nav { gap: 0 8px !important; }
+    header:first-of-type nav a { font-size: 12px !important; }
+  }
 </style>
 <script type="application/ld+json">
 {
