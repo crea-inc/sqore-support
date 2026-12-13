@@ -177,13 +177,12 @@ h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px
   }
   header.site.hide { transform: translateY(-115%); }
   /* 帯を1行に詰める(12/13 「ヘッダースペースとりすぎ」): 「SQORE」の字はアイコンに重ねて隠し(押すとトップへ)、
-     「アプリ入手」は画面下の帯にあるので隠す。狭い機種で折れても行の間は詰める */
+     「アプリ入手」は帯から外した(本文と画面下にある)。狭い機種で折れても行の間は詰める */
   header.site { padding: 8px 0; }
   header.site .wrap { position: relative; gap: 10px; }
-  header.site .wrap > a:not(.appget) { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; font-size: 0; }
+  header.site .wrap > a { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; font-size: 0; }
   header.site nav.topnav { gap: 0 11px; line-height: 1.4; }
   header.site nav.topnav a { font-size: 13px; padding-block: 3px; }
-  header.site nav.topnav a.appget { display: none; }
 }
 @media (max-width: 380px) {
   header.site nav.topnav { gap: 0 8px; }
@@ -234,8 +233,8 @@ h3::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px
   .related a { transition: background-color .15s, transform .2s ease; }
   .related a:hover { transform: translateX(3px); }
   .rule-cards a { transition: transform .2s ease, box-shadow .2s ease; }
-  a.appget, .dl-bar a.get, .calcbtn, .step, .mtile { transition: transform .12s ease, background-color .15s, opacity .2s, border-color .15s; }
-  a.appget:active, .dl-bar a.get:active, .calcbtn:active { transform: scale(.97); }
+  .dl-bar a.get, .calcbtn, .step, .mtile { transition: transform .12s ease, background-color .15s, opacity .2s, border-color .15s; }
+  .dl-bar a.get:active, .calcbtn:active { transform: scale(.97); }
   .step:active { transform: scale(.88); }
   .mtile:active { transform: scale(.93); }
   /* アプリ画面のデモ */
