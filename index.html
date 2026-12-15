@@ -260,7 +260,7 @@
     padding: 6px 14px 6px 6px; border-radius: 999px;
   }
   .hero .eyebrow img { width: 32px; height: 32px; border-radius: 8px; }
-  .hero h1 { font-size: 46px; font-weight: 900; margin-top: 20px; line-height: 1.3; letter-spacing: .01em; text-shadow: 0 2px 18px rgba(0,30,70,.35); }
+  .hero h1 { font-size: 42px; font-weight: 900; margin-top: 20px; line-height: 1.3; letter-spacing: .01em; text-shadow: 0 2px 18px rgba(0,30,70,.35); }
   .hero h1 em { font-style: normal; color: var(--yellow); }
   .hero .sub { margin-top: 18px; font-size: 16px; line-height: 1.8; opacity: .95; max-width: 30em; }
   .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
@@ -407,47 +407,9 @@
     #score .score-shots { position: sticky; top: 96px; }
   }
 
-  /* このホールの過去成績(差別化の目玉なので大きめのカード) */
-  .hole-hist {
-    display: flex; gap: 40px; align-items: center; justify-content: center; flex-wrap: wrap;
-    background: #fff; border: 2px solid var(--blue); border-radius: 24px;
-    padding: 44px 36px 36px; margin: 36px auto 48px; position: relative;
-    box-shadow: 0 12px 40px rgba(11,92,171,.16);
-  }
-  .hole-hist::before {
-    content: "SQOREならでは"; position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
-    background: var(--blue); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .08em;
-    border-radius: 999px; padding: 4px 16px; white-space: nowrap;
-  }
-  .hole-hist-text { flex: 1 1 360px; max-width: 440px; min-width: 0; }
-  .hole-hist-text h3 { font-size: 24px; line-height: 1.45; color: var(--blue-deep); }
-  .hole-hist-text h3 .accent { display: inline; }
-  .hole-hist-text .hh-lead { font-size: 17px; margin: 12px 0 4px; }
-  .hole-hist-shots { display: flex; gap: 18px; flex: none; }
-  /* 箱の中は約860px。画像250px×2だと文と並ばず下へ落ちていた(12/14)。210px×2なら文と横に並ぶ */
-  .hole-hist-shots img { width: 210px; border-radius: 22px; box-shadow: 0 12px 32px rgba(11,92,171,.25); }
-  @media (max-width: 600px) {
-    .hole-hist { padding: 36px 20px 28px; }
-    .hole-hist-text h3 { font-size: 21px; }
-    .hole-hist-shots img { width: min(160px, 44vw); }
-  }
-
   /* GPSマップ(写真は1枚だけなので大きめに) */
   .gps-shot img { width: 250px; border-radius: 22px; box-shadow: 0 12px 32px rgba(11,92,171,.25); }
   @media (max-width: 600px) { .gps-shot img { width: min(210px, 56vw); } }
-
-  /* screenshots */
-  .shots-sec { background: linear-gradient(175deg, var(--blue) 0%, var(--blue-deep) 100%); color: #fff; }
-  .shots-sec h2 { color: #fff; }
-  .shots-sec .lead { color: rgba(255,255,255,.85); }
-  .shots {
-    display: flex; gap: 18px; overflow-x: auto; padding: 8px 20px 24px;
-    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
-  }
-  .shots img {
-    width: 240px; flex: none; border-radius: 24px; scroll-snap-align: center;
-    box-shadow: 0 12px 32px rgba(0,0,0,.35);
-  }
 
   /* pricing */
   .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; max-width: 720px; margin: 36px auto 0; }
@@ -582,7 +544,7 @@
   .two-body { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 14px; flex: 1; align-content: start; }
   /* スクショの見せたい所だけを帯に切り出す(--x --y --w --h は 415x900 の中の位置) */
   .two-shot { position: relative; overflow: hidden; width: 100%; aspect-ratio: calc(var(--w)) / calc(var(--h)); border-radius: 14px; border: 1px solid #dfe6ee; background: #fff; }
-  .two-shot img { position: absolute; left: 0; top: 0; max-width: none; height: auto; width: calc(41500% / var(--w)); margin-left: calc(var(--x) * -100% / var(--w)); margin-top: calc(var(--y) * -100% / var(--w)); }
+  .two-shot img { position: absolute; left: 0; top: 0; max-width: none; height: auto; width: calc(var(--iw, 415) * 100% / var(--w)); margin-left: calc(var(--x) * -100% / var(--w)); margin-top: calc(var(--y) * -100% / var(--w)); }
   .two-card ul { list-style: none; display: grid; gap: 12px; }
   .two-card li { position: relative; padding-left: 16px; font-size: 16px; line-height: 1.65; color: #3a3a3c; }
   .two-card li::before { content: ""; position: absolute; left: 2px; top: .68em; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
@@ -598,38 +560,10 @@
     .two-go { margin-top: 14px; }
   }
 
-  /* ===== スコア分析の枠(上=どのアプリにもある分析を小さく / 下=さらに、の3つを主役に) ===== */
-  .two.two2 { grid-template-columns: 1fr; }
-  @media (min-width: 761px) { .two2 .nigiri .two-body { grid-template-columns: 340px 1fr; align-items: center; gap: 24px; } .two2 .nigiri .two-go { align-self: flex-start; padding-inline: 28px; } }
-  .basic { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 12px; }
-  .basic b { font-size: 14px; font-weight: 700; color: var(--gray); margin-right: 2px; }
-  .basic span { font-size: 14px; font-weight: 700; color: #3a3a3c; background: #f1f4f8; border-radius: 999px; padding: 3px 11px; }
-  .more-h { display: flex; align-items: center; gap: 10px; margin-top: 18px; }
-  .more-h i { font-style: normal; flex: none; font-size: 14px; font-weight: 900; color: #fff; background: var(--blue); border-radius: 999px; padding: 3px 13px; letter-spacing: .08em; }
-  .more-h h2 { font-size: 23px; text-align: left; line-height: 1.45; margin: 0; }
-  .more3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
-  .q { background: #f5f9fe; border: 1px solid #dbe8f6; border-radius: 16px; padding: 14px 14px 14px; display: flex; flex-direction: column; gap: 10px; }
-  .q h3 { font-size: 19px; line-height: 1.45; color: var(--blue-deep); font-weight: 800; }
-  .q p { font-size: 16px; line-height: 1.7; color: #3a3a3c; }
-  .q .tagp { display: inline-block; font-size: 13px; font-weight: 800; color: #8a6400; background: #fff3c9; border-radius: 6px; padding: 1px 7px; margin-left: 2px; white-space: nowrap; }
-  .q small { font-size: 14px; color: var(--gray); line-height: 1.6; }
-  .q .two-shot { order: 0; }
-  .q .cardshot { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid #dfe6ee; background: #f2f2f7; }
   .nw { white-space: nowrap; }
-  .only { margin-top: 14px; font-size: 15px; line-height: 1.7; color: #3a3a3c; }
-  .only a { color: var(--blue-deep); font-weight: 800; }
-  .only .fee { display: block; color: var(--gray); font-size: 14px; margin-top: 4px; }
-  @media (max-width: 760px) { .more3 { grid-template-columns: 1fr; gap: 12px; } }
-  /* パソコンは画像の中の字を読める大きさにするため、1枚ずつ左に画像・右に文 */
-  @media (min-width: 761px) {
-    .more3 { grid-template-columns: 1fr; }
-    .q { display: grid; grid-template-columns: 360px 1fr; grid-template-rows: auto auto auto 1fr; column-gap: 26px; row-gap: 10px; align-items: start; padding: 18px; }
-    .q .cardshot { grid-column: 1; grid-row: 1 / span 4; }
-    .q > :not(.cardshot) { grid-column: 2; }
-    .q h3 { font-size: 22px; margin-top: 6px; }
-    .q p { font-size: 17px; }
-  }
-  @media (max-width: 600px) { .more-h h2 { font-size: 21px; } .q h3 { font-size: 19px; } }
+  .two-card h2 + .two-shot { margin-top: 14px; }
+  .two-card ul { margin-top: 14px; flex: 1; }
+  .two-card p { margin-top: 14px; font-size: 16px; line-height: 1.7; color: #3a3a3c; flex: 1; }
   /* スマホは端末の絵を低くして、2枚を早く見せる */
   @media (max-width: 860px) {
     .phones { height: 230px; }
@@ -640,6 +574,41 @@
     .float-games { top: 8px; }
     .float-auto { bottom: 56px; }
   }
+
+  /* 本格派: 画像つき4ブロック(PCは画像と文を左右交互) */
+  .sblks { display: grid; gap: 22px; margin-top: 8px; }
+  .sblk { background: #fff; border-radius: 20px; box-shadow: 0 6px 22px rgba(11,92,171,.10); padding: 26px; display: grid; grid-template-columns: 1fr 340px; grid-template-areas: "h img" "t img"; grid-template-rows: auto 1fr; column-gap: 36px; row-gap: 12px; align-items: start; }
+  .sblk:nth-child(even) { grid-template-columns: 340px 1fr; grid-template-areas: "img h" "img t"; }
+  .sblk h3 { grid-area: h; font-size: 23px; line-height: 1.45; color: var(--blue-deep); }
+  .sblk .sb-img { grid-area: img; }
+  .sblk .sb-t { grid-area: t; }
+  .sblk p { font-size: 17px; line-height: 1.75; color: #3a3a3c; }
+  .sblk ul { list-style: none; margin-top: 12px; display: grid; gap: 8px; }
+  .sblk li { position: relative; padding-left: 18px; font-size: 16px; line-height: 1.7; color: #3a3a3c; }
+  .sblk li::before { content: ""; position: absolute; left: 3px; top: .7em; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
+  .sb-shot { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid #dfe6ee; }
+  .sb-two { display: flex; gap: 12px; }
+  .sb-two img { width: calc(50% - 6px); height: auto; border-radius: 18px; box-shadow: 0 8px 22px rgba(11,92,171,.22); }
+  .sb-link { display: inline-block; margin-top: 12px; color: var(--blue); font-weight: 800; font-size: 16px; }
+  .tagp { display: inline-block; vertical-align: middle; font-size: 13px; font-weight: 800; color: #8a6400; background: #fff3c9; border-radius: 6px; padding: 1px 7px; margin-left: 6px; white-space: nowrap; line-height: 1.6; }
+  .sb-more-h { font-size: 20px; color: var(--blue-deep); margin-bottom: 4px; }
+  @media (max-width: 760px) {
+    .sblk, .sblk:nth-child(even) { display: flex; flex-direction: column; padding: 20px 16px; gap: 12px; }
+    .sblk h3 { font-size: 21px; }
+    .sblk .sb-img { width: 100%; max-width: 360px; margin: 0 auto; }
+    #score .score-shots { display: none; }
+  }
+  /* 動画の下の画面4枚 */
+  .vshots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; max-width: 900px; margin: 32px auto 0; }
+  .vshots img { width: 100%; height: auto; border-radius: 20px; box-shadow: 0 10px 26px rgba(11,92,171,.22); }
+  @media (max-width: 760px) { .vshots { display: flex; overflow-x: auto; gap: 12px; padding: 4px 4px 16px; scroll-snap-type: x mandatory; } .vshots img { width: 44vw; flex: none; scroll-snap-align: center; } }
+  /* 便利な機能: 6枚の下に開く */
+  .feat-more { margin-top: 18px; }
+  .feat-more summary { list-style: none; cursor: pointer; display: flex; justify-content: center; align-items: center; max-width: 360px; margin: 0 auto; padding: 12px 18px; border-radius: 999px; background: #e9f3fd; color: var(--blue-deep); font-weight: 800; font-size: 16px; }
+  .feat-more summary::-webkit-details-marker { display: none; }
+  .feat-more[open] summary { display: none; }
+  .feat-more .feats { margin-top: 18px; }
+  @media (min-width: 761px) { #around .feats { grid-template-columns: repeat(2, 1fr); } }
 </style>
 <link rel="stylesheet" href="assets/footer.css">
 </head>
@@ -660,12 +629,12 @@
   <div class="hero-grid">
     <div class="hero-copy">
       <span class="eyebrow"><img src="assets/icon_120.webp" alt="" width="32" height="32">SQORE（スコア）</span>
-      <h1>ゴルフの握りの<em>計算</em>も<br>パーオン率の<em>その先</em>の<br>スコア分析も</h1>
-      <p class="sub">ラスベガス・オリンピックなど握りのポイントを計算。スコアは、いま打つホールの過去・天気別の平均・縮まる打数まで出る、無料の<span class="nw">iPhone・Androidアプリ</span></p>
+      <h1><span class="nw">ゴルフの握りは<em>自動で計算</em></span><br><span class="nw">データ分析も<em>すごい</em></span></h1>
+      <p class="sub">ラスベガス・オリンピックなど握りのポイントを自動で計算。スコアの記録と分析もできる、無料の<span class="nw">iPhone・Androidアプリ</span></p>
       <div class="badges">
         <span>16種類のゲーム</span>
-        <span>このホールの過去</span>
-        <span>天気別のスコア</span>
+        <span>スコア記録・分析</span>
+        <span>無料で始められる</span>
       </div>
       <div class="store-btns">
         <a class="store-badge store-badge-apple" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=top&mt=8">
@@ -692,54 +661,30 @@
 
 <section id="two">
   <div class="wrap">
-    <div class="two two2">
+    <div class="two">
       <div class="two-card">
-        <span class="kicker">スコア分析</span>
-        <div class="basic"><b>もちろん出ます</b><span>パーオン率</span><span>ボギーオン率</span><span>リカバリー率</span><span>平均パット</span><span>OB率</span></div>
-        <div class="more-h"><i>さらに</i><h2>自分の記録から、<span class="nw">ここまでわかる</span></h2></div>
-        <div class="more3">
-          <div class="q">
-            <h3>このホール、前はどうだった？</h3>
-            <img class="cardshot" src="assets/ss_ob_caution.webp" alt="1番ホールを開いた時に「右OB注意 過去6回中3回」と出るSQOREのスコア画面" width="720" height="901" loading="lazy">
-            <p>同じゴルフ場なら、いま打つホールの自分の平均スコアとOB率がスコア画面に出ます。OBが多いホールは、開いた時に「右OB注意 過去6回中3回」のように出ます。</p>
-            <small>その時のクラブ・向き・打数を1回ずつ見るのはプレミアム</small>
-          </div>
-          <div class="q">
-            <h3>寒い日は、いつもより何打多い？</h3>
-            <img class="cardshot" src="assets/ss_weather_score.webp" alt="天気別の平均スコア。雨の日96.8・晴れの日91.2、寒い日95.5・ほどよい日91.7のように並ぶSQOREの画面" width="720" height="890" loading="lazy">
-            <p>雨の日・風が強い日・寒い日・暑い日の自分の平均スコアを、並べて出します。天気は気象庁の観測値から自動で付き、加入前のラウンドにも付きます。<span class="tagp">プレミアム</span></p>
-            <small>国内のゴルフ場で、同じ天気のラウンドと比べる相手のラウンドが3回ずつたまると出ます</small>
-          </div>
-          <div class="q">
-            <h3>どこを練習すれば、何打縮まる？</h3>
-            <img class="cardshot" src="assets/ss_tips.webp" alt="傾向と対策。3パットを半分にできればスコアは約2打縮まる、と練習のおすすめが出るSQOREの画面" width="720" height="604" loading="lazy">
-            <p>「傾向と対策」が、3パット・OB・バンカー・大叩き（トリプルボギー以上）などから、失っている打数が大きいものを2つまで選びます。「半分にできれば、スコアは約2打縮まります」のように、練習のおすすめが出ます。<span class="tagp">プレミアム</span></p>
-            <small>5ラウンド分の記録から出ます</small>
-          </div>
-        </div>
-        <p class="only">ホールの過去と天気別の平均スコアは、GDO・楽天・GN+の公式情報に記載が見当たりませんでした。練習のレッスンはGDO・GN+にもありますが、失っている打数を記録から計算して出す記載は確認できませんでした（天気別と練習のおすすめは2026年12月15日、ホールの過去は2026年8月14日時点。各社のApp Storeの説明文と、GDO・楽天の公式サイトで確認）。<a href="score/compare.html">4つのスコア管理アプリを比べた記事を見る →</a><span class="fee">天気別の平均スコアと傾向と対策はプレミアム（月額100円）、スコアの記録と分析は無料です。</span></p>
-      </div>
-      <div class="two-card nigiri">
         <span class="kicker">ポイント計算</span>
-        <h2>握りのポイントは、ホールごとにアプリが計算</h2>
-        <div class="two-body">
-          <div class="two-shot" style="--x:62;--y:575;--w:296;--h:172"><img src="assets/ss2.webp" alt="ラスベガスのルール設定。バーディでポイントが倍、ダブルパーで自チーム反転などを選ぶSQOREの画面" width="415" height="900" loading="lazy"></div>
-          <ul>
-            <li>ラスベガス・オリンピック・ナッソーなど16種類。いくつかを同時に進められます。</li>
-            <li>スコアを入れて「ポイント計算する」をタップすると、途中経過が出ます。スコアの記録も同時に進みます。</li>
-            <li>バーディで倍・反転など、仲間内の決まりも選べます。</li>
-          </ul>
-        </div>
+        <h2>握りのポイントは、自動で計算</h2>
+        <div class="two-shot" style="--x:62;--y:575;--w:296;--h:172"><img src="assets/ss2.webp" alt="ラスベガスのルール設定。バーディでポイントが倍、ダブルパーで自チーム反転などを選ぶSQOREの画面" width="415" height="900" loading="lazy"></div>
+        <ul>
+          <li>ラスベガス・オリンピック・ナッソーなど16種類</li>
+          <li>打数を入れるだけで、途中経過から精算まで</li>
+          <li>複数のゲームを同時に進められる</li>
+        </ul>
         <a class="two-go" href="#games">対応するゲームを見る</a>
       </div>
+      <div class="two-card">
+        <span class="kicker">データ分析</span>
+        <h2>記録するだけで、自動で分析</h2>
+        <div class="two-shot" style="--iw:720;--x:0;--y:445;--w:720;--h:418"><img src="assets/ss_ob_caution.webp" alt="ホールを開いた時に「右OB注意 過去6回中3回」と出るSQOREのスコア画面" width="720" height="901" loading="lazy"></div>
+        <ul>
+          <li>今いるホールの過去の成績が表示</li>
+          <li>天気や気温別のスコアがわかる</li>
+          <li>ゴルフ場別の平均スコアなど</li>
+        </ul>
+        <a class="two-go" href="#score">データ分析を詳しく見る</a>
+      </div>
     </div>
-  </div>
-</section>
-
-<section id="about" style="padding-bottom:0">
-  <div class="wrap" style="max-width:760px; text-align:center">
-    <h2>SQORE（スコア）とは</h2>
-    <p style="margin-top:16px; font-size:17px; color:var(--gray)">SQOREは、ゴルフの握り（オリンピック・ラスベガス・ナッソーなど、仲間内でポイントを競う定番のゲーム）を自動計算する無料のiPhone・Androidアプリです。打数をワンタップで入力するだけで、途中経過の表示から精算（最終結果）までぜんぶ自動。スコア記録・成績集計・iCloud同期（iPhone）にも対応した、ラウンドがもっと盛り上がるゴルフスコア管理アプリです。</p>
   </div>
 </section>
 
@@ -834,8 +779,88 @@
     <ul class="games-points">
       <li>バーディで反転・倍などのローカルルール、ペナルティ計算や手動ポイントにも対応。</li>
       <li>各ゲームの遊び方は<a href="rules/">ルール解説</a>へ。<a href="app/las-vegas-olympic/">ラスベガス×オリンピックの同時進行デモ</a>もブラウザで試せます。</li>
-      <li>ゲームを選ばずに打数だけつければ、普通のゴルフスコア管理アプリとしても使えます。</li>
     </ul>
+  </div>
+</section>
+
+<section id="score" style="padding-top:0">
+  <div class="wrap">
+    <h2>ゴルフスコア管理アプリとしても<span class="accent">本格派</span></h2>
+    <p class="lead">握りをしない日も使えます。スコアの記録と分析は、これ1本で。</p>
+    <div class="sblks">
+      <div class="sblk">
+        <h3>いま打つホールの、自分の過去の成績が出る</h3>
+        <div class="sb-img sb-two"><img src="assets/ss8.webp" alt="いま打つホールの自分の平均スコアとOB率をスコア画面に自動表示するSQOREの画面" loading="lazy" width="415" height="900"><img src="assets/ss9.webp" alt="同じホールの過去の打数・パット・使用クラブ・OBを遡れるSQOREのホール履歴画面" loading="lazy" width="415" height="900"></div>
+        <div class="sb-t">
+          <p>同じゴルフ場を回ると、スコア画面にそのホールの自分の平均スコアとOB率が自動で出ます。設定はいりません。</p>
+          <ul>
+            <li>OBが多いホールは、開いた時に「右OB注意 過去6回中3回」のように出ます（無料）</li>
+            <li>タップすると、過去の打数・パット・使ったクラブ・OBを1ラウンドずつ見られます<span class="tagp">プレミアム</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="sblk">
+        <h3>天気や気温別の平均スコアがわかる<span class="tagp">プレミアム</span></h3>
+        <div class="sb-img"><img class="sb-shot" src="assets/ss_weather_score.webp" alt="天気別の平均スコア。雨の日・晴れの日・くもりの日、風が強い日・穏やかな日のように分けて並ぶSQOREの画面" width="720" height="890" loading="lazy"></div>
+        <div class="sb-t">
+          <p>雨の日・晴れの日・風が強い日など、天気ごとに平均スコアを分けて出します。気温でも分かれます。天気は終わったラウンドに自動で付きます（気象庁アメダスの観測値。国内のゴルフ場のみ）。加入前のラウンドにも付きます。</p>
+          <a class="sb-link" href="score/weather.html">天気でスコアは何打変わるか →</a>
+        </div>
+      </div>
+      <div class="sblk">
+        <h3>ゴルフ場別の平均・ベストスコアが並ぶ</h3>
+        <div class="sb-img"><div class="two-shot" style="--x:0;--y:175;--w:415;--h:420"><img src="assets/ss_conquest_map.webp" alt="行ったゴルフ場の画面。「ゴルフ場別の成績（平均・ベスト順）」の入口と、47都道府県の制覇マップ" width="415" height="900" loading="lazy"></div></div>
+        <div class="sb-t">
+          <p>履歴の「行ったゴルフ場」に、回数と前回の日付つきで並びます。「ゴルフ場別の成績（平均・ベスト順）」もここから開けます。47都道府県の「制覇マップ」も出ます。</p>
+          <a class="sb-link" href="app/course-conquest/">制覇マップの詳しい説明 →</a>
+        </div>
+      </div>
+      <div class="sblk">
+        <h3>どこを直せば何打縮まるかが出る<span class="tagp">プレミアム</span></h3>
+        <div class="sb-img"><img class="sb-shot" src="assets/ss_tips.webp" alt="傾向と対策。3パットを半分にできればスコアは約2打縮まる、と練習のおすすめが出るSQOREの画面" width="720" height="604" loading="lazy"></div>
+        <div class="sb-t">
+          <p>詳細分析の「傾向と対策」に、「3パットが1ラウンド平均3.8回あります。半分にできれば、スコアは約2打縮まります。」のような文と、練習のおすすめが2つまで出ます。5ラウンド分の記録から出ます。</p>
+        </div>
+      </div>
+    </div>
+    <div class="score-inner">
+      <div>
+        <h3 class="sb-more-h">ほかに記録・分析できること</h3>
+        <ul class="score-list">
+          <li><strong>ショットの記録。</strong>ティーショットの方向、OB・1ペナ、ガードバンカー、使用クラブをワンタップで残せます。</li>
+          <li><strong>分析。</strong>パーオン率・ボギーオン率・リカバリー率・サンドセーブ率がわかります。</li>
+          <li><strong>パット。</strong>平均パットはパーオン時とボギーオン時で分けて出ます。パー3・4・5別の平均スコアも出ます。</li>
+          <li><strong>飛距離。</strong>スコア画面の「距離測定」でティーショットの距離を測れます（無料）。ドライバーの平均・最高飛距離の保存はプレミアムです。</li>
+          <li><strong>過去のスコア。</strong>ほかのアプリの履歴のスクショから取り込めます（合計だけの記録として平均・ベストに入ります）。</li>
+        </ul>
+      </div>
+      <div class="score-shots">
+        <img src="assets/ss6.webp" alt="ティーショットの向き・OB・1ペナ・ガードバンカーを記録するSQOREのホール詳細の画面" loading="lazy" width="415" height="900">
+        <img src="assets/ss7.webp" alt="パーオン率・リカバリー率・サンドセーブ率・平均パットを分析するSQOREの画面" loading="lazy" width="415" height="900">
+      </div>
+    </div>
+    <p class="games-note" style="margin-top:28px">GDO・楽天・GN+（ゴルフネットワークプラス）と何が違うのか、各社の公式情報で比べました。</p>
+    <div class="score-links">
+      <a href="score/compare.html"><img class="manga" src="assets/photo/manga-compare.webp" alt="クラブハウスで2台のスマホを見くらべる人" loading="lazy" width="1200" height="675"><span class="rt">ゴルフスコア管理アプリの違い</span><span class="rd">GDO・楽天・GN+・SQOREを公式情報で比較</span></a>
+      <a href="score/"><img src="assets/og/og_score_th.webp" alt="パーオン率・ボギーオン率などの分析指標の図" loading="lazy" width="640" height="336"><span class="rt">SQOREのスコア管理機能</span><span class="rd">記録できることと分析できること</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="video-sec" style="padding-top:0" id="video">
+  <div class="wrap">
+    <h2>15秒でわかる<span class="accent">SQORE</span></h2>
+    <p class="lead">実際の操作の流れを動画でチェック（音は出ません）</p>
+    <video controls muted playsinline preload="none" poster="assets/video_thumb.jpg" width="720" height="1280"
+           title="15秒でわかるSQORE｜ゴルフの握りをポイント自動計算">
+      <source src="assets/sqore_ad_15s.mp4" type="video/mp4">
+    </video>
+    <div class="vshots">
+      <img src="assets/ss1.webp" alt="ゴルフのポイントを自動計算するスコア入力画面" loading="lazy" width="415" height="900">
+      <img src="assets/ss3.webp" alt="ゴルフ場の選択画面" loading="lazy" width="415" height="900">
+      <img src="assets/ss4.webp" alt="自分やいつものメンツのポイント成績を年別に集計した画面" loading="lazy" width="415" height="900">
+      <img src="assets/ss5.webp" alt="ゴルフ場へのチェックイン画面" loading="lazy" width="415" height="900">
+    </div>
   </div>
 </section>
 
@@ -859,8 +884,27 @@
         <p>ラウンド終了と同時に最終結果を自動集計。だれが何ポイントかひと目で確定します。</p>
       </div>
       <div class="feat">
+        <div class="emoji">🔄</div>
+        <h3>「ラスベガスやろう」が途中からでもできる</h3>
+        <p>ラウンド中に「ルール」からゲームを足すと、このホールから数えるか、何ホールか前にさかのぼって数えるかを選べます。チーム戦はその場で組み分けできます。</p>
+      </div>
+      <div class="feat">
+        <div class="emoji">🎯</div>
+        <h3>ルールに迷ったら「おまかせ」</h3>
+        <p>チェックインのゲーム欄の「おまかせルールで始める」から、ラスベガス・ホールベストなど4つを選ぶだけ。よく使われる決まりですぐ始められます。点数は「細かく決める」から変えられます。</p>
+      </div>
+      <div class="feat">
+        <div class="emoji">🔒</div>
+        <h3>ロック画面から、スコアを入れる</h3>
+        <p>2〜4人のラウンドなら、ロック画面（iPhoneはライブアクティビティ、Androidは通知）の「−」「＋」で打数を入れ、「ポイント計算」「次のホールへ」まで進められます。</p>
+      </div>
+    </div>
+    <details class="feat-more">
+      <summary>ほかの便利な機能を見る</summary>
+      <div class="feats">
+      <div class="feat">
         <div class="emoji">📊</div>
-        <h3>成績が貯まる・見える</h3>
+        <h3>ポイントの成績が貯まる</h3>
         <p>過去のラウンドをいつでも振り返れます。自分やいつものメンツの成績の年別集計はプレミアムで使えます。負けたラウンドは、精算の画面に記録から計算した理由が一言で出ます（プレミアム）。→ <a href="rules/nigiri-lose.html">握りで勝てない理由</a></p>
       </div>
       <div class="feat">
@@ -889,76 +933,44 @@
         <p>オリンピック・ホールベスト・ホールマッチは、ルール設定の「参加しない人」で外した人を抜いて計算します。</p>
       </div>
       <div class="feat">
-        <div class="emoji">🔄</div>
-        <h3>「ラスベガスやろう」が途中からでもできる</h3>
-        <p>ラウンド中に「ルール」からゲームを足すと、このホールから数えるか、何ホールか前にさかのぼって数えるかを選べます。チーム戦はその場で組み分けできます。</p>
-      </div>
-      <div class="feat">
-        <div class="emoji">🎯</div>
-        <h3>ルールに迷ったら「おまかせ」</h3>
-        <p>チェックインのゲーム欄の「おまかせルールで始める」から、ラスベガス・ホールベストなど4つを選ぶだけ。よく使われる決まりですぐ始められます。点数は「細かく決める」から変えられます。</p>
-      </div>
-      <div class="feat">
         <div class="emoji">⏯️</div>
         <h3>途中でやめても「再開する」</h3>
         <p>ラウンドを途中でやめた日は、ホームの「ラウンドする」が「再開する」に変わり、やめたホールから続けられます。</p>
       </div>
       <div class="feat">
-        <div class="emoji">🔒</div>
-        <h3>ロック画面から、スコアを入れる</h3>
-        <p>2〜4人のラウンドなら、ロック画面（iPhoneはライブアクティビティ、Androidは通知）の「−」「＋」で打数を入れ、「ポイント計算」「次のホールへ」まで進められます。「パット入力する」をオンにしていれば、パットも入れられます。ドラコン・ニアピンのホール、オリンピックなど打数だけで決まらないゲーム、5人以上のときは「アプリで入力」からアプリが開きます。</p>
+        <div class="emoji">👥</div>
+        <h3>メンバー選びは、よく一緒に回る人が上に</h3>
+        <p>1人選ぶと、その人と同じ組で回ることが多い人から順に並ぶので、組み合わせがすぐ決まります。（プレミアム）</p>
       </div>
-    </div>
+      </div>
+    </details>
   </div>
 </section>
 
-<section id="score" style="padding-top:0">
+<section style="padding-top:0" id="around">
   <div class="wrap">
-    <h2>ゴルフスコア管理アプリとしても<span class="accent">本格派</span></h2>
-    <p class="lead">ゲームの計算だけじゃない。スコア記録と分析もこれ1本でできます。</p>
-    <div class="hole-hist">
-      <div class="hole-hist-text">
-        <h3>いま打つホールの<br><span class="accent">自分の過去の成績</span>が<br>その場で見える</h3>
-        <p class="hh-lead">同じゴルフ場でラウンドすると、スコア画面にそのホールの自分の<strong>平均スコア</strong>と<strong>OB率</strong>を自動表示。「ここはいつも叩いてる…」が数字でわかるから、クラブ選びも攻め方も変わります。</p>
-        <ul class="score-list">
-          <li><strong>設定は不要。</strong>ラウンドを保存していくだけで、次に同じコースを回ったとき自動で表示されます。</li>
-          <li><strong>履歴を何年でも遡れる。</strong>タップすれば過去の記録を1ラウンドずつ。打数・パット・使ったクラブ・OB・獲得ポイントまでホール単位で振り返れます（ホールごとの履歴の閲覧はプレミアム）。</li>
-          <li><strong>OB・1ペナが多いホールは、開いた時に注意が出る。</strong>同じホールを3回以上回り、OB（または1ペナ）が出た回が3割以上あると、画面の真ん中に「OB注意 過去5回中3回」のように出て、すっと消えます。向きがかたよっていれば「右OB注意」のように出ます（無料）。</li>
-        </ul>
+    <h2>ラウンドの<span class="accent">前と後</span>も</h2>
+    <div class="feats">
+      <div class="feat">
+        <div class="emoji">🌙</div>
+        <h3>前の日の夜にお知らせ<span class="tagp">プレミアム</span></h3>
+        <p>カレンダーのゴルフの予定から、前日の夜に天気・服装・出発と起床の目安を知らせます。当日の朝は起床アラームが鳴ります。カレンダーの中身は端末の外に出しません。</p>
       </div>
-      <div class="hole-hist-shots">
-        <img src="assets/ss8.webp" alt="いま打つホールの自分の平均スコアとOB率をスコア画面に自動表示するSQOREの画面" loading="lazy" width="415" height="900">
-        <img src="assets/ss9.webp" alt="同じホールの過去の打数・パット・使用クラブ・OBを何年でも遡れるSQOREのホール履歴画面" loading="lazy" width="415" height="900">
+      <div class="feat">
+        <div class="emoji">🚗</div>
+        <h3>終わったら帰り道</h3>
+        <p>ラウンドを保存すると「今帰ると自宅まで1時間25分・16:00到着予定」のように出て、家族にそのまま送れます（無料。自宅を登録した当日のラウンドのみ）。</p>
       </div>
-    </div>
-    <div class="score-inner">
-      <ul class="score-list">
-        <li><strong>行ったゴルフ場が一覧に。</strong>履歴の「行ったゴルフ場」に、回数・前回の日付・都道府県つきで並びます。「ゴルフ場別の成績（平均・ベスト順）」もここから開けます。名前が変わったゴルフ場は、前の名前の記録も同じゴルフ場として数えます。</li>
-        <li><strong>47都道府県の「制覇マップ」。</strong>行ったゴルフ場が地図になり、色が濃いほど制覇率が高い県です。行った県をタップすると、その県のゴルフ場だけが出ます。行った都道府県の数と、国内で行ったゴルフ場の数も出ます。海外のゴルフ場は「海外」にまとまります。 → <a href="app/course-conquest/">制覇マップの詳しい説明</a></li>
-        <li><strong>「行ったゴルフ場を追加する」で、アプリを使う前の分も。</strong>ほかのアプリのラウンド履歴のスクショを選ぶと、ゴルフ場の名前と日付を読み取ります。読み取りは端末の中だけで、画像はどこにも送りません。県の一覧から選んで追加することもできます。</li>
-        <li><strong>過去のスコアもスクショで取り込める。</strong>日付とスコアが読めた回は「合計だけ」の記録として追加され、平均・ベストスコアに入ります（スコアはタップして変更できます）。日付だけ読めた回も、行った回数に入ります。ホールごとの分析には入りません。</li>
-        <li><strong>スコア以外もワンタップ記録。</strong>ティーショットの方向（キープ/左/右/オーバー/ショート）、OB・1ペナ、ガードバンカー、使用クラブまでその場で残せます。</li>
-        <li><strong>記録するだけでプレーを分析。</strong>パーオン率・ボギーオン率・リカバリー率・サンドセーブ率がわかります。</li>
-        <li><strong>平均パットはパーオン時/ボギーオン時で分けて表示。</strong>パー3・パー4・パー5別の平均スコアで、得意・苦手もひと目でわかります。</li>
-        <li><strong>スコアが縮まる所と、練習のおすすめが出る（プレミアム）。</strong>詳細分析の「傾向と対策」に、3パット・OBと1ペナ・バンカー・トリプルボギー以上・スタートの3ホール・大叩きの次のホールのうち失っている打数が大きいものを2つまで出し、「半分にできれば、スコアは約◯打縮まります」と練習のおすすめを添えます。5ラウンド分の記録から出ます。</li>
-        <li><strong>入力は一度だけ。</strong>ゲームのポイント計算とスコア・詳細の記録が同時に進むので、二度手間がありません。</li>
-        <li><strong>ラウンドの天気も残る（プレミアム）。</strong>終わったラウンドにその日の天気（気象庁アメダスの観測値。国内のゴルフ場のみ）が付き、詳細分析で天気別の平均スコアが見られます。加入前のラウンドにも付きます。トップ画面の空も時間帯や雨・雪・曇りで変わります（こちらは無料）。</li>
-        <li><strong>前半・休憩・後半の所要時間も残る（プレミアム）。</strong>スコアを確定した時刻から自動で出し、履歴に「前半2:10 休憩1:00 後半2:20」のように表示します。操作はいりません。時刻の記録は加入前から続いているので、加入前のラウンドの分もさかのぼって表示されます（この機能が入ったバージョン以降に回ったラウンドのみ）。</li>
-        <li><strong>ラウンド中の歩数・距離・消費カロリーも残る（プレミアム）。</strong>iPhoneのヘルスケア、Androidのヘルスコネクトからラウンドした時間帯の値を読み取り、履歴に表示します。読み取るだけで、アプリやサーバーには保存しません。</li>
-        <li><strong>ティーショットの飛距離をその場で測る。</strong>スコア画面の「距離測定」を打った場所でタップし、ボールの所で「ここまで」をタップすると、飛んだ距離がヤードで出ます。測るのは無料。クラブを選んで保存すると、ドライバーの平均・最高飛距離が詳細分析にたまります（保存はプレミアム）。クラブをタップすると1打ずつの記録が並び、測りそこねた記録は左に払って消せます。ドライバーで一番飛んだ1打は、ゴルフ場の名前と一緒に「ベストドライビング」として残ります。</li>
-        <li><strong>終わったらそのまま帰り道。</strong>ラウンドを保存すると「今帰ると自宅まで1時間25分（渋滞＋10分）・16:00到着予定」のように出て、「16:00ごろ帰ります」をそのまま家族に送れます（無料。自宅を登録した当日のラウンドのみ）。</li>
-        <li><strong>ラウンド前のお知らせ（プレミアム）。</strong>カレンダーのゴルフの予定から、前日の夜に当日の天気・服装・出発と起床の目安を知らせ、当日の朝は起床アラームが鳴ります。支度の時間や「スタートの何分前に着くか」も決められます。カレンダーの中身は端末の外に出しません。</li>
-        <li><strong>メンバー選びは、よく一緒に回る人が上に（プレミアム）。</strong>1人選ぶと、その人と同じ組で回ることが多い人から順に並ぶので、組み合わせがすぐ決まります。</li>
-      </ul>
-      <div class="score-shots">
-        <img src="assets/ss6.webp" alt="ティーショットの向き・OB・1ペナ・ガードバンカーを記録するSQOREのホール詳細の画面" loading="lazy" width="415" height="900">
-        <img src="assets/ss7.webp" alt="パーオン率・リカバリー率・サンドセーブ率・平均パットを分析するSQOREの画面" loading="lazy" width="415" height="900">
+      <div class="feat">
+        <div class="emoji">⏱️</div>
+        <h3>前半・休憩・後半の所要時間<span class="tagp">プレミアム</span></h3>
+        <p>履歴に「前半2:10 休憩1:00 後半2:20」のように出ます。操作はいりません。</p>
       </div>
-    </div>
-    <p class="games-note" style="margin-top:28px">GDO・楽天・GN+（ゴルフネットワークプラス）と何が違うのか、各社の公式情報で比べました。</p>
-    <div class="score-links">
-      <a href="score/compare.html"><img class="manga" src="assets/photo/manga-compare.webp" alt="クラブハウスで2台のスマホを見くらべる人" loading="lazy" width="1200" height="675"><span class="rt">ゴルフスコア管理アプリの違い</span><span class="rd">GDO・楽天・GN+・SQOREを公式情報で比較</span></a>
-      <a href="score/"><img src="assets/og/og_score_th.webp" alt="パーオン率・ボギーオン率などの分析指標の図" loading="lazy" width="640" height="336"><span class="rt">SQOREのスコア管理機能</span><span class="rd">記録できることと分析できること</span></a>
+      <div class="feat">
+        <div class="emoji">👟</div>
+        <h3>歩数・距離・消費カロリー<span class="tagp">プレミアム</span></h3>
+        <p>iPhoneのヘルスケア、Androidのヘルスコネクトから読み取り、履歴に出します。読み取るだけで保存しません。</p>
+      </div>
     </div>
   </div>
 </section>
@@ -1000,75 +1012,6 @@
     <div class="score-links">
       <a href="course/search/"><img src="assets/og/og_course-search_th.webp" alt="自宅から車で60分以内の円と、空き枠のあるゴルフ場の旗の図" loading="lazy" width="640" height="336"><span class="rt">くわしく見る：ゴルフ場検索の使い方</span><span class="rd">7つの手順と、条件で絞れること</span></a>
     </div>
-  </div>
-</section>
-
-<section id="reads" style="padding-top:0">
-  <div class="wrap">
-    <h2>ルールと数字の<span class="accent">コラム</span></h2>
-    <p class="lead">仲間内のゲームのルールと、コンペのハンデ計算を、実際に数えて確かめた記事です。</p>
-    <div class="reads">
-      <div class="read-col">
-        <h3>ゲームのルール・コンペ</h3>
-        <ul>
-          <li><a href="rules/las-vegas.html"><img class="manga" src="assets/photo/manga-las-vegas.webp" alt="赤い帽子の2人と青い帽子の2人が、グリーンの上でにらみ合う" loading="lazy" width="1200" height="675"><span class="rt">握りのラスベガス</span><span class="rd">2桁の作り方・バーディ倍・反転・キャリー</span></a></li>
-          <li><a href="rules/olympic.html"><img class="manga" src="assets/photo/manga-olympic.webp" alt="1パットで入れて喜ぶ人のまわりに、金・銀・銅のメダル" loading="lazy" width="1200" height="675"><span class="rt">握りのオリンピック</span><span class="rd">配点と計算方法・早見表・火消し</span></a></li>
-          <li><a href="rules/new-peria.html"><img class="manga" src="assets/photo/manga-new-peria.webp" alt="コンペの表彰で、思いがけず優勝カップを受け取って驚く人" loading="lazy" width="1200" height="675"><span class="rt">新ペリア方式のルールとハンデ計算</span><span class="rd">「誰でも優勝できる」のか3万回で検証</span></a></li>
-          <li><a href="rules/peria-compare.html"><img class="manga" src="assets/photo/manga-peria-compare.webp" alt="コンペのあと、スコアカードの山と電卓を前に頭をかかえる幹事" loading="lazy" width="1200" height="675"><span class="rt">ペリア・新ペリア・新新ペリアの違い</span><span class="rd">どれが一番「運」で決まるかを実測</span></a></li>
-          <li><a href="rules/double-par.html"><img class="manga" src="assets/photo/manga-double-par.webp" alt="指を折って打数を数える人と、スコアカードを見て笑う友だちのイラスト" loading="lazy" width="1200" height="675"><span class="rt">ダブルパーとは</span><span class="rd">PAR4なら8打。ダブルボギーとの違いと打ち切り</span></a></li>
-          <li><a href="rules/compe-tie.html"><img class="manga" src="assets/photo/manga-compe-tie.webp" alt="結果ボードの前で、同じネットになった2人が自分を指して驚き、幹事が困っているイラスト" loading="lazy" width="1200" height="675"><span class="rt">同ネットの時の順位の決め方</span><span class="rd">カウントバックは誰が得？ブービー賞の同ネットも</span></a></li>
-          <li><a href="rules/skins.html"><img class="manga" src="assets/photo/manga-skins.webp" alt="同点が続き、光るティーの山を4人が狙う" loading="lazy" width="1200" height="675"><span class="rt">スキンズ</span><span class="rd">同点キャリー・最終ホールの決め方</span></a></li>
-          <li><a href="rules/one-vs-many.html"><img class="manga" src="assets/photo/manga-one-vs-many.webp" alt="ドライバーを肩にかけた1人と、作戦を立てる3人" loading="lazy" width="1200" height="675"><span class="rt">握りの1対多数</span><span class="rd">1人 対 残りのベスト・何打差で互角か</span></a></li>
-          <li><a href="rules/pinponpan.html"><img class="manga" src="assets/photo/manga-pinponpan.webp" alt="グリーンで3人がそれぞれ別の小さな勝ちを喜ぶ" loading="lazy" width="1200" height="675"><span class="rt">握りのピンポンパン</span><span class="rd">点の数え方とナッソーとの違い</span></a></li>
-          <li><a href="rules/match-vs-stroke.html"><img class="manga" src="assets/photo/manga-match-vs-stroke.webp" alt="グリーンで向かい合う2人と、スコアを数えながら歩く人" loading="lazy" width="1200" height="675"><span class="rt">マッチプレーとストロークプレーの違い</span><span class="rd">アップ・ドーミー・コンシードとハンデ</span></a></li>
-          <li><a href="rules/nigiri-lose.html"><img class="manga" src="assets/photo/chart-nigiri-lose.webp" alt="負けたラウンドのうち、打数が4人の平均以下だった割合の棒グラフ" loading="lazy" width="1200" height="675"><span class="rt">握りで勝てない理由</span><span class="rd">打数は悪くないのに負ける4つの型</span></a></li>
-          <li><a href="rules/nigiri-handicap.html"><img class="manga" src="assets/photo/manga-nigiri-handicap.webp" alt="スタート前に、上手な人と初心者が握手する" loading="lazy" width="1200" height="675"><span class="rt">握りのハンデの付け方</span><span class="rd">平均スコアの差から決める目安</span></a></li>
-        </ul>
-      </div>
-      <div class="read-col">
-        <h3>スコア・ゴルフ場選び</h3>
-        <ul>
-          <li><a href="score/handicap.html"><img class="manga" src="assets/photo/manga-handicap.webp" alt="夜、机でスコアカードを広げてハンディキャップを考える人" loading="lazy" width="1200" height="675"><span class="rt">ハンディキャップの計算方法</span><span class="rd">JGAの式を手順どおりに。平均スコア−72とは6.2打違う。ローハンディとは</span></a></li>
-          <li><a href="score/bogey-on.html"><img class="manga" src="assets/photo/manga-bogey-on.webp" alt="3打目でグリーンに乗せ、落ち着いた顔で見る人" loading="lazy" width="1200" height="675"><span class="rt">ボギーオンとは</span><span class="rd">パー4なら3打目でオン。スコア別の目安</span></a></li>
-          <li><a href="score/par-on.html"><img class="manga" src="assets/photo/manga-par-on.webp" alt="2打目をピンのそばに乗せて喜ぶ人と仲間" loading="lazy" width="1200" height="675"><span class="rt">パーオンとは</span><span class="rd">80台・90台は何ホール乗ればいいか</span></a></li>
-          <li><a href="score/weather.html"><img class="manga" src="assets/photo/manga-rain-good-bad.webp" alt="雨のグリーンで、球がピンそばに止まって喜ぶ人と、傘をさしてずぶ濡れでグリップをふく人のイラスト" loading="lazy" width="1200" height="675"><span class="rt">天気でスコアは何打変わるか</span><span class="rd">風・寒さは効く。雨は得意な人も苦手な人もいる</span></a></li>
-          <li><a href="score/ob.html"><img class="manga" src="assets/photo/manga-ob.webp" alt="白杭の外の草むらに止まった球を、しゃがんで見る人と、白杭のあいだを指さす友だちのイラスト" loading="lazy" width="1200" height="675"><span class="rt">ゴルフのOBの数え方</span><span class="rd">打ち直しは何打目？前進4打・暫定球・白杭まで</span></a></li>
-          <li><a href="score/clothes-temperature.html"><img class="manga" src="assets/photo/manga-clothes-temperature.webp" alt="冬の朝のティーで、ベストとネックウォーマーで備えた人と、半袖のまま腕を抱えて震える友だちのイラスト" loading="lazy" width="1200" height="675"><span class="rt">ゴルフの服装を気温で決める</span><span class="rd">冬・夏・春秋の早見表。何度なら何を着るか</span></a></li>
-          <li><a href="score/zenshin4.html"><img class="manga" src="assets/photo/manga-zenshin4.webp" alt="ティーグラウンドで、前の特設ティーを指す人と後ろを指す人のあいだで迷うゴルファーのイラスト" loading="lazy" width="1200" height="675"><span class="rt">前進4打は得か損か</span><span class="rd">ショート・ミドル・ロング別に打ち直しと比べた</span></a></li>
-          <li><a href="score/putts.html"><img class="manga" src="assets/photo/manga-putts.webp" alt="グリーンの外のカラーにある球にパターを構える人と、スコアカードを持って首をかしげる友だちのイラスト" loading="lazy" width="1200" height="675"><span class="rt">パット数の数え方</span><span class="rd">カラーからのパターは数えない。平均パット数の目安</span></a></li>
-          <li><a href="course/sauna-gaikiyoku.html"><img class="manga" src="assets/photo/manga-sauna-gaikiyoku.webp" alt="サウナと水風呂のあと、ゴルフ場の外のデッキで横になって休む3人" loading="lazy" width="1200" height="675"><span class="rt">サウナで外気浴までできるゴルフ場</span><span class="rd">関東134施設を確認。行けるのは8コース</span></a></li>
-          <li><a href="course/round-time.html"><img class="manga" src="assets/photo/manga-par3-wait.webp" alt="パー3のティーで4人の組が打てずに待ち、奥のグリーンでは前の組がパットをしていて、後ろにはカートの組も着いたイラスト" loading="lazy" width="1200" height="675"><span class="rt">プレーに時間がかかる理由</span><span class="rd">スタート間隔7分と8分で、最後の組は21分違う</span></a></li>
-        </ul>
-      </div>
-    </div>
-    <p class="games-note"><a class="more" href="column/" style="font-weight:700; color:var(--blue); text-decoration:none">コラムをすべて見る →</a></p>
-  </div>
-</section>
-<section class="video-sec" style="padding-top:0" id="video">
-  <div class="wrap">
-    <h2>15秒でわかる<span class="accent">SQORE</span></h2>
-    <p class="lead">実際の操作の流れを動画でチェック（音は出ません）</p>
-    <video controls muted playsinline preload="none" poster="assets/video_thumb.jpg" width="720" height="1280"
-           title="15秒でわかるSQORE｜ゴルフの握りをポイント自動計算">
-      <source src="assets/sqore_ad_15s.mp4" type="video/mp4">
-    </video>
-  </div>
-</section>
-
-<section class="shots-sec" id="screenshots">
-  <h2>スクリーンショット</h2>
-  <p class="lead">実際の画面をチェック</p>
-  <div class="shots">
-    <img src="assets/ss1.webp" alt="ゴルフのポイントを自動計算するスコア入力画面" loading="lazy" width="415" height="900">
-    <img src="assets/ss2.webp" alt="オリンピックやラスベガスなどゲームルールの設定画面" loading="lazy" width="415" height="900">
-    <img src="assets/ss3.webp" alt="ゴルフ場の選択画面" loading="lazy" width="415" height="900">
-    <img src="assets/ss4.webp" alt="自分やいつものメンツのポイント成績を年別に集計した画面" loading="lazy" width="415" height="900">
-    <img src="assets/ss5.webp" alt="ゴルフ場へのチェックイン画面" loading="lazy" width="415" height="900">
-    <img src="assets/ss6.webp" alt="ティーショットの向きやOBを記録するSQOREのホール詳細の画面" loading="lazy" width="415" height="900">
-    <img src="assets/ss7.webp" alt="スコアの詳細分析画面" loading="lazy" width="415" height="900">
-    <img src="assets/ss8.webp" alt="いま打つホールの過去の平均スコアとOB率を表示する画面" loading="lazy" width="415" height="900">
-    <img src="assets/ss9.webp" alt="ホールごとの過去の記録を遡れる履歴画面" loading="lazy" width="415" height="900">
-    <img src="assets/ss10.webp" alt="衛星写真でタップした地点までの距離を表示するGPSマップ画面" loading="lazy" width="415" height="900">
   </div>
 </section>
 
@@ -1115,6 +1058,13 @@
   </div>
 </section>
 
+<section id="about" style="padding-top:0">
+  <div class="wrap" style="max-width:760px; text-align:center">
+    <h2>SQORE（スコア）とは</h2>
+    <p style="margin-top:16px; font-size:17px; color:var(--gray)">SQOREは、ゴルフの握り（オリンピック・ラスベガス・ナッソーなど、仲間内でポイントを競う定番のゲーム）を自動計算する、無料のiPhone・Androidアプリです。打数を入れるだけで途中経過から精算まで出て、スコアの記録と分析もできます。</p>
+  </div>
+</section>
+
 <section style="padding-top:0" id="faq">
   <div class="wrap">
     <h2>よくある質問</h2>
@@ -1156,6 +1106,48 @@
         <p>あります。Google Playで公開中です。対応ゲームも計算も精算もiPhone版と同じです（iCloud同期はiPhone版のみで、Androidはファイル書き出しでデータを引き継ぎます）。</p>
       </details>
     </div>
+  </div>
+</section>
+
+<section id="reads" style="padding-top:0">
+  <div class="wrap">
+    <h2>ルールと数字の<span class="accent">コラム</span></h2>
+    <p class="lead">仲間内のゲームのルールと、コンペのハンデ計算を、実際に数えて確かめた記事です。</p>
+    <div class="reads">
+      <div class="read-col">
+        <h3>ゲームのルール・コンペ</h3>
+        <ul>
+          <li><a href="rules/las-vegas.html"><img class="manga" src="assets/photo/manga-las-vegas.webp" alt="赤い帽子の2人と青い帽子の2人が、グリーンの上でにらみ合う" loading="lazy" width="1200" height="675"><span class="rt">握りのラスベガス</span><span class="rd">2桁の作り方・バーディ倍・反転・キャリー</span></a></li>
+          <li><a href="rules/olympic.html"><img class="manga" src="assets/photo/manga-olympic.webp" alt="1パットで入れて喜ぶ人のまわりに、金・銀・銅のメダル" loading="lazy" width="1200" height="675"><span class="rt">握りのオリンピック</span><span class="rd">配点と計算方法・早見表・火消し</span></a></li>
+          <li><a href="rules/new-peria.html"><img class="manga" src="assets/photo/manga-new-peria.webp" alt="コンペの表彰で、思いがけず優勝カップを受け取って驚く人" loading="lazy" width="1200" height="675"><span class="rt">新ペリア方式のルールとハンデ計算</span><span class="rd">「誰でも優勝できる」のか3万回で検証</span></a></li>
+          <li><a href="rules/peria-compare.html"><img class="manga" src="assets/photo/manga-peria-compare.webp" alt="コンペのあと、スコアカードの山と電卓を前に頭をかかえる幹事" loading="lazy" width="1200" height="675"><span class="rt">ペリア・新ペリア・新新ペリアの違い</span><span class="rd">どれが一番「運」で決まるかを実測</span></a></li>
+          <li><a href="rules/double-par.html"><img class="manga" src="assets/photo/manga-double-par.webp" alt="指を折って打数を数える人と、スコアカードを見て笑う友だちのイラスト" loading="lazy" width="1200" height="675"><span class="rt">ダブルパーとは</span><span class="rd">PAR4なら8打。ダブルボギーとの違いと打ち切り</span></a></li>
+          <li><a href="rules/compe-tie.html"><img class="manga" src="assets/photo/manga-compe-tie.webp" alt="結果ボードの前で、同じネットになった2人が自分を指して驚き、幹事が困っているイラスト" loading="lazy" width="1200" height="675"><span class="rt">同ネットの時の順位の決め方</span><span class="rd">カウントバックは誰が得？ブービー賞の同ネットも</span></a></li>
+          <li><a href="rules/skins.html"><img class="manga" src="assets/photo/manga-skins.webp" alt="同点が続き、光るティーの山を4人が狙う" loading="lazy" width="1200" height="675"><span class="rt">スキンズ</span><span class="rd">同点キャリー・最終ホールの決め方</span></a></li>
+          <li><a href="rules/one-vs-many.html"><img class="manga" src="assets/photo/manga-one-vs-many.webp" alt="ドライバーを肩にかけた1人と、作戦を立てる3人" loading="lazy" width="1200" height="675"><span class="rt">握りの1対多数</span><span class="rd">1人 対 残りのベスト・何打差で互角か</span></a></li>
+          <li><a href="rules/pinponpan.html"><img class="manga" src="assets/photo/manga-pinponpan.webp" alt="グリーンで3人がそれぞれ別の小さな勝ちを喜ぶ" loading="lazy" width="1200" height="675"><span class="rt">握りのピンポンパン</span><span class="rd">点の数え方とナッソーとの違い</span></a></li>
+          <li><a href="rules/match-vs-stroke.html"><img class="manga" src="assets/photo/manga-match-vs-stroke.webp" alt="グリーンで向かい合う2人と、スコアを数えながら歩く人" loading="lazy" width="1200" height="675"><span class="rt">マッチプレーとストロークプレーの違い</span><span class="rd">アップ・ドーミー・コンシードとハンデ</span></a></li>
+          <li><a href="rules/nigiri-lose.html"><img class="manga" src="assets/photo/chart-nigiri-lose.webp" alt="負けたラウンドのうち、打数が4人の平均以下だった割合の棒グラフ" loading="lazy" width="1200" height="675"><span class="rt">握りで勝てない理由</span><span class="rd">打数は悪くないのに負ける4つの型</span></a></li>
+          <li><a href="rules/nigiri-handicap.html"><img class="manga" src="assets/photo/manga-nigiri-handicap.webp" alt="スタート前に、上手な人と初心者が握手する" loading="lazy" width="1200" height="675"><span class="rt">握りのハンデの付け方</span><span class="rd">平均スコアの差から決める目安</span></a></li>
+        </ul>
+      </div>
+      <div class="read-col">
+        <h3>スコア・ゴルフ場選び</h3>
+        <ul>
+          <li><a href="score/handicap.html"><img class="manga" src="assets/photo/manga-handicap.webp" alt="夜、机でスコアカードを広げてハンディキャップを考える人" loading="lazy" width="1200" height="675"><span class="rt">ハンディキャップの計算方法</span><span class="rd">JGAの式を手順どおりに。平均スコア−72とは6.2打違う。ローハンディとは</span></a></li>
+          <li><a href="score/bogey-on.html"><img class="manga" src="assets/photo/manga-bogey-on.webp" alt="3打目でグリーンに乗せ、落ち着いた顔で見る人" loading="lazy" width="1200" height="675"><span class="rt">ボギーオンとは</span><span class="rd">パー4なら3打目でオン。スコア別の目安</span></a></li>
+          <li><a href="score/par-on.html"><img class="manga" src="assets/photo/manga-par-on.webp" alt="2打目をピンのそばに乗せて喜ぶ人と仲間" loading="lazy" width="1200" height="675"><span class="rt">パーオンとは</span><span class="rd">80台・90台は何ホール乗ればいいか</span></a></li>
+          <li><a href="score/weather.html"><img class="manga" src="assets/photo/manga-rain-good-bad.webp" alt="雨のグリーンで、球がピンそばに止まって喜ぶ人と、傘をさしてずぶ濡れでグリップをふく人のイラスト" loading="lazy" width="1200" height="675"><span class="rt">天気でスコアは何打変わるか</span><span class="rd">風・寒さは効く。雨は得意な人も苦手な人もいる</span></a></li>
+          <li><a href="score/ob.html"><img class="manga" src="assets/photo/manga-ob.webp" alt="白杭の外の草むらに止まった球を、しゃがんで見る人と、白杭のあいだを指さす友だちのイラスト" loading="lazy" width="1200" height="675"><span class="rt">ゴルフのOBの数え方</span><span class="rd">打ち直しは何打目？前進4打・暫定球・白杭まで</span></a></li>
+          <li><a href="score/clothes-temperature.html"><img class="manga" src="assets/photo/manga-clothes-temperature.webp" alt="冬の朝のティーで、ベストとネックウォーマーで備えた人と、半袖のまま腕を抱えて震える友だちのイラスト" loading="lazy" width="1200" height="675"><span class="rt">ゴルフの服装を気温で決める</span><span class="rd">冬・夏・春秋の早見表。何度なら何を着るか</span></a></li>
+          <li><a href="score/zenshin4.html"><img class="manga" src="assets/photo/manga-zenshin4.webp" alt="ティーグラウンドで、前の特設ティーを指す人と後ろを指す人のあいだで迷うゴルファーのイラスト" loading="lazy" width="1200" height="675"><span class="rt">前進4打は得か損か</span><span class="rd">ショート・ミドル・ロング別に打ち直しと比べた</span></a></li>
+          <li><a href="score/putts.html"><img class="manga" src="assets/photo/manga-putts.webp" alt="グリーンの外のカラーにある球にパターを構える人と、スコアカードを持って首をかしげる友だちのイラスト" loading="lazy" width="1200" height="675"><span class="rt">パット数の数え方</span><span class="rd">カラーからのパターは数えない。平均パット数の目安</span></a></li>
+          <li><a href="course/sauna-gaikiyoku.html"><img class="manga" src="assets/photo/manga-sauna-gaikiyoku.webp" alt="サウナと水風呂のあと、ゴルフ場の外のデッキで横になって休む3人" loading="lazy" width="1200" height="675"><span class="rt">サウナで外気浴までできるゴルフ場</span><span class="rd">関東134施設を確認。行けるのは8コース</span></a></li>
+          <li><a href="course/round-time.html"><img class="manga" src="assets/photo/manga-par3-wait.webp" alt="パー3のティーで4人の組が打てずに待ち、奥のグリーンでは前の組がパットをしていて、後ろにはカートの組も着いたイラスト" loading="lazy" width="1200" height="675"><span class="rt">プレーに時間がかかる理由</span><span class="rd">スタート間隔7分と8分で、最後の組は21分違う</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="games-note"><a class="more" href="column/" style="font-weight:700; color:var(--blue); text-decoration:none">コラムをすべて見る →</a></p>
   </div>
 </section>
 
@@ -1236,7 +1228,7 @@
 /* 後半の各ブロックを、画面に入ったときに順に出す。動きを減らす設定の人には何もしない */
 (function () {
   if (!('IntersectionObserver' in window) || !matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
-  var sel = 'section:not(.cta) h2, section .lead, .game, .feat, .score-inner > *, .hole-hist > *, .score-links a, .read-col, .plan, .faq details, .shots, .video-sec video, .games-note, .games-points, .cta .wrap > *';
+  var sel = 'section:not(.cta) h2, section .lead, .game, .feat, .score-inner > *, .sblk, .score-links a, .read-col, .plan, .faq details, .vshots, .video-sec video, .games-note, .games-points, .cta .wrap > *';
   var vh = innerHeight;
   var io = new IntersectionObserver(function (es) {
     var n = 0;
