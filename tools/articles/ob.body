@@ -1,0 +1,218 @@
+<figure class="figure photo">
+<img src="../assets/photo/ob-photo.webp" width="1200" height="675" alt="両側に木が並ぶホールへ、ティーからドライバーを振り抜いた人の後ろ姿" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block">
+<figcaption>ティーショットがOBなら、打ち直しは3打目です。（写真：Unsplash）</figcaption>
+</figure>
+
+<p class="intro">ゴルフのOB（アウトオブバウンズ）は、<strong>1打の罰を足して、元の場所から打ち直します</strong>。<br><br><strong>ティーショットがOBなら、打ち直しは3打目</strong>です。OBになった1打と、罰の1打を数えるからです。<br><br>この記事では、OBの数え方を例と表でまとめます。あわせて、2打罰で前から打つローカルルールや前進4打との違い、暫定球、白杭の見方、赤杭・黄杭（ペナルティーエリア）やロストボールとの違いも、ゴルフ規則で確かめます。</p>
+
+<figure class="figure">
+<svg font-family="-apple-system,'Hiragino Sans',sans-serif" viewBox="0 0 360 372" role="img" aria-labelledby="obct obcd" xmlns="http://www.w3.org/2000/svg">
+<title id="obct">ティーショットがOBのときの打数の数え方</title>
+<desc id="obcd">1打目のティーショットがOB。罰の1打を足して、ティーからの打ち直しが3打目。打ち直しもOBなら次は5打目。</desc>
+<rect width="360" height="372" fill="#ffffff"/>
+<text x="14" y="30" font-size="19" font-weight="700" fill="#1c1c1e">ティーショットがOBのとき</text>
+<text x="14" y="56" font-size="16" fill="#6e6e73">1打の罰を足して、元の場所から</text>
+<rect x="14" y="74" width="104" height="62" rx="8" fill="#9aa7b4"/>
+<text x="66" y="112" font-size="19" font-weight="800" fill="#fff" text-anchor="middle">1打目</text>
+<text x="130" y="100" font-size="17" font-weight="700" fill="#1c1c1e">ティーショット</text>
+<text x="130" y="124" font-size="16" fill="#d64545" font-weight="700">OB</text>
+<rect x="14" y="146" width="104" height="62" rx="8" fill="#f0933c"/>
+<text x="66" y="184" font-size="19" font-weight="800" fill="#fff" text-anchor="middle">＋1打</text>
+<text x="130" y="172" font-size="17" font-weight="700" fill="#1c1c1e">OBの罰</text>
+<text x="130" y="196" font-size="16" fill="#3a3a3c">打たないが1打と数える</text>
+<rect x="14" y="218" width="104" height="62" rx="8" fill="#1479d2"/>
+<text x="66" y="256" font-size="19" font-weight="800" fill="#fff" text-anchor="middle">3打目</text>
+<text x="130" y="244" font-size="17" font-weight="700" fill="#1c1c1e">ティーから打ち直し</text>
+<text x="130" y="268" font-size="16" fill="#3a3a3c">ティーアップできる</text>
+<text x="14" y="314" font-size="16" fill="#6e6e73">打ち直しもOBなら、次は5打目</text>
+<text x="14" y="340" font-size="16" fill="#6e6e73">2打目がOBなら、同じ所から4打目</text>
+</svg>
+<figcaption>OBは「打った1打」と「罰の1打」の両方を数えます。打ち直しは、その次の打数です。</figcaption>
+</figure>
+
+<h2 id="count">OBの数え方：1打罰で、元の場所から打ち直す</h2>
+<p>ゴルフ規則（規則18.2）では、球がOBになったら<strong>1打の罰を足し、直前に打った場所からもう一度打ちます</strong>。球が飛んだ距離も失うので、「ストロークと距離の罰」と呼ばれます。</p>
+<p>数え方は、どのショットがOBでも同じです。<strong>OBになった打数に、2を足した数が次の打数</strong>になります。</p>
+<div class="table-scroll">
+<table>
+  <tr><th>OBになった球</th><th>次に打つ場所</th><th class="nw">次の打数</th></tr>
+  <tr><td>ティーショット（1打目）</td><td>ティー</td><td class="nw"><strong>3打目</strong></td></tr>
+  <tr><td>打ち直しのティーショット（3打目）</td><td>ティー</td><td class="nw"><strong>5打目</strong></td></tr>
+  <tr><td>フェアウェイからの2打目</td><td>2打目を打った所</td><td class="nw"><strong>4打目</strong></td></tr>
+  <tr><td>3打目</td><td>3打目を打った所</td><td class="nw"><strong>5打目</strong></td></tr>
+</table>
+</div>
+
+<h3>「OBは2打罰」は正しい？</h3>
+<p>罰は<strong>1打</strong>です。ただ、OBになった1打はどこにも進んでいないので、スコアは<strong>OB1回で2打増えます</strong>。「OBは2打損」と言われるのは、このためです。</p>
+<p>「2打罰」が出てくるのは、下で説明するローカルルール（前から打つ代わりに2打罰）のほうです。</p>
+
+<h3>例：パー4でティーショットがOBだったホール</h3>
+<div class="example">
+  <p class="ttl">スコアの数え方</p>
+  <p>1打目　ティーショットがOB<br>
+  （罰の1打）<br>
+  3打目　ティーから打ち直して、フェアウェイへ<br>
+  4打目　グリーンに乗る<br>
+  5打目・6打目　2パット</p>
+  <p class="note" style="margin-top:8px">このホールのスコアは<strong>6</strong>（ダブルボギー）です。OBが無ければ「2打目でグリーン、2パットのパー」だった内容が、2打増えて6になります。</p>
+</div>
+
+<h3>打ち直す場所：ティーならティーアップできる</h3>
+<p>ティーショットの打ち直しは、ティー（ティーイングエリア）の中ならどこから打ってもよく、<strong>ティーアップもできます</strong>。</p>
+<p>2打目より後の球がOBになった時は、その球を打った所を基点に、<strong>ホールに近づかないクラブ1本分の範囲に球を落として（ドロップして）</strong>打ちます（規則14.6）。</p>
+
+<h2 id="stake">どこからがOB？白杭の見方</h2>
+<p>OBは、コースの境界の外のことです。境界は<strong>白い杭（白杭）か白い線</strong>で示されます。</p>
+<p>ゴルフ規則の決まりは次のとおりです。</p>
+<ul>
+  <li><strong>球の全部が境界の外にある時だけOB</strong> — 球の一部でもコースの中の地面に触れていたり、境界の真上にかかっていたりすれば、OBではありません。</li>
+  <li><strong>白杭の時</strong> — 隣り合う杭の「コース側の面」を、地面の高さで結んだ線が境界です。杭そのものはOBです。</li>
+  <li><strong>白線の時</strong> — 線の「コース側の縁」が境界です。線そのものはOBです。</li>
+</ul>
+
+<figure class="figure">
+<svg font-family="-apple-system,'Hiragino Sans',sans-serif" viewBox="0 0 360 396" role="img" aria-labelledby="obst obsd" xmlns="http://www.w3.org/2000/svg">
+<title id="obst">白杭のどこからがOBか</title>
+<desc id="obsd">白杭のコース側を結んだ線が境界。球がコースの中にある時と、一部が線にかかっている時はセーフ。球の全部が線の外に出た時だけOB。</desc>
+<rect width="360" height="396" fill="#ffffff"/>
+<text x="14" y="30" font-size="19" font-weight="700" fill="#1c1c1e">白杭のどこからがOBか</text>
+<rect x="14" y="48" width="206" height="270" fill="#cfe8c9"/>
+<rect x="220" y="48" width="126" height="270" fill="#e6dfcc"/>
+<line x1="220" y1="62" x2="220" y2="304" stroke="#d64545" stroke-width="2.5" stroke-dasharray="7 5"/>
+<rect x="220" y="56" width="16" height="16" fill="#fff" stroke="#6e6e73" stroke-width="1.5"/>
+<rect x="220" y="294" width="16" height="16" fill="#fff" stroke="#6e6e73" stroke-width="1.5"/>
+<text x="244" y="70" font-size="16" fill="#3a3a3c">白杭</text>
+<text x="26" y="78" font-size="16" font-weight="700" fill="#2e6b3a">コース側</text>
+<text x="334" y="110" font-size="16" font-weight="700" fill="#7a6a3a" text-anchor="end">OB側</text>
+<circle cx="184" cy="140" r="12" fill="#fff" stroke="#3a3a3c" stroke-width="1.5"/>
+<text x="26" y="146" font-size="16" fill="#1c1c1e">中：セーフ</text>
+<circle cx="224" cy="196" r="12" fill="#fff" stroke="#3a3a3c" stroke-width="1.5"/>
+<text x="26" y="202" font-size="16" fill="#1c1c1e">線の上：セーフ</text>
+<circle cx="248" cy="252" r="12" fill="#fff" stroke="#d64545" stroke-width="2.5"/>
+<text x="26" y="258" font-size="16" font-weight="700" fill="#d64545">全部が外：OB</text>
+<text x="14" y="346" font-size="16" fill="#6e6e73">境界は、白杭のコース側を結んだ線</text>
+<text x="14" y="372" font-size="16" fill="#6e6e73">球の全部が外に出た時だけOB</text>
+</svg>
+<figcaption>上から見た図。球の一部でも境界の線にかかっていれば、OBではありません。</figcaption>
+</figure>
+
+<p>あわせて覚えておくと役に立つ決まりが2つあります。</p>
+<ul>
+  <li><strong>OBの区域に立って打ってもよい</strong> — 球がコースの中にあれば、足がOBの側に出ていてもかまいません。</li>
+  <li><strong>白杭は抜けない</strong> — 白杭や境界のフェンスは「境界物」で、手で動かせる物でも動かしてはいけません。じゃまでも、罰なしで球を動かすこともできません。</li>
+</ul>
+
+<figure class="figure">
+<img src="../assets/photo/manga-ob.webp" width="1200" height="675" alt="白杭の外の草むらに止まった球を、しゃがんで見る人と、白杭のあいだを指さす友だちのイラスト" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;display:block">
+<figcaption>球の全部が、白杭のコース側を結んだ線の外に出ていればOBです。</figcaption>
+</figure>
+
+<h2 id="local">打ち直し・2打罰で前から・前進4打の違い</h2>
+<p>ティーショットがOBの時のやり方は、実際のラウンドでは3つあります。<strong>ゴルフ規則どおりなのは「打ち直し」だけ</strong>で、あとの2つは、そのゴルフ場や競技が決めている時だけ使えます。</p>
+<div class="table-scroll">
+<table>
+  <tr><th style="min-width:5.2em">やり方</th><th style="min-width:6.5em">どこから</th><th class="nw">何打目</th><th style="min-width:9em">何の決まりか</th></tr>
+  <tr><td><strong>打ち直し</strong></td><td>ティー</td><td class="nw">3打目</td><td>ゴルフ規則（規則18.2）。いつでも使える</td></tr>
+  <tr><td><strong>2打罰で前から</strong></td><td>球が出た辺りの、フェアウェイの端の近く</td><td class="nw">4打目</td><td>2019年からのローカルルールのひな型（E-5）。採用している時だけ</td></tr>
+  <tr><td><strong>前進4打</strong></td><td>前にある特設ティー</td><td class="nw">4打目</td><td>ゴルフ場ごとの決まり。ゴルフ規則には無い</td></tr>
+</table>
+</div>
+
+<h3>2019年からのローカルルール：2打罰で、出た辺りから打つ</h3>
+<p>2019年のゴルフ規則の改定で、<strong>OBや紛失球の時、打ち直しに戻らず、2打罰で前から打てるローカルルール</strong>のひな型（E-5）ができました。</p>
+<p>球を落とせるのは、<strong>球がOBの境界を越えた辺りと、そこからいちばん近いフェアウェイの端のあいだ</strong>です（フェアウェイの中へはクラブ2本分まで。ホールには近づけません）。ティーショットがOBなら、そこから<strong>4打目</strong>を打ちます。</p>
+<p>「打ち直して3打目がそこまで飛んだ」のと同じ打数になる、という考え方です。次の点に気をつけてください。</p>
+<ul>
+  <li><strong>採用している時だけ使える</strong> — ゴルフ場のローカルルールか、コンペの決まりに書いてある時だけです。</li>
+  <li><strong>暫定球を打ったら使えない</strong> — 暫定球を打った後は、その球で続けます。</li>
+  <li><strong>正式な競技には向かない</strong> — R&amp;Aは、仲間内のラウンドやコンペなどの一般的なプレー向けで、プロや上級者の競技には適さないとしています。</li>
+</ul>
+
+<h3>前進4打：前の特設ティーから4打目</h3>
+<p>日本のゴルフ場でよく見るのは、こちらです。ティーショットがOBの時、<strong>前のほうに置かれた特設ティーから4打目として打ちます</strong>（プレーイング4）。</p>
+<p>進行を早めるためにゴルフ場が決めているもので、ゴルフ規則にはありません。「必ず特設ティーから」のゴルフ場と、「打ち直しと選べる」ゴルフ場があります。</p>
+<p>2打罰のローカルルールとの違いは、<strong>打つ場所</strong>です。E-5は球が出た辺りから、前進4打は決まった特設ティーから打ちます。どちらも次は4打目です。</p>
+<p>選べる時にどちらが得かは、ホールの長さと特設ティーの場所で変わります。計算した結果は<a href="zenshin4.html">前進4打は得か損か</a>にまとめています。</p>
+
+<h2 id="provisional">暫定球：OBかもしれない時は、もう1球打っておく</h2>
+<p>球がOBかどうか、行ってみないと分からない時があります。行ってからOBと分かると、元の場所まで戻ることになり、後ろの組を待たせます。</p>
+<p>そこで、<strong>OBか紛失かもしれない時は、その場でもう1球打っておけます</strong>。これが暫定球です（規則18.3）。</p>
+<ul>
+  <li><strong>「暫定球を打ちます」と言ってから打つ</strong> — 「もう1球打ちます」「打ち直します」だけでは足りません。言わずに打つと、その球が1打罰の打ち直しになり、元の球は見つかっても使えません。</li>
+  <li><strong>元の球がセーフなら、元の球で続ける</strong> — 暫定球は拾います。暫定球の打数と罰は数えません。</li>
+  <li><strong>元の球がOBか、3分探して見つからなければ、暫定球で続ける</strong> — ティーショットの暫定球は3打目だったことになり、次は4打目です。</li>
+  <li><strong>池などに入っただけの時は打てない</strong> — 球がペナルティーエリアに入ったことがはっきりしている時は、暫定球ではなく、ペナルティーエリアの決まりで進めます。</li>
+</ul>
+<p>暫定球を暫定球のまま打ち続けられるのは、元の球がありそうな場所に着くまでです。そこよりホールに近い所から暫定球を打つと、その時点で暫定球が正式な球になり、元の球は使えなくなります。</p>
+
+<h2 id="penalty-area">OBとペナルティーエリア（赤杭・黄杭）の違い</h2>
+<p>白杭はOB、<strong>赤杭と黄杭はペナルティーエリア</strong>（池・川・谷など）です。似ているようで、数え方がはっきり違います。</p>
+<div class="table-scroll">
+<table>
+  <tr><th></th><th>OB<br><small>白杭・白線</small></th><th>ペナルティーエリア<br><small>赤杭・黄杭</small></th></tr>
+  <tr><td class="nw"><strong>罰</strong></td><td>1打</td><td>1打（そのまま打てば罰なし）</td></tr>
+  <tr><td class="nw"><strong>打つ場所</strong></td><td>元の場所へ戻る</td><td>入った所の近くや後ろから打てる</td></tr>
+  <tr><td class="nw"><strong>そのまま打つ</strong></td><td>できない</td><td>できる</td></tr>
+  <tr><td class="nw"><strong>どこから</strong></td><td>球の全部が外に出たら</td><td>球の一部が触れたら</td></tr>
+  <tr><td class="nw"><strong>杭・線</strong></td><td>杭も線もOB</td><td>杭も線もエリアの中</td></tr>
+</table>
+</div>
+<p>ペナルティーエリアは、打てそうなら<strong>罰なしでそのまま打てます</strong>。打てない時は1打の罰で、次の中から選びます（規則17.1）。</p>
+<ul>
+  <li><strong>元の場所から打ち直す</strong>（赤・黄どちらも）</li>
+  <li><strong>後ろに下がって打つ</strong>（赤・黄どちらも） — ホールと、球がエリアの縁を最後に越えた地点を結んだ線の上を、後ろへ下がります。</li>
+  <li><strong>横に出して打つ</strong>（赤だけ） — 球が縁を最後に越えた地点から、ホールに近づかないクラブ2本分の範囲に落とします。</li>
+</ul>
+<p>ティーショットが赤杭の中に入り、横に出して打つなら、次は<strong>3打目</strong>です。OBと同じ「次は3打目」でも、OBはティーから、赤杭は球が入った辺りから打てます。この差が、OBがいちばん重いと言われる理由です。</p>
+<p class="note">仲間内では、ペナルティーエリアに入れて1打足すことを「1ペナ」と呼ぶことがあります。SQOREの画面でも「OB」と「1ペナ」を分けて記録します。</p>
+
+<h2 id="lost">ロストボール（紛失球）の数え方はOBと同じ</h2>
+<p>球が見つからない時（紛失球）も、<strong>OBと同じく1打罰で元の場所から打ち直し</strong>です（規則18.2）。ティーショットがロストなら、打ち直しは3打目です。</p>
+<ul>
+  <li><strong>探せるのは3分</strong> — 探し始めてから3分以内に見つからなければ、紛失です。</li>
+  <li><strong>池に入ったのが確かな時は別</strong> — 球は見つからなくても、ペナルティーエリアに入ったことがはっきりしていれば、ペナルティーエリアの決まり（1打罰で入った辺りから）で進められます。</li>
+  <li><strong>林や深いラフは暫定球を</strong> — 見つからないかもしれない時は、OBの時と同じく暫定球を打っておけます。</li>
+</ul>
+<p>2打罰で前から打つローカルルール（E-5）は、紛失球にも使えます。前進4打を紛失球にも使えるかは、ゴルフ場の決まりによります。</p>
+
+<h2 id="sqore">OBを数えておくと、自分のOBの多さが分かる</h2>
+<p>OBは1回で2打増えます。1ラウンドに2回なら4打です。自分が1ラウンドに何回OBを打っているか、どのホールで打っているかは、記録していないと意外と分かりません。</p>
+<div class="app-shot">
+  <div>
+    <p class="ttl">OBの回数を、ホールごとに記録する</p>
+    <p>iPhone・Androidアプリの<a href="../">SQORE</a>は、スコア画面の自分の行にある<strong>「ホール詳細」</strong>をタップすると、<strong>「OB」と「1ペナ」の回数</strong>を＋と−で入れられます。1人で回る日は、自分の行の下にそのまま並びます。</p>
+    <p>OBの回数は、打数とは別の記録です。<strong>打数は、罰の1打もふくめた数を自分で入れます</strong>（ティーショットがOBで、打ち直してから4打で上がれば「6」）。</p>
+    <p class="cap">ホール詳細の記録は無料です。面倒な日は、打数だけ入れてもかまいません。</p>
+  </div>
+  <img src="../assets/ss6.webp" alt="ティーショットの方向・OB・1ペナ・ガードバンカーを記録するSQOREのホール詳細の画面" loading="lazy" width="415" height="900">
+</div>
+
+<div class="score-links">
+  <a class="appget" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=score-ob&mt=8"><img src="../assets/icon_180.png" alt="SQOREのアプリアイコン" loading="lazy" width="180" height="180"><span class="rt">SQOREを無料で入手（iPhone・Android）</span><span class="rd">スコアの記録と分析は無料。OBの回数とOB率も無料で見られます</span></a>
+</div>
+
+<h3>記録すると分かること</h3>
+<ul>
+  <li><strong>OBの数とOB率</strong> — ラウンド後の「この日の分析」と、全ラウンドをまとめた詳細分析に、OBの回数（1ラウンド平均も）と<strong>「OB率」（OBが出たホールの割合）</strong>が出ます（無料）。</li>
+  <li><strong>そのホールのOB率が、打つ前に出る</strong> — 同じゴルフ場をもう一度回ると、スコア画面に「このホールの過去平均5.2 OB率33%」のように出ます。こちらのOB率は、そのホールを回ったうち、OBが出た回の割合です（表示は無料）。</li>
+  <li><strong>OBの多いホールは「OB注意」</strong> — 同じホールを3回以上回り、OBが出た回が3割以上あると、「OB注意 過去5回中2回」のように知らせます。OBした回のティーショットの向きがかたよっていれば「右OB注意」のように向きも付きます（無料）。</li>
+  <li><strong>そのホールの過去の記録</strong> — タップすると、使ったクラブ・ティーショットの方向・OB・打数を1ラウンドずつさかのぼれます（プレミアム）。</li>
+</ul>
+<div class="app-shot">
+  <div>
+    <p class="ttl">「このホールは3回に1回OB」が、打つ前に分かる</p>
+    <p>OBは、同じホールで、同じ向きにくり返しやすいミスです。<strong>打つ前にOB率が目に入れば、ドライバーをやめて短いクラブで打つ</strong>、という判断ができます。</p>
+    <p>詳細分析の「傾向と対策」では、OBと1ペナで1ラウンドに何打失っているかも出ます。OBは1回2打で計算します（プレミアム。5ラウンド分の記録から）。</p>
+  </div>
+  <img src="../assets/ss8.webp" alt="いま打つホールの自分の平均スコアとOB率をスコア画面に表示するSQOREの画面" loading="lazy" width="415" height="900">
+</div>
+<p>握りをする日は、<a href="../rules/point.html">ポイント制</a>でOBに罰点を付けることもできます。罰点を設定すると、スコア画面の各自の行に「OB」のボタンが出て、タップで回数を入れられます。</p>
+
+<h2 id="source">出典</h2>
+<ul>
+  <li>R&amp;A「ゴルフ規則」（2023年版・日本語）規則18.1・18.2（ストロークと距離の救済、紛失球、アウトオブバウンズ）、規則18.3（暫定球）、規則17.1（ペナルティーエリア）、規則14.6（直前に打った場所から打つ時の決まり）</li>
+  <li>R&amp;A「ゴルフ規則」定義「アウトオブバウンズ」「境界物」「ペナルティーエリア」</li>
+  <li>R&amp;A「委員会の措置」セクション8 ローカルルールひな型E-5（紛失球やアウトオブバウンズの球についてストロークと距離に代わる選択肢）</li>
+</ul>
+<p class="note">規則の文はR&amp;Aの公式サイト（randa.org）の日本語版で2026年12月に確かめました。前進4打の扱いはゴルフ場ごとに違うので、当日のローカルルールを確かめてください。競技では、その競技の決まりが先です。</p>
