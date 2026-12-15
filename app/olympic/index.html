@@ -58,7 +58,7 @@
       "name": "メダルの配点は変えられますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ルール設定から自由に変えられます。3パット減点・バーディ加点・ニアピン加点・手動ポイントも設定できます。"
+        "text": "ルール設定から自由に変えられます。3パット減点・バーディ加点・ニアピン加点・ドラコン加点・手動ポイントも設定できます。"
       }
     },
     {
@@ -322,7 +322,7 @@
       </div>
       <p class="oc-pnote">配点は会によって違います。変えられます。<br>アプリの初期値はこの10倍（50・40・30・20・10）で、結果の比率は同じです。3人以下は鉄なしの4種です。</p>
     </div>
-    <p class="oc-sec">取ったメダルの数（押すと1枚ふえます）</p>
+    <p class="oc-sec">取ったメダルの数（タップすると1枚ふえます）</p>
     <div class="oc-card" id="oc-players"></div>
     <button type="button" class="oc-calc" id="oc-calc">✓&nbsp;&nbsp;精算を計算する</button>
     <div class="oc-res" id="oc-res" hidden aria-live="polite"></div>
@@ -331,7 +331,7 @@
 </div>
 <div class="oc-go">
   <p class="oc-go-t">ラウンド中に数えるなら、アプリで</p>
-  <p>アプリなら、ホールごとにメダルを押すだけで自動で数えます。スコアも残り、ラスベガスなど他のゲームも同時に計算できます。ゲームのポイント計算と精算は無料です。</p>
+  <p>アプリなら、ホールごとにメダルをタップするだけで自動で数えます。スコアも残り、ラスベガスなど他のゲームも同時に計算できます。ゲームのポイント計算と精算は無料です。</p>
   <div class="store-btns">
     <a class="store-badge store-badge-apple" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=app-olympic&mt=8">
       <img src="../../assets/badge_appstore_ja.svg" alt="App Store からダウンロード" width="136" height="50" loading="lazy" decoding="async">
@@ -552,6 +552,7 @@
     <div class="dr"><b>3パット減点</b><span>あり（点数も設定可）／なし</span></div>
     <div class="dr"><b>スコア加点</b><span>バーディ／イーグル／ホールインワンにボーナス点</span></div>
     <div class="dr"><b>ニアピン加点</b><span>PAR3でワンオンして最もピンに近い人に加点</span></div>
+    <div class="dr"><b>ドラコン加点</b><span>PAR5でフェアウェイに残して一番遠くまで飛ばした人に加点</span></div>
     <div class="dr"><b>手動ポイント</b><span>独自ルールぶんをその場で加減点</span></div>
     <div class="dr"><b>人数</b><span>2〜4人（3人以下は鉄を除いたダイヤ・金・銀・銅の4種に自動で切り替え）</span></div>
   </div>
@@ -561,7 +562,7 @@
   </figure>
   </div>
   <p class="demo-note"><a href="../las-vegas-olympic/" style="display:inline-block;background:#fff;border:2px solid var(--blue);color:var(--blue-deep);font-weight:800;border-radius:12px;padding:9px 18px;text-decoration:none;">ラスベガスと同時に動かすデモも見る →</a></p>
-  <p class="demo-note">アプリでは、これが<strong>18ホールずっと自動</strong>。ラスベガスやドラコン・ニアピンと同時進行しても、それぞれ別々に集計して精算まで一気に終わります。</p>
+  <p class="demo-note">アプリでは、これが<strong>18ホールずっと自動</strong>。ラスベガスやナッソーと同時進行しても、それぞれ別々に集計して精算まで一気に終わります（ニアピン・ドラコンはオリンピックの加点として入れます）。</p>
 </div>
 
 <div class="cta">
@@ -599,10 +600,11 @@
   <tr><td>3パット減点</td><td>あり（点数も設定可）／なし</td></tr>
   <tr><td>スコアの加点</td><td>バーディ・イーグル・ホールインワンにボーナス点</td></tr>
   <tr><td>ニアピン加点</td><td>PAR3でワンオンして最もピンに近い人に加点</td></tr>
+  <tr><td>ドラコン加点</td><td>PAR5でフェアウェイに残して一番遠くまで飛ばした人に加点</td></tr>
   <tr><td>手動ポイント</td><td>独自ルールぶんをその場で加減点</td></tr>
   <tr><td>人数</td><td>2〜4人。3人以下は鉄を除いたダイヤ・金・銀・銅の4種に自動で切り替え</td></tr>
   <tr><td>パット記録</td><td>メダルと連動して1パットを自動記録（平均パットなどの分析に反映）</td></tr>
-  <tr><td>同時進行</td><td>ラスベガス・ナッソー・ホールベスト・へび・ドラコンなどと並行集計</td></tr>
+  <tr><td>同時進行</td><td>ラスベガス・ナッソー・ホールベスト・へびなどと並行集計（ニアピン・ドラコンはオリンピックの加点の設定で入れます）</td></tr>
 </table>
 </div>
 
@@ -625,7 +627,7 @@
   </details>
   <details>
     <summary>メダルの配点は変えられますか？</summary>
-    <p>ルール設定から自由に変えられます。3パット減点・バーディ加点・ニアピン加点・手動ポイントも設定できます。</p>
+    <p>ルール設定から自由に変えられます。3パット減点・バーディ加点・ニアピン加点・ドラコン加点・手動ポイントも設定できます。</p>
   </details>
   <details>
     <summary>3人でもオリンピックができますか？</summary>
@@ -801,7 +803,7 @@
   $("dmCalc").addEventListener("click", () => {
     const raws = sel.map((k) => { const m = MEDALS.find((x) => x.k === k); return m ? m.pt : 0; });
     const total = raws.reduce((a, b) => a + b, 0);
-    if (total === 0) { showStamp("メダルなし", "全員 ±0", false, "誰かのメダルを選んでから押してみてください", 1800); return; }
+    if (total === 0) { showStamp("メダルなし", "全員 ±0", false, "誰かのメダルを選んでからタップしてみてください", 1800); return; }
     const nets = raws.map((r) => 4 * r - total);
     for (let i = 0; i < 4; i++) {
       const v = nets[i];
