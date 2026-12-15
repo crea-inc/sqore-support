@@ -572,6 +572,74 @@
 @keyframes sq-float { 50% { translate: 0 -6px; } }
 @keyframes sq-open { from { opacity: 0; transform: translateY(-4px); } }
 @keyframes sq-up { from { opacity: 0; translate: 0 44px; } }
+
+  /* ===== 最初の画面のすぐ下: ポイント計算とスコア分析 ===== */
+  #two { padding: 28px 0 8px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .two-card { background: #fff; border-radius: 20px; border-top: 4px solid var(--blue); box-shadow: 0 6px 22px rgba(11,92,171,.12); padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .two-card .kicker { font-size: 14px; font-weight: 800; color: var(--blue); letter-spacing: .04em; }
+  .two-card h2 { font-size: 23px; text-align: left; line-height: 1.45; margin-top: 4px; }
+  .two-body { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 14px; flex: 1; align-content: start; }
+  /* スクショの見せたい所だけを帯に切り出す(--x --y --w --h は 415x900 の中の位置) */
+  .two-shot { position: relative; overflow: hidden; width: 100%; aspect-ratio: calc(var(--w)) / calc(var(--h)); border-radius: 14px; border: 1px solid #dfe6ee; background: #fff; }
+  .two-shot img { position: absolute; left: 0; top: 0; max-width: none; height: auto; width: calc(41500% / var(--w)); margin-left: calc(var(--x) * -100% / var(--w)); margin-top: calc(var(--y) * -100% / var(--w)); }
+  .two-card ul { list-style: none; display: grid; gap: 12px; }
+  .two-card li { position: relative; padding-left: 16px; font-size: 16px; line-height: 1.65; color: #3a3a3c; }
+  .two-card li::before { content: ""; position: absolute; left: 2px; top: .68em; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
+  .two-card li small { font-size: 14px; color: var(--gray); }
+  .two-go { display: flex; align-items: center; justify-content: center; margin-top: 18px; padding: 11px 16px; border-radius: 999px; background: #e9f3fd; color: var(--blue-deep); font-weight: 800; font-size: 16px; text-decoration: none; }
+  .two-go:hover { background: #d9eafb; }
+  @media (max-width: 760px) { .two { grid-template-columns: 1fr; gap: 14px; } }
+  @media (max-width: 600px) {
+    #two { padding-top: 14px; }
+    .two-card { padding: 18px 16px 16px; }
+    .two-card h2 { font-size: 21px; }
+    .two-card ul { gap: 9px; }
+    .two-go { margin-top: 14px; }
+  }
+
+  /* ===== スコア分析の枠(上=どのアプリにもある分析を小さく / 下=さらに、の3つを主役に) ===== */
+  .two.two2 { grid-template-columns: 1fr; }
+  @media (min-width: 761px) { .two2 .nigiri .two-body { grid-template-columns: 340px 1fr; align-items: center; gap: 24px; } .two2 .nigiri .two-go { align-self: flex-start; padding-inline: 28px; } }
+  .basic { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 12px; }
+  .basic b { font-size: 14px; font-weight: 700; color: var(--gray); margin-right: 2px; }
+  .basic span { font-size: 14px; font-weight: 700; color: #3a3a3c; background: #f1f4f8; border-radius: 999px; padding: 3px 11px; }
+  .more-h { display: flex; align-items: center; gap: 10px; margin-top: 18px; }
+  .more-h i { font-style: normal; flex: none; font-size: 14px; font-weight: 900; color: #fff; background: var(--blue); border-radius: 999px; padding: 3px 13px; letter-spacing: .08em; }
+  .more-h h2 { font-size: 23px; text-align: left; line-height: 1.45; margin: 0; }
+  .more3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+  .q { background: #f5f9fe; border: 1px solid #dbe8f6; border-radius: 16px; padding: 14px 14px 14px; display: flex; flex-direction: column; gap: 10px; }
+  .q h3 { font-size: 19px; line-height: 1.45; color: var(--blue-deep); font-weight: 800; }
+  .q p { font-size: 16px; line-height: 1.7; color: #3a3a3c; }
+  .q .tagp { display: inline-block; font-size: 13px; font-weight: 800; color: #8a6400; background: #fff3c9; border-radius: 6px; padding: 1px 7px; margin-left: 2px; white-space: nowrap; }
+  .q small { font-size: 14px; color: var(--gray); line-height: 1.6; }
+  .q .two-shot { order: 0; }
+  .q .cardshot { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid #dfe6ee; background: #f2f2f7; }
+  .nw { white-space: nowrap; }
+  .only { margin-top: 14px; font-size: 15px; line-height: 1.7; color: #3a3a3c; }
+  .only a { color: var(--blue-deep); font-weight: 800; }
+  .only .fee { display: block; color: var(--gray); font-size: 14px; margin-top: 4px; }
+  @media (max-width: 760px) { .more3 { grid-template-columns: 1fr; gap: 12px; } }
+  /* パソコンは画像の中の字を読める大きさにするため、1枚ずつ左に画像・右に文 */
+  @media (min-width: 761px) {
+    .more3 { grid-template-columns: 1fr; }
+    .q { display: grid; grid-template-columns: 360px 1fr; grid-template-rows: auto auto auto 1fr; column-gap: 26px; row-gap: 10px; align-items: start; padding: 18px; }
+    .q .cardshot { grid-column: 1; grid-row: 1 / span 4; }
+    .q > :not(.cardshot) { grid-column: 2; }
+    .q h3 { font-size: 22px; margin-top: 6px; }
+    .q p { font-size: 17px; }
+  }
+  @media (max-width: 600px) { .more-h h2 { font-size: 21px; } .q h3 { font-size: 19px; } }
+  /* スマホは端末の絵を低くして、2枚を早く見せる */
+  @media (max-width: 860px) {
+    .phones { height: 230px; }
+    .hero .badges { display: none; }
+    .store-btns { margin-top: 22px; }
+    .ph { bottom: auto; top: 0; }
+    .ph-back { bottom: auto; top: 34px; }
+    .float-games { top: 8px; }
+    .float-auto { bottom: 56px; }
+  }
 </style>
 <link rel="stylesheet" href="assets/footer.css">
 </head>
@@ -592,12 +660,12 @@
   <div class="hero-grid">
     <div class="hero-copy">
       <span class="eyebrow"><img src="assets/icon_120.webp" alt="" width="32" height="32">SQORE（スコア）</span>
-      <h1>ゴルフの握りを<br>ポイントで<em>自動計算</em></h1>
-      <p class="sub">オリンピック・ラスベガス・ナッソー・ホールベストなど、仲間内でポイントを競う定番ゲームに多数対応の無料iPhone・Androidアプリ</p>
+      <h1>ゴルフの握りの<em>計算</em>も<br>パーオン率の<em>その先</em>の<br>スコア分析も</h1>
+      <p class="sub">ラスベガス・オリンピックなど握りのポイントを計算。スコアは、いま打つホールの過去・天気別の平均・縮まる打数まで出る、無料の<span class="nw">iPhone・Androidアプリ</span></p>
       <div class="badges">
-        <span>入力はワンタップ</span>
-        <span>途中経過もすぐ</span>
-        <span>精算まで一発</span>
+        <span>16種類のゲーム</span>
+        <span>このホールの過去</span>
+        <span>天気別のスコア</span>
       </div>
       <div class="store-btns">
         <a class="store-badge store-badge-apple" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=top&mt=8">
@@ -621,6 +689,52 @@
 <div class="hero-spacer"></div>
 <!--TOPNEWS--><!--/TOPNEWS-->
 <main>
+
+<section id="two">
+  <div class="wrap">
+    <div class="two two2">
+      <div class="two-card">
+        <span class="kicker">スコア分析</span>
+        <div class="basic"><b>もちろん出ます</b><span>パーオン率</span><span>ボギーオン率</span><span>リカバリー率</span><span>平均パット</span><span>OB率</span></div>
+        <div class="more-h"><i>さらに</i><h2>自分の記録から、<span class="nw">ここまでわかる</span></h2></div>
+        <div class="more3">
+          <div class="q">
+            <h3>このホール、前はどうだった？</h3>
+            <img class="cardshot" src="assets/ss_ob_caution.webp" alt="1番ホールを開いた時に「右OB注意 過去6回中3回」と出るSQOREのスコア画面" width="720" height="901" loading="lazy">
+            <p>同じゴルフ場なら、いま打つホールの自分の平均スコアとOB率がスコア画面に出ます。OBが多いホールは、開いた時に「右OB注意 過去6回中3回」のように出ます。</p>
+            <small>その時のクラブ・向き・打数を1回ずつ見るのはプレミアム</small>
+          </div>
+          <div class="q">
+            <h3>寒い日は、いつもより何打多い？</h3>
+            <img class="cardshot" src="assets/ss_weather_score.webp" alt="天気別の平均スコア。雨の日96.8・晴れの日91.2、寒い日95.5・ほどよい日91.7のように並ぶSQOREの画面" width="720" height="890" loading="lazy">
+            <p>雨の日・風が強い日・寒い日・暑い日の自分の平均スコアを、並べて出します。天気は気象庁の観測値から自動で付き、加入前のラウンドにも付きます。<span class="tagp">プレミアム</span></p>
+            <small>国内のゴルフ場で、同じ天気のラウンドと比べる相手のラウンドが3回ずつたまると出ます</small>
+          </div>
+          <div class="q">
+            <h3>どこを練習すれば、何打縮まる？</h3>
+            <img class="cardshot" src="assets/ss_tips.webp" alt="傾向と対策。3パットを半分にできればスコアは約2打縮まる、と練習のおすすめが出るSQOREの画面" width="720" height="604" loading="lazy">
+            <p>「傾向と対策」が、3パット・OB・バンカー・大叩き（トリプルボギー以上）などから、失っている打数が大きいものを2つまで選びます。「半分にできれば、スコアは約2打縮まります」のように、練習のおすすめが出ます。<span class="tagp">プレミアム</span></p>
+            <small>5ラウンド分の記録から出ます</small>
+          </div>
+        </div>
+        <p class="only">ホールの過去と天気別の平均スコアは、GDO・楽天・GN+の公式情報に記載が見当たりませんでした。練習のレッスンはGDO・GN+にもありますが、失っている打数を記録から計算して出す記載は確認できませんでした（天気別と練習のおすすめは2026年12月15日、ホールの過去は2026年8月14日時点。各社のApp Storeの説明文と、GDO・楽天の公式サイトで確認）。<a href="score/compare.html">4つのスコア管理アプリを比べた記事を見る →</a><span class="fee">天気別の平均スコアと傾向と対策はプレミアム（月額100円）、スコアの記録と分析は無料です。</span></p>
+      </div>
+      <div class="two-card nigiri">
+        <span class="kicker">ポイント計算</span>
+        <h2>握りのポイントは、ホールごとにアプリが計算</h2>
+        <div class="two-body">
+          <div class="two-shot" style="--x:62;--y:575;--w:296;--h:172"><img src="assets/ss2.webp" alt="ラスベガスのルール設定。バーディでポイントが倍、ダブルパーで自チーム反転などを選ぶSQOREの画面" width="415" height="900" loading="lazy"></div>
+          <ul>
+            <li>ラスベガス・オリンピック・ナッソーなど16種類。いくつかを同時に進められます。</li>
+            <li>スコアを入れて「ポイント計算する」をタップすると、途中経過が出ます。スコアの記録も同時に進みます。</li>
+            <li>バーディで倍・反転など、仲間内の決まりも選べます。</li>
+          </ul>
+        </div>
+        <a class="two-go" href="#games">対応するゲームを見る</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="about" style="padding-bottom:0">
   <div class="wrap" style="max-width:760px; text-align:center">
@@ -826,9 +940,9 @@
         <li><strong>スコア以外もワンタップ記録。</strong>ティーショットの方向（キープ/左/右/オーバー/ショート）、OB・1ペナ、ガードバンカー、使用クラブまでその場で残せます。</li>
         <li><strong>記録するだけでプレーを分析。</strong>パーオン率・ボギーオン率・リカバリー率・サンドセーブ率がわかります。</li>
         <li><strong>平均パットはパーオン時/ボギーオン時で分けて表示。</strong>パー3・パー4・パー5別の平均スコアで、得意・苦手もひと目でわかります。</li>
-        <li><strong>スコアが縮まる所と、練習のおすすめが出る（プレミアム）。</strong>詳細分析の「傾向と対策」に、3パット・OBと1ペナ・バンカー・トリプルボギー以上のうち失っている打数が大きいものを2つまで出し、「半分にできれば、スコアは約◯打縮まります」と練習のおすすめを添えます。5ラウンド分の記録から出ます。</li>
+        <li><strong>スコアが縮まる所と、練習のおすすめが出る（プレミアム）。</strong>詳細分析の「傾向と対策」に、3パット・OBと1ペナ・バンカー・トリプルボギー以上・スタートの3ホール・大叩きの次のホールのうち失っている打数が大きいものを2つまで出し、「半分にできれば、スコアは約◯打縮まります」と練習のおすすめを添えます。5ラウンド分の記録から出ます。</li>
         <li><strong>入力は一度だけ。</strong>ゲームのポイント計算とスコア・詳細の記録が同時に進むので、二度手間がありません。</li>
-        <li><strong>ラウンドの天気も残る（プレミアム）。</strong>終わったラウンドにその日の天気（気象庁アメダスの観測値。国内のゴルフ場のみ）が付き、詳細分析で天気別の平均スコアが見られます。加入前のラウンドにもさかのぼって付きます。トップ画面の空も時間帯や雨・雪・曇りで変わります（こちらは無料）。</li>
+        <li><strong>ラウンドの天気も残る（プレミアム）。</strong>終わったラウンドにその日の天気（気象庁アメダスの観測値。国内のゴルフ場のみ）が付き、詳細分析で天気別の平均スコアが見られます。加入前のラウンドにも付きます。トップ画面の空も時間帯や雨・雪・曇りで変わります（こちらは無料）。</li>
         <li><strong>前半・休憩・後半の所要時間も残る（プレミアム）。</strong>スコアを確定した時刻から自動で出し、履歴に「前半2:10 休憩1:00 後半2:20」のように表示します。操作はいりません。時刻の記録は加入前から続いているので、加入前のラウンドの分もさかのぼって表示されます（この機能が入ったバージョン以降に回ったラウンドのみ）。</li>
         <li><strong>ラウンド中の歩数・距離・消費カロリーも残る（プレミアム）。</strong>iPhoneのヘルスケア、Androidのヘルスコネクトからラウンドした時間帯の値を読み取り、履歴に表示します。読み取るだけで、アプリやサーバーには保存しません。</li>
         <li><strong>ティーショットの飛距離をその場で測る。</strong>スコア画面の「距離測定」を打った場所でタップし、ボールの所で「ここまで」をタップすると、飛んだ距離がヤードで出ます。測るのは無料。クラブを選んで保存すると、ドライバーの平均・最高飛距離が詳細分析にたまります（保存はプレミアム）。クラブをタップすると1打ずつの記録が並び、測りそこねた記録は左に払って消せます。ドライバーで一番飛んだ1打は、ゴルフ場の名前と一緒に「ベストドライビング」として残ります。</li>
@@ -1047,8 +1161,8 @@
 
 <section class="cta">
   <div class="wrap">
-    <h2>次のラウンドから、計算はSQOREに。</h2>
-    <p>無料ではじめられます。</p>
+    <h2>次のラウンドは、計算も記録もSQOREで。</h2>
+    <p>iPhone・Androidに対応</p>
     <div class="store-btns">
       <a class="store-badge store-badge-apple" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=top&mt=8">
         <img src="assets/badge_appstore_ja.svg" alt="App Store からダウンロード" width="136" height="50" loading="lazy" decoding="async">
@@ -1115,7 +1229,7 @@
 
 <div class="dl-bar">
   <img src="assets/icon_120.webp" alt="">
-  <span class="txt"><b>SQORE</b>ゴルフのポイント自動計算</span>
+  <span class="txt"><b>SQORE</b>握りの計算とスコア分析</span>
   <a class="get" href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=top&mt=8">入手</a>
 </div>
 <script>
