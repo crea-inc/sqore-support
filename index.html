@@ -489,7 +489,8 @@
     }
     .topnav.solid { background: rgba(13,44,71,.92); backdrop-filter: blur(10px); }
     .topnav.hide { transform: translateY(-115%); }
-    .hero { padding-top: 44px; }
+    /* 固定のヘッダーは hero の中にあるので、hero ごと後ろの画像より上に置く(下の入手の帯50より下) */
+    .hero { padding-top: 44px; z-index: 49; }
   }
   @media (max-width: 860px) {
     .hero { background-image: url(assets/hero_bg_sp.webp); background-position: center 70%; }
