@@ -23,6 +23,8 @@ import json
 import os
 import re
 
+import jp_breaks
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "news", "news.json")
 OUT = os.path.join(ROOT, "news", "index.html")
@@ -149,3 +151,4 @@ if __name__ == "__main__":
     with open(TOP, "w", encoding="utf-8") as f:
         f.write(top)
     print("wrote index.html")
+    jp_breaks.run([OUT, TOP])

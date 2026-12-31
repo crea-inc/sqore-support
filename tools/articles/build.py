@@ -86,3 +86,8 @@ for w in [tpl_ct, 'bogey-on', 'ポイント制']:
     pass
 open(f'{R}/{spec["path"]}.html', 'w').write(t)
 print('ok', spec['path'], len(t))
+# 見出しが言葉の途中で折れないように、文節の切れ目を入れる
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import jp_breaks
+jp_breaks.run([f'{R}/{spec["path"]}.html'])

@@ -30,19 +30,22 @@
            box-shadow: 0 3px 14px rgba(11,92,171,.07); }
   [hidden] { display: none !important; }
   .home { display: inline-block; margin-top: 32px; color: #1479d2; font-size: 16px; text-decoration: none; }
+/* 文節で折る(assets/footer.css と同じ) */
+:is(h1, h2, p):has(wbr) { word-break: keep-all; overflow-wrap: normal; text-wrap: balance; }
+.kg { white-space: nowrap; }
 </style>
 </head>
 <body>
 <main class="wrap">
   <img class="icon" src="/assets/icon_180.png" alt="SQORE">
-  <h1>SQOREでルールを受け取る</h1>
-  <p class="lead" id="lead">同じ組の人が決めたゲームのルールを開きます。</p>
+  <h1>SQOREで<wbr>ルールを<wbr>受け取る</h1>
+  <p class="lead" id="lead">同じ組の<wbr>人が<wbr>決めた<wbr>ゲームの<wbr>ルールを<wbr>開きます。</p>
 
   <a class="open" id="open" href="#" hidden>アプリで開く</a>
-  <p class="error" id="broken" hidden>このリンクは読み取れません。送った人にもう一度出してもらってください。</p>
-  <p class="lead" id="pc" hidden>スマートフォンでこのリンクを開いてください。</p>
+  <p class="center error" id="broken" hidden>この<wbr>リンクは<wbr>読み取れません。<wbr>送った<wbr>人に<wbr>もう<wbr>一度<wbr>出して<wbr>もらってください。</p>
+  <p class="lead" id="pc" hidden>スマートフォンで<wbr>この<wbr>リンクを<wbr>開いてください。</p>
 
-  <p class="note">アプリが入っていないときは、ストアから入れてもう一度このリンクを開いてください。</p>
+  <p class="center note">アプリが<wbr>入っていない<wbr>ときは、<wbr>ストアから<wbr>入れてもう<wbr>一度<wbr>この<wbr>リンクを<wbr>開いてください。</p>
   <div class="badges">
     <a href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=r&mt=8"><img src="/assets/badge_appstore_ja.svg" alt="App Storeからダウンロード"></a>
     <a href="https://play.google.com/store/apps/details?id=com.sqore.app&referrer=utm_source%3Dsqore-golf%26utm_medium%3Dweb%26utm_campaign%3Dr"><img src="/assets/badge_googleplay_ja.png" alt="Google Playで手に入れよう"></a>

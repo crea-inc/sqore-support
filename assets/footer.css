@@ -28,3 +28,9 @@ footer.sf li a:hover { color: #fff; text-decoration: underline; background: none
 }
 /* スマホは2列で幅が狭いので14px・折り返す時も1字だけ残さない(12/13) */
 @media (max-width: 640px) { footer.sf li, footer.sf li a { font-size: 14px; } footer.sf li a { text-wrap: balance; } }
+
+/* 文節で折る。<wbr> は tools/jp_breaks.py が入れる。「本格 / 派」のように言葉の途中で折らない。
+   見出しに overflow-wrap: anywhere を付けると、balance が言葉の途中で折ってしまうので付けない。 */
+:is(h1, h2, h3, h4, p, figcaption):has(wbr) { word-break: keep-all; overflow-wrap: normal; text-wrap: balance; }
+.kg { white-space: nowrap; }
+:is(td, th):has(wbr) { word-break: keep-all; overflow-wrap: anywhere; }
