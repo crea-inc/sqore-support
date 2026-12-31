@@ -13,7 +13,7 @@ news.json はアプリ(iOS・Android)も読みに来る。中身はここだけ�
     url    : 任意。くわしいページへのリンク
     below_ios / below_android : 任意 "2.6.5" の形。その版より古いアプリにだけ出す(更新のお願い用)。
              アプリ 2.6.3 / 1.3.3 から効く。それより前の版は無視して全員に出すので注意。
-             サイトのお知らせページには出すが、トップの帯には出さない
+             サイトのトップには、ほかに出すお知らせが無い時に「随時アップデート中」の帯で一番新しい1件を出す
 
 使い方: python3 tools/mknews.py
 """
@@ -77,17 +77,25 @@ def render(items):
 
 
 def top_banner(items, today):
-    """トップの帯: アプリの帯と同じ選び方(帯の印あり・期限内のうち一番新しいもの。同じ日なら上)。無ければ空。"""
-    open_ = [it for it in items if it.get("banner") and it.get("until", "9999-12-31") >= today
-             and "below_ios" not in it and "below_android" not in it]
-    if not open_:
+    """トップの帯: 帯の印あり・期限内のうち一番新しいもの(同じ日なら上)。
+    障害などの全員向けを先に選び、無ければ新機能(below_ あり)を「随時アップデート中」で出す。どちらも無ければ空。"""
+    open_ = [it for it in items if it.get("banner") and it.get("until", "9999-12-31") >= today]
+    updates = [it for it in open_ if "below_ios" in it or "below_android" in it]
+    notices = [it for it in open_ if it not in updates]
+    pick = notices or updates
+    if not pick:
         return ""
-    newest = max(it["date"] for it in open_)
-    it = next(it for it in open_ if it["date"] == newest)
+    newest = max(it["date"] for it in pick)
+    it = next(it for it in pick if it["date"] == newest)
     e = html.escape
+    if notices:
+        label, date = "お知らせ", jp_date(it["date"])
+    else:
+        d = datetime.date.fromisoformat(it["date"])
+        label, date = "随時アップデート中", f"{d.month}/{d.day}"
     return (f'<a class="top-news" href="news/#{e(it["id"])}">'
-            f'<span class="top-news-label">お知らせ</span>'
-            f'<time datetime="{e(it["date"])}">{jp_date(it["date"])}</time>'
+            f'<span class="top-news-label">{label}</span>'
+            f'<time datetime="{e(it["date"])}">{date}</time>'
             f'<span class="top-news-title">{e(it["title"])}</span>'
             f'<span class="top-news-arrow" aria-hidden="true">›</span></a>')
 

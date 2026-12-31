@@ -305,7 +305,7 @@
   .hero-spacer { height: 8px; }
   .top-news { display: flex; align-items: center; gap: 10px; max-width: 940px; margin: 8px auto 0; padding: 12px 16px; background: #fff; border: 1px solid #e3e8ef; border-radius: 12px; color: var(--ink); text-decoration: none; font-size: 16px; line-height: 1.5; }
   .top-news:hover { border-color: var(--blue); }
-  .top-news-label { flex: none; font-size: 13px; font-weight: 700; color: #fff; background: var(--blue); border-radius: 6px; padding: 2px 8px; }
+  .top-news-label { flex: none; font-size: 14px; font-weight: 700; color: #fff; background: var(--blue); border-radius: 6px; padding: 2px 8px; }
   .top-news time { flex: none; color: var(--gray); font-size: 14px; }
   .top-news-title { flex: 1; min-width: 0; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .top-news-arrow { flex: none; color: var(--gray); }
@@ -608,6 +608,11 @@
   .vshots img { width: 100%; height: auto; border-radius: 20px; box-shadow: 0 10px 26px rgba(11,92,171,.22); }
   @media (max-width: 760px) { .vshots { display: flex; overflow-x: auto; gap: 12px; padding: 4px 4px 16px; scroll-snap-type: x mandatory; } .vshots img { width: 44vw; flex: none; scroll-snap-align: center; } }
   /* 便利な機能: 6枚の下に開く */
+  .better .feats { grid-template-columns: repeat(2, 1fr); }
+  .better .feat a { color: var(--blue-deep); font-weight: 700; }
+  .better-more { text-align: center; margin-top: 22px; }
+  .better-more a { display: inline-block; padding: 12px 24px; border-radius: 999px; background: #e9f3fd; color: var(--blue-deep); font-weight: 800; font-size: 16px; text-decoration: none; }
+  @media (max-width: 700px) { .better .feats { grid-template-columns: 1fr; } }
   .feat-more { margin-top: 18px; }
   .feat-more summary { list-style: none; cursor: pointer; display: flex; justify-content: center; align-items: center; max-width: 360px; margin: 0 auto; padding: 12px 18px; border-radius: 999px; background: #e9f3fd; color: var(--blue-deep); font-weight: 800; font-size: 16px; }
   .feat-more summary::-webkit-details-marker { display: none; }
@@ -661,7 +666,7 @@
   <svg class="hero-wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C240,8 480,8 720,28 C960,48 1200,58 1440,24 L1440,64 L0,64 Z" fill="#f5f7fa"/></svg>
 </header>
 <div class="hero-spacer"></div>
-<!--TOPNEWS--><!--/TOPNEWS-->
+<!--TOPNEWS--><a class="top-news" href="news/#2026-12-28-peria"><span class="top-news-label">随時アップデート中</span><time datetime="2026-12-28">12/28</time><span class="top-news-title">ペリアの方式を3つから選べます</span><span class="top-news-arrow" aria-hidden="true">›</span></a><!--/TOPNEWS-->
 <main>
 
 <section id="two">
@@ -952,6 +957,35 @@
       </div>
       </div>
     </details>
+  </div>
+</section>
+
+<section style="padding-top:0" id="better" class="better">
+  <div class="wrap">
+    <h2><span class="accent">使いやすく</span>なりました</h2>
+    <div class="feats">
+      <div class="feat">
+        <div class="emoji"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5l1.5 1.5L8 5.5"/><path d="M11 7h9"/><path d="M4 12.5l1.5 1.5L8 11.5"/><path d="M11 13h9"/><path d="M4 18.5l1.5 1.5L8 17.5"/><path d="M11 19h9"/></svg></div>
+        <h3>選ぶだけで始められる</h3>
+        <p>「おまかせルール」なら、ラスベガスやホールベストなど4つから選ぶだけ。細かい設定はいりません。</p>
+      </div>
+      <div class="feat">
+        <div class="emoji"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M9.5 12h5"/><path d="M12 9.5v5"/></svg></div>
+        <h3>ロック画面からスコア入力</h3>
+        <p>2〜4人のラウンドなら、アプリを開かずに「−」「＋」で打数を入れて、次のホールへ進めます。</p>
+      </div>
+      <div class="feat">
+        <div class="emoji"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.3-5.4"/><path d="M4.5 4v4h4"/><path d="M10.5 9.2v5.6l4.4-2.8z"/></svg></div>
+        <h3>やめたホールから再開</h3>
+        <p>途中で閉じても、ホームの「再開する」で続きから。</p>
+      </div>
+      <div class="feat">
+        <div class="emoji"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="11" y="2.5" width="10" height="19" rx="2.3"/><path d="M2.5 12h13"/><path d="M12.5 9l3 3-3 3"/></svg></div>
+        <h3>ほかのアプリから引き継ぎ</h3>
+        <p>成績画面のスクショを選ぶと、平均スコアなどを読み取ります。<a href="app/transfer/">引き継ぎの手順</a></p>
+      </div>
+    </div>
+    <p class="better-more"><a href="news/">これまでのアップデートを見る</a></p>
   </div>
 </section>
 
