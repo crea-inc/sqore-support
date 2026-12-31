@@ -59,19 +59,55 @@ def jp_date(s):
     return f"{d.year}年{d.month}月{d.day}日"
 
 
+HEAD = re.compile(r"^【(.+)】$")
+# 毎回同じ決まり文句。アプリでは要るが、ページではストアのボタンがあるので出さない
+FIXED = ("アップデートすると、次のことができます。", "App Store・Google Playでアップデートしてお使いください。")
+
+
+def body_html(body):
+    """本文を (html, 新機能か) にする。【見出し】と続く文は、できるようになったことの一覧にまとめる。"""
+    e = html.escape
+    lines = [x.strip() for x in body.split("\n") if x.strip()]
+    if not any(HEAD.match(x) for x in lines):
+        return "\n".join(f"<p>{e(x)}</p>" for x in lines), False
+    lead, feats = [], []
+    for x in lines:
+        m = HEAD.match(x)
+        if m:
+            feats.append((m.group(1), []))
+        elif x not in FIXED:
+            (feats[-1][1] if feats else lead).append(x)
+    out = [f"<p>{e(x)}</p>" for x in lead]
+    out.append('<ul class="can">')
+    for h, ps in feats:
+        out.append(f"<li><b>{e(h)}</b>" + "".join(f"<p>{e(x)}</p>" for x in ps) + "</li>")
+    out.append("</ul>")
+    return "\n".join(out), True
+
+
 def render(items):
     e = html.escape
-    arts = []
-    for it in items:
-        paras = "\n".join(f"<p>{e(p)}</p>" for p in it["body"].split("\n") if p.strip())
+    out, month = [], None
+    for n, it in enumerate(items):
+        d = datetime.date.fromisoformat(it["date"])
+        if (d.year, d.month) != month:
+            if month:
+                out.append("</div>")
+            month = (d.year, d.month)
+            out.append(f'<h2 class="month">{d.year}年{d.month}月</h2>\n<div class="line">')
+        content, feature = body_html(it["body"])
+        tag = '<span class="tag">アップデート</span>' if feature else '<span class="tag tag-info">お知らせ</span>'
+        new = '<span class="tag tag-new">最新</span>' if n == 0 else ""
         # アプリからお知らせページへ飛ばすための url は、ページ自身には出さない(自分へのリンクになる)
         url = it.get("url", "")
-        link = f'\n<p><a href="{e(url)}">くわしくはこちら</a></p>' if url and not url.startswith(SELF) else ""
-        arts.append(
+        link = f'\n<p class="more"><a href="{e(url)}">くわしくはこちら</a></p>' if url and not url.startswith(SELF) else ""
+        out.append(
             f'<article class="news" id="{e(it["id"])}">\n'
-            f'<time datetime="{e(it["date"])}">{jp_date(it["date"])}</time>\n'
-            f'<h2>{e(it["title"])}</h2>\n{paras}{link}\n</article>')
-    body = "\n\n".join(arts) if arts else "<p>いまお知らせはありません。</p>"
+            f'<div class="meta"><time datetime="{e(it["date"])}">{d.month}月{d.day}日</time>{new}{tag}</div>\n'
+            f'<h3>{e(it["title"])}</h3>\n{content}{link}\n</article>')
+    if month:
+        out.append("</div>")
+    body = "\n\n".join(out) if out else "<p>いまお知らせはありません。</p>"
     tpl = open(os.path.join(ROOT, "tools", "news_template.tmpl"), encoding="utf-8").read()
     return tpl.replace("<!--NEWS-->", body)
 

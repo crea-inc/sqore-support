@@ -21,23 +21,58 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon_32.png?v=5">
 <link rel="icon" type="image/png" sizes="180x180" href="../assets/favicon_180.png?v=5">
 <style>
-  body { font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif; margin: 0; line-height: 1.8; color: #1c1c1e; background: #fff; }
-  .container { max-width: 760px; margin: 0 auto; padding: 24px 24px 80px; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  .lead { color: #8e8e93; margin: 0 0 32px; font-size: 14px; }
-  h2 { font-size: 18px; margin: 32px 0 8px; border-bottom: 1px solid #e5e5ea; padding-bottom: 4px; }
-  p, li { font-size: 15px; }
-  ul { padding-left: 22px; }
-  a { color: #0a84ff; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .news { border-bottom: 1px solid #e5e5ea; padding: 8px 0 16px; }
-  .news time { color: #8e8e93; font-size: 13px; }
-  .news h2 { border: 0; margin: 2px 0 6px; padding: 0; }
-  .news p { margin: 0 0 8px; }
+  :root { --blue: #1479d2; --blue-deep: #0b5cab; --ink: #1c1c1e; --gray: #5a5a60; --bg: #f5f7fa; }
+  body { font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif; margin: 0; line-height: 1.8; color: var(--ink); background: var(--bg); }
+  a { color: var(--blue-deep); }
+  .container { max-width: 760px; margin: 0 auto; padding: 8px 20px 72px; }
   .nh-nav { margin-left: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2px 18px; }
   .nh-nav a { white-space: nowrap; }
   @media (max-width: 480px) { .nh-nav { gap: 2px 10px; } .nh-nav a { font-size: 12px !important; } }
-  .card { background: #f5f5f7; border-radius: 10px; padding: 16px 20px; margin-top: 12px; }
+  .n-hero { background: linear-gradient(180deg, rgba(0,20,50,.62), rgba(0,20,50,.42)), url(../assets/hero_bg_pc.webp) center 60% / cover; color: #fff; }
+  .n-hero-in { max-width: 760px; margin: 0 auto; padding: 44px 20px 40px; }
+  .n-hero h1 { font-size: 34px; font-weight: 900; line-height: 1.35; margin: 0 0 8px; }
+  .n-hero p { margin: 0; font-size: 17px; }
+  .stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .stores a { display: block; line-height: 0; }
+  .stores img { height: 48px; width: auto; }
+  .stores .gp img { height: 62px; margin: -7px 0; }
+  .n-hero .stores { margin-top: 22px; }
+  .month { font-size: 22px; font-weight: 800; margin: 40px 0 16px; }
+  .line { position: relative; padding-left: 28px; }
+  .line::before { content: ""; position: absolute; left: 6px; top: 30px; bottom: 0; width: 2px; background: #d5e4f3; }
+  .news { position: relative; background: #fff; border-radius: 14px; padding: 20px 24px 22px; margin: 0 0 18px; box-shadow: 0 4px 18px rgba(20,60,110,.07); scroll-margin-top: 16px; }
+  .news::before { content: ""; position: absolute; left: -28px; top: 27px; width: 14px; height: 14px; box-sizing: border-box; border-radius: 50%; background: #fff; border: 3px solid var(--blue); }
+  .news:target { outline: 2px solid var(--blue); }
+  .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; }
+  .news time { color: var(--gray); font-size: 15px; font-weight: 700; }
+  .tag { font-size: 14px; font-weight: 700; line-height: 1.5; border-radius: 6px; padding: 1px 8px; background: #eaf3fc; color: var(--blue-deep); }
+  .tag-info { background: #eceef1; color: var(--gray); }
+  .tag-new { background: var(--blue); color: #fff; }
+  .news h3 { font-size: 21px; font-weight: 800; line-height: 1.45; margin: 6px 0 0; word-break: auto-phrase; text-wrap: balance; }
+  .news p { font-size: 17px; margin: 10px 0 0; }
+  .can { list-style: none; margin: 14px 0 0; padding: 0; }
+  .can li { position: relative; padding: 12px 0 0 32px; margin-top: 12px; border-top: 1px solid #e8edf3; }
+  .can li::before { content: ""; position: absolute; left: 0; top: 16px; width: 22px; height: 22px; border-radius: 50%; background: #eaf3fc url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22' fill='none' stroke='%231479d2' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.5 11.5l3 3 6-6.5'/%3E%3C/svg%3E"); }
+  .can b { display: block; font-size: 17px; }
+  .can p { margin: 2px 0 0; color: var(--gray); }
+  .news .more { font-weight: 700; margin-top: 16px; }
+  .n-end { background: #fff; border-radius: 18px; padding: 26px 24px; margin-top: 40px; box-shadow: 0 4px 18px rgba(20,60,110,.07); text-align: center; }
+  .n-end h2 { font-size: 21px; font-weight: 800; margin: 0 0 16px; }
+  .n-end .stores { justify-content: center; }
+  @media (max-width: 600px) {
+    .n-hero { background-image: linear-gradient(180deg, rgba(0,20,50,.62), rgba(0,20,50,.42)), url(../assets/hero_bg_sp.webp); }
+    .n-hero-in { padding: 32px 20px 30px; }
+    .n-hero h1 { font-size: 28px; }
+    .n-hero p, .news p, .can b { font-size: 18px; }
+    .container { padding: 0 16px 56px; }
+    .line { padding-left: 22px; }
+    .news { padding: 16px 18px 20px; }
+    .news h3 { font-size: 20px; }
+    .news::before { left: -22px; top: 23px; }
+    .stores { gap: 10px; }
+    .stores img { height: 44px; }
+    .stores .gp img { height: 57px; margin: -6.5px 0; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -63,7 +98,7 @@
 </head>
 <body>
 
-<header style="background: linear-gradient(175deg, #2596e0, #0b5cab); padding: 14px 0; margin: 0 0 8px;">
+<header style="background: linear-gradient(175deg, #2596e0, #0b5cab); padding: 14px 0;">
   <div style="max-width: 760px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; gap: 12px;">
     <img src="../assets/icon_180.png" alt="SQOREアイコン" style="width: 34px; height: 34px; border-radius: 8px; display: block;">
     <a href="../" style="color: #fff; font-weight: 800; letter-spacing: .06em; font-size: 18px; text-decoration: none;">SQORE</a>
@@ -76,267 +111,242 @@
     </nav>
   </div>
 </header>
-<div class="container">
 <main>
-
+<div class="n-hero"><div class="n-hero-in">
 <h1>SQOREのお知らせ</h1>
-<p class="lead">アプリのつながりにくさや不具合、新しい機能のお知らせです。アプリの設定→お知らせでも見られます。</p>
+<p>新しくできるようになったことと、不具合のご案内です。</p>
+<div class="stores">
+  <a href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=news&mt=8"><img src="../assets/badge_appstore_ja.svg" alt="App Store からダウンロード" width="136" height="50"></a>
+  <a class="gp" href="https://play.google.com/store/apps/details?id=com.sqore.app&referrer=utm_source%3Dsqore-golf%26utm_medium%3Dweb%26utm_campaign%3Dnews"><img src="../assets/badge_googleplay_ja.png" alt="Google Play で手に入れよう" width="168" height="65"></a>
+</div>
+</div></div>
+<div class="container">
+
+<h2 class="month">2026年12月</h2>
+<div class="line">
 
 <article class="news" id="2026-12-28-peria">
-<time datetime="2026-12-28">2026年12月28日</time>
-<h2>ペリアの方式を3つから選べます</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【ペリアの方式】</p>
-<p>ペリア・新ペリ・新新ペリから選べます。ラウンドを始める時に「ペリア」をオンにして選びます。</p>
-<p>【スコアとパットの記録】</p>
-<p>誰の分まで記録するかを、チェックインでまとめて選べます。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-28">12月28日</time><span class="tag tag-new">最新</span><span class="tag">アップデート</span></div>
+<h3>ペリアの方式を3つから選べます</h3>
+<ul class="can">
+<li><b>ペリアの方式</b><p>ペリア・新ペリ・新新ペリから選べます。ラウンドを始める時に「ペリア」をオンにして選びます。</p></li>
+<li><b>スコアとパットの記録</b><p>誰の分まで記録するかを、チェックインでまとめて選べます。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-24-nine-holes">
-<time datetime="2026-12-24">2026年12月24日</time>
-<h2>9ホールのゴルフ場で1周・2周</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【9ホールのゴルフ場で1周・2周】</p>
-<p>ラウンドを始める時に、1周(9H)か2周(18H)かを選べます。</p>
-<p>【車の時間でゴルフ場検索】</p>
-<p>最初の空き枠が、早く出るようになりました。日にちや場所を変えて探し直す時も早くなっています。</p>
-<p>【葉山島ゴルフクラブ】</p>
-<p>ゴルフ場に加わりました。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-24">12月24日</time><span class="tag">アップデート</span></div>
+<h3>9ホールのゴルフ場で1周・2周</h3>
+<ul class="can">
+<li><b>9ホールのゴルフ場で1周・2周</b><p>ラウンドを始める時に、1周(9H)か2周(18H)かを選べます。</p></li>
+<li><b>車の時間でゴルフ場検索</b><p>最初の空き枠が、早く出るようになりました。日にちや場所を変えて探し直す時も早くなっています。</p></li>
+<li><b>葉山島ゴルフクラブ</b><p>ゴルフ場に加わりました。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-24-update">
-<time datetime="2026-12-24">2026年12月24日</time>
-<h2>ゴルフ場検索に過去の成績</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【ゴルフ場検索に過去の成績】</p>
-<p>行ったことのあるゴルフ場には、回った回数と平均スコアが出ます。</p>
-<p>【ショートコースを除く】</p>
-<p>ゴルフ場検索の条件の「除外」で、ショートコースを外して探せます。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-24">12月24日</time><span class="tag">アップデート</span></div>
+<h3>ゴルフ場検索に過去の成績</h3>
+<ul class="can">
+<li><b>ゴルフ場検索に過去の成績</b><p>行ったことのあるゴルフ場には、回った回数と平均スコアが出ます。</p></li>
+<li><b>ショートコースを除く</b><p>ゴルフ場検索の条件の「除外」で、ショートコースを外して探せます。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-23-search-speed">
-<time datetime="2026-12-23">2026年12月23日</time>
-<h2>ゴルフ場検索が速くなりました</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【ゴルフ場検索】</p>
-<p>検索を押してから、最初の空き枠が出るまでの時間を短くしました。続きの空き枠も、見つかった分から順に出ます。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-23">12月23日</time><span class="tag">アップデート</span></div>
+<h3>ゴルフ場検索が速くなりました</h3>
+<ul class="can">
+<li><b>ゴルフ場検索</b><p>検索を押してから、最初の空き枠が出るまでの時間を短くしました。続きの空き枠も、見つかった分から順に出ます。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-22-update">
-<time datetime="2026-12-22">2026年12月22日</time>
-<h2>成績のゴルフ場別</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【成績のゴルフ場別】</p>
-<p>「自分の成績」で、ゴルフ場ごとの回数・平均・合計のポイントが見られます。ゴルフ場を押すと、そこで回ったラウンドが並びます（ポイントの表示はプレミアム）。</p>
-<p>【ベスト・ワーストの回】</p>
-<p>成績や履歴のベスト・ワーストを押すと、その回が並びます（ポイントの成績と詳細分析はプレミアム）。</p>
-<p>【クラブ別のティーショット】</p>
-<p>詳細分析で、PAR4・5とPAR3を分けて見られます（プレミアム）。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-22">12月22日</time><span class="tag">アップデート</span></div>
+<h3>成績のゴルフ場別</h3>
+<ul class="can">
+<li><b>成績のゴルフ場別</b><p>「自分の成績」で、ゴルフ場ごとの回数・平均・合計のポイントが見られます。ゴルフ場を押すと、そこで回ったラウンドが並びます（ポイントの表示はプレミアム）。</p></li>
+<li><b>ベスト・ワーストの回</b><p>成績や履歴のベスト・ワーストを押すと、その回が並びます（ポイントの成績と詳細分析はプレミアム）。</p></li>
+<li><b>クラブ別のティーショット</b><p>詳細分析で、PAR4・5とPAR3を分けて見られます（プレミアム）。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-19-update">
-<time datetime="2026-12-19">2026年12月19日</time>
-<h2>ほかのアプリから引き継ぐ</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【ほかのアプリから引き継ぐ】</p>
-<p>ほかのゴルフアプリの成績画面のスクショを選ぶと、平均スコアやパーオン率などを読み取って引き継げます。</p>
-<p>【ハーフのベストスコア】</p>
-<p>履歴と詳細分析に、ハーフのベストスコアが出ます。</p>
-<p>【ゲームを途中でオフにする時】</p>
-<p>「ここで終える」か「なかったことにする」かを選べます。</p>
-<p>【ツーサムのホールマッチ】</p>
-<p>相手を選ばなくても、もう1人との対戦になります。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
-<p><a href="https://sqore-golf.com/app/transfer/">くわしくはこちら</a></p>
+<div class="meta"><time datetime="2026-12-19">12月19日</time><span class="tag">アップデート</span></div>
+<h3>ほかのアプリから引き継ぐ</h3>
+<ul class="can">
+<li><b>ほかのアプリから引き継ぐ</b><p>ほかのゴルフアプリの成績画面のスクショを選ぶと、平均スコアやパーオン率などを読み取って引き継げます。</p></li>
+<li><b>ハーフのベストスコア</b><p>履歴と詳細分析に、ハーフのベストスコアが出ます。</p></li>
+<li><b>ゲームを途中でオフにする時</b><p>「ここで終える」か「なかったことにする」かを選べます。</p></li>
+<li><b>ツーサムのホールマッチ</b><p>相手を選ばなくても、もう1人との対戦になります。</p></li>
+</ul>
+<p class="more"><a href="https://sqore-golf.com/app/transfer/">くわしくはこちら</a></p>
 </article>
 
 <article class="news" id="2026-12-17-update">
-<time datetime="2026-12-17">2026年12月17日</time>
-<h2>新しい機能のお知らせ</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【新しい機能のお知らせ】</p>
-<p>アップデートで増えた機能を、ホームでお知らせします。押すと、これまでの機能追加が見られます。</p>
-<p>【設定のお知らせ】</p>
-<p>これまでの機能追加が、すべて並びます。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-17">12月17日</time><span class="tag">アップデート</span></div>
+<h3>新しい機能のお知らせ</h3>
+<ul class="can">
+<li><b>新しい機能のお知らせ</b><p>アップデートで増えた機能を、ホームでお知らせします。押すと、これまでの機能追加が見られます。</p></li>
+<li><b>設定のお知らせ</b><p>これまでの機能追加が、すべて並びます。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-14-update">
-<time datetime="2026-12-14">2026年12月14日</time>
-<h2>このゴルフ場の履歴</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【このゴルフ場の履歴】</p>
-<p>ラウンド前のお知らせに、そのゴルフ場で回った回数・平均・ベストが出ます。タップすると、気をつけたいホールも見られます。</p>
-<p>【スタートの3ホール・崩れた次のホール】</p>
-<p>詳細分析の「傾向と対策」に、出だしの3ホールと、大きく崩れた次のホールの成績が加わりました（プレミアム）。</p>
-<p>【寒い日・暑い日】</p>
-<p>詳細分析の天気別に、寒い日・暑い日の平均スコアが出ます（プレミアム）。</p>
-<p>【ゴルフ場検索】</p>
-<p>空き枠がより早く、続けて出るようになりました。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-14">12月14日</time><span class="tag">アップデート</span></div>
+<h3>このゴルフ場の履歴</h3>
+<ul class="can">
+<li><b>このゴルフ場の履歴</b><p>ラウンド前のお知らせに、そのゴルフ場で回った回数・平均・ベストが出ます。タップすると、気をつけたいホールも見られます。</p></li>
+<li><b>スタートの3ホール・崩れた次のホール</b><p>詳細分析の「傾向と対策」に、出だしの3ホールと、大きく崩れた次のホールの成績が加わりました（プレミアム）。</p></li>
+<li><b>寒い日・暑い日</b><p>詳細分析の天気別に、寒い日・暑い日の平均スコアが出ます（プレミアム）。</p></li>
+<li><b>ゴルフ場検索</b><p>空き枠がより早く、続けて出るようになりました。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-13-update">
-<time datetime="2026-12-13">2026年12月13日</time>
-<h2>負けた理由がわかる</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【負けた理由】</p>
-<p>負けたラウンドの精算画面に、記録から計算した理由を一言で出します（プレミアム）。</p>
-<p>【ゲーム別の傾向】</p>
-<p>自分の成績で、オリンピックのパーオンした時・しない時の点や、オネストジョンの申告とのずれが見られます。</p>
-<p>【傾向と対策】</p>
-<p>詳細分析に、スコアが縮まる所と練習のおすすめを出します。</p>
-<p>【ホールの注意】</p>
-<p>OBや1ペナが多いホールを開くと、画面の真ん中に注意が出ます。</p>
-<p>【動きが速く】</p>
-<p>起動や、履歴・スコアカード・成績・詳細分析を開く時の動きを速くしました。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-13">12月13日</time><span class="tag">アップデート</span></div>
+<h3>負けた理由がわかる</h3>
+<ul class="can">
+<li><b>負けた理由</b><p>負けたラウンドの精算画面に、記録から計算した理由を一言で出します（プレミアム）。</p></li>
+<li><b>ゲーム別の傾向</b><p>自分の成績で、オリンピックのパーオンした時・しない時の点や、オネストジョンの申告とのずれが見られます。</p></li>
+<li><b>傾向と対策</b><p>詳細分析に、スコアが縮まる所と練習のおすすめを出します。</p></li>
+<li><b>ホールの注意</b><p>OBや1ペナが多いホールを開くと、画面の真ん中に注意が出ます。</p></li>
+<li><b>動きが速く</b><p>起動や、履歴・スコアカード・成績・詳細分析を開く時の動きを速くしました。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-10-update">
-<time datetime="2026-12-10">2026年12月10日</time>
-<h2>設定からヘルスケア連携</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【ヘルスケア連携】</p>
-<p>設定の「ヘルスケア連携」（Androidは「ヘルスコネクト連携」）をタップすると、説明を見てから許可できます。ラウンドごとの歩数・距離・消費カロリーが履歴に出ます（プレミアム）。</p>
-<p>【履歴の一覧】</p>
-<p>スコアを大きく、パット数をその右下に小さく出します。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-10">12月10日</time><span class="tag">アップデート</span></div>
+<h3>設定からヘルスケア連携</h3>
+<ul class="can">
+<li><b>ヘルスケア連携</b><p>設定の「ヘルスケア連携」（Androidは「ヘルスコネクト連携」）をタップすると、説明を見てから許可できます。ラウンドごとの歩数・距離・消費カロリーが履歴に出ます（プレミアム）。</p></li>
+<li><b>履歴の一覧</b><p>スコアを大きく、パット数をその右下に小さく出します。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-09-update">
-<time datetime="2026-12-09">2026年12月9日</time>
-<h2>日付に曜日・サウナのゴルフ場・県</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【曜日】</p>
-<p>履歴・スコアカード・成績・コンペ・清算の結果など、日付が出る所すべてに曜日が付きます。土曜は青、日曜・祝日は赤です。</p>
-<p>【サウナあり】</p>
-<p>ゴルフ場検索の「サウナあり」に、栃木県のゴルフ場など15か所が加わりました。</p>
-<p>【県】</p>
-<p>履歴とゴルフ場別の成績に県が出ます。</p>
-<p>【スコアカード】</p>
-<p>長いゴルフ場名も1行で出ます。共有と閉じるは丸いボタンになりました。</p>
-<p>【海外での日付】</p>
-<p>海外で使っても、日付と成績の年が日本の日付でそろいます。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-09">12月9日</time><span class="tag">アップデート</span></div>
+<h3>日付に曜日・サウナのゴルフ場・県</h3>
+<ul class="can">
+<li><b>曜日</b><p>履歴・スコアカード・成績・コンペ・清算の結果など、日付が出る所すべてに曜日が付きます。土曜は青、日曜・祝日は赤です。</p></li>
+<li><b>サウナあり</b><p>ゴルフ場検索の「サウナあり」に、栃木県のゴルフ場など15か所が加わりました。</p></li>
+<li><b>県</b><p>履歴とゴルフ場別の成績に県が出ます。</p></li>
+<li><b>スコアカード</b><p>長いゴルフ場名も1行で出ます。共有と閉じるは丸いボタンになりました。</p></li>
+<li><b>海外での日付</b><p>海外で使っても、日付と成績の年が日本の日付でそろいます。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-07-update">
-<time datetime="2026-12-07">2026年12月7日</time>
-<h2>ホールベストの点・キャリー・バンカーの回数</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【ホールベストの点】</p>
-<p>1ホールの点を1から入れられます。1対多数ホールベストでは「ベストの得点」も決められます。</p>
-<p>【キャリーの上限】</p>
-<p>上限を×2から選べます。「上限で引き分けたらキャリーを消す」をオンにすると、上限まで引き分けが続いたら次のホールから元の点に戻ります。ラスベガス・1対多数ラスベガスでも使えます。</p>
-<p>【バンカー】</p>
-<p>入った回数を入れられます。ポイント制のバンカーの減点は、入った回数ぶん引きます。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-12-07">12月7日</time><span class="tag">アップデート</span></div>
+<h3>ホールベストの点・キャリー・バンカーの回数</h3>
+<ul class="can">
+<li><b>ホールベストの点</b><p>1ホールの点を1から入れられます。1対多数ホールベストでは「ベストの得点」も決められます。</p></li>
+<li><b>キャリーの上限</b><p>上限を×2から選べます。「上限で引き分けたらキャリーを消す」をオンにすると、上限まで引き分けが続いたら次のホールから元の点に戻ります。ラスベガス・1対多数ラスベガスでも使えます。</p></li>
+<li><b>バンカー</b><p>入った回数を入れられます。ポイント制のバンカーの減点は、入った回数ぶん引きます。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-12-05-home-layout">
-<time datetime="2026-12-05">2026年12月5日</time>
-<h2>iPhoneのホームの表示が崩れる不具合</h2>
+<div class="meta"><time datetime="2026-12-05">12月5日</time><span class="tag tag-info">お知らせ</span></div>
+<h3>iPhoneのホームの表示が崩れる不具合</h3>
 <p>12月初めに出したiPhoneの版で、ホームの成績のボタン（履歴・詳細分析・自分の成績・メンバー成績）の枠が大きく広がってしまう不具合がありました。ご不便をおかけしています。</p>
 <p>ボタンはそのままタップして使えます。スコアや成績の記録には影響ありません。</p>
 <p>直した版を公開しました。App Storeでアップデートしてください。</p>
 </article>
 
+</div>
+
+<h2 class="month">2026年11月</h2>
+<div class="line">
+
 <article class="news" id="2026-11-30-update">
-<time datetime="2026-11-30">2026年11月30日</time>
-<h2>ロック画面からスコア入力・制覇マップ</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【ロック画面からスコアを入れる】</p>
-<p>2〜4人のラウンドで、ロック画面の「−」「＋」で打数を入れ、次のホールへ進めます。ドラコン・ニアピンのホールやオリンピックなどは「アプリで入力」からアプリが開きます。</p>
-<p>【制覇マップ】</p>
-<p>行ったゴルフ場を47都道府県の地図で見られます。</p>
-<p>【行ったゴルフ場を追加する】</p>
-<p>ほかのアプリの履歴のスクショから、ゴルフ場の名前と日付を読み取れます。スコアも読めた回は、平均・ベストにも入ります。</p>
-<p>【海外のゴルフ場】</p>
-<p>楽天GORAに載っている海外のゴルフ場を全部選べます。名前が変わったゴルフ場は、前の名前でも検索に出ます。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-11-30">11月30日</time><span class="tag">アップデート</span></div>
+<h3>ロック画面からスコア入力・制覇マップ</h3>
+<ul class="can">
+<li><b>ロック画面からスコアを入れる</b><p>2〜4人のラウンドで、ロック画面の「−」「＋」で打数を入れ、次のホールへ進めます。ドラコン・ニアピンのホールやオリンピックなどは「アプリで入力」からアプリが開きます。</p></li>
+<li><b>制覇マップ</b><p>行ったゴルフ場を47都道府県の地図で見られます。</p></li>
+<li><b>行ったゴルフ場を追加する</b><p>ほかのアプリの履歴のスクショから、ゴルフ場の名前と日付を読み取れます。スコアも読めた回は、平均・ベストにも入ります。</p></li>
+<li><b>海外のゴルフ場</b><p>楽天GORAに載っている海外のゴルフ場を全部選べます。名前が変わったゴルフ場は、前の名前でも検索に出ます。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-11-24-update">
-<time datetime="2026-11-24">2026年11月24日</time>
-<h2>おまかせルールと「再開する」</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【おまかせルールで始める】</p>
-<p>チェックインのゲーム欄から、ラスベガス・ホールベストなど4つを選ぶだけで始められます。</p>
-<p>【再開する】</p>
-<p>途中でやめた日は、ホームの「ラウンドする」が「再開する」になり、やめたホールから続けられます。</p>
-<p>【行ったゴルフ場】</p>
-<p>履歴のゴルフ場のタブが「行ったゴルフ場」になり、都道府県とゴルフ場別の成績を見られます。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-11-24">11月24日</time><span class="tag">アップデート</span></div>
+<h3>おまかせルールと「再開する」</h3>
+<ul class="can">
+<li><b>おまかせルールで始める</b><p>チェックインのゲーム欄から、ラスベガス・ホールベストなど4つを選ぶだけで始められます。</p></li>
+<li><b>再開する</b><p>途中でやめた日は、ホームの「ラウンドする」が「再開する」になり、やめたホールから続けられます。</p></li>
+<li><b>行ったゴルフ場</b><p>履歴のゴルフ場のタブが「行ったゴルフ場」になり、都道府県とゴルフ場別の成績を見られます。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-11-23-update">
-<time datetime="2026-11-23">2026年11月23日</time>
-<h2>ポイント修正をゲームごとに</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【ポイント修正】</p>
-<p>点を入れて確定すると、ラスベガスやオリンピックなど、どのゲームに入れるか選べます。ゲームと別に足したい点は「その他」へ。</p>
-<p>【近くのコース】</p>
-<p>現在地からの距離が出ます。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
+<div class="meta"><time datetime="2026-11-23">11月23日</time><span class="tag">アップデート</span></div>
+<h3>ポイント修正をゲームごとに</h3>
+<ul class="can">
+<li><b>ポイント修正</b><p>点を入れて確定すると、ラスベガスやオリンピックなど、どのゲームに入れるか選べます。ゲームと別に足したい点は「その他」へ。</p></li>
+<li><b>近くのコース</b><p>現在地からの距離が出ます。</p></li>
+</ul>
 </article>
 
 <article class="news" id="2026-11-20-update">
-<time datetime="2026-11-20">2026年11月20日</time>
-<h2>バーディ賞とグループ分けを追加</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【バーディ賞】</p>
-<p>ラスベガスと1対多数 ラスベガスで、バーディを取ると反転・倍とは別に点が入ります（5〜50pt）。ルール設定の「バーディ賞」をオンにします。</p>
-<p>【グループ】</p>
-<p>メンバーを「水曜会」「会社」などに分けて、チェックインでグループごとに選べます（プレミアム）。</p>
-<p>【ハンデ】</p>
-<p>ハンデを付けないホール（パー3／パー3と5）を選べます。打順もハンデ込みにできます。ラウンドの途中でハンデを変えることもできます。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
-<p><a href="https://sqore-golf.com/rules/las-vegas.html">くわしくはこちら</a></p>
+<div class="meta"><time datetime="2026-11-20">11月20日</time><span class="tag">アップデート</span></div>
+<h3>バーディ賞とグループ分けを追加</h3>
+<ul class="can">
+<li><b>バーディ賞</b><p>ラスベガスと1対多数 ラスベガスで、バーディを取ると反転・倍とは別に点が入ります（5〜50pt）。ルール設定の「バーディ賞」をオンにします。</p></li>
+<li><b>グループ</b><p>メンバーを「水曜会」「会社」などに分けて、チェックインでグループごとに選べます（プレミアム）。</p></li>
+<li><b>ハンデ</b><p>ハンデを付けないホール（パー3／パー3と5）を選べます。打順もハンデ込みにできます。ラウンドの途中でハンデを変えることもできます。</p></li>
+</ul>
+<p class="more"><a href="https://sqore-golf.com/rules/las-vegas.html">くわしくはこちら</a></p>
 </article>
 
 <article class="news" id="2026-11-03-update">
-<time datetime="2026-11-03">2026年11月3日</time>
-<h2>竿・砂とメンバー選びが使いやすくなりました</h2>
-<p>アップデートすると、次のことができます。</p>
-<p>【竿】</p>
-<p>スコア画面のボタンが「1パット」「3パット」の2つになりました。1パットは他の全員から受け取り、3パットは他の全員に払います。3パットで払わない設定もできます。</p>
-<p>【砂】</p>
-<p>バンカーの「出して1打」と「直接」で、点数を分けて決められます（最初は10と20）。</p>
-<p>【メンバー選び】</p>
-<p>1人選ぶと、その人とよく一緒に回る人が上に並びます（プレミアム）。</p>
-<p>App Store・Google Playでアップデートしてお使いください。</p>
-<p><a href="https://sqore-golf.com/rules/sao-suna.html">くわしくはこちら</a></p>
+<div class="meta"><time datetime="2026-11-03">11月3日</time><span class="tag">アップデート</span></div>
+<h3>竿・砂とメンバー選びが使いやすくなりました</h3>
+<ul class="can">
+<li><b>竿</b><p>スコア画面のボタンが「1パット」「3パット」の2つになりました。1パットは他の全員から受け取り、3パットは他の全員に払います。3パットで払わない設定もできます。</p></li>
+<li><b>砂</b><p>バンカーの「出して1打」と「直接」で、点数を分けて決められます（最初は10と20）。</p></li>
+<li><b>メンバー選び</b><p>1人選ぶと、その人とよく一緒に回る人が上に並びます（プレミアム）。</p></li>
+</ul>
+<p class="more"><a href="https://sqore-golf.com/rules/sao-suna.html">くわしくはこちら</a></p>
 </article>
 
+</div>
+
+<h2 class="month">2026年10月</h2>
+<div class="line">
+
 <article class="news" id="2026-10-28-gora-search">
-<time datetime="2026-10-28">2026年10月28日</time>
-<h2>ゴルフ場検索が直りました</h2>
+<div class="meta"><time datetime="2026-10-28">10月28日</time><span class="tag tag-info">お知らせ</span></div>
+<h3>ゴルフ場検索が直りました</h3>
 <p>楽天GORAの障害が解消し、ゴルフ場検索がふだんどおり使えるようになりました。ご不便をおかけしました。</p>
 </article>
 
 <article class="news" id="2026-10-26-gora-search">
-<time datetime="2026-10-26">2026年10月26日</time>
-<h2>ゴルフ場検索は、まだ直る見込みが立っていません</h2>
+<div class="meta"><time datetime="2026-10-26">10月26日</time><span class="tag tag-info">お知らせ</span></div>
+<h3>ゴルフ場検索は、まだ直る見込みが立っていません</h3>
 <p>楽天GORAで障害が起きていることを楽天が確認し、原因を調べています。直る見込みはまだ立っていないとのことです。</p>
 <p>スコア入力・ポイント計算・精算など、ほかの機能はふだんどおり使えます。直りしだい、ここでお知らせします。</p>
 </article>
 
 <article class="news" id="2026-10-25-gora-search">
-<time datetime="2026-10-25">2026年10月25日</time>
-<h2>ゴルフ場検索がつながりにくくなっています</h2>
+<div class="meta"><time datetime="2026-10-25">10月25日</time><span class="tag tag-info">お知らせ</span></div>
+<h3>ゴルフ場検索がつながりにくくなっています</h3>
 <p>10月25日の朝から、ゴルフ場検索で「検索できませんでした」と出ることがあります。空き枠の情報を受け取っている楽天GORAから応答が返ってこない状態のためです。</p>
 <p>スコア入力・ポイント計算・精算など、ほかの機能はふだんどおり使えます。直りしだい、ここでお知らせします。</p>
 </article>
 
-</main>
-
 </div>
+
+<div class="n-end">
+<h2>アップデートはこちら</h2>
+<div class="stores">
+  <a href="https://apps.apple.com/jp/app/id6777357472?pt=128704638&ct=news&mt=8"><img src="../assets/badge_appstore_ja.svg" alt="App Store からダウンロード" width="136" height="50"></a>
+  <a class="gp" href="https://play.google.com/store/apps/details?id=com.sqore.app&referrer=utm_source%3Dsqore-golf%26utm_medium%3Dweb%26utm_campaign%3Dnews"><img src="../assets/badge_googleplay_ja.png" alt="Google Play で手に入れよう" width="168" height="65"></a>
+</div>
+</div>
+</div>
+</main>
 
 <footer class="sf">
   <div class="sf-in">
