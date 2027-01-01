@@ -544,6 +544,21 @@
   .rv { opacity: 0; }
   .rv.in { opacity: 1; animation: sq-up .8s cubic-bezier(.2, .8, .2, 1) var(--d, 0s) backwards; }
 }
+/* キャッチコピー: 1行ずつ上がり、黄色の言葉が順に弾んで光が1回走る */
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1 { animation: sq-copy .6s cubic-bezier(.2, .8, .2, 1) backwards; }
+  .hero h1 .h1-2 { animation: sq-copy .6s .22s cubic-bezier(.2, .8, .2, 1) backwards; }
+  .hero h1 em {
+    display: inline-block; text-shadow: none; color: transparent; -webkit-text-fill-color: transparent;
+    background: linear-gradient(105deg, var(--yellow) 42%, #fff 50%, var(--yellow) 58%) 100% 0 / 300% 100%;
+    -webkit-background-clip: text; background-clip: text;
+    animation: sq-word .55s .5s cubic-bezier(.3, 1.6, .5, 1) backwards, sq-shine .9s .95s ease-in-out both;
+  }
+  .hero h1 .h1-2 em { animation-delay: .75s, 1.25s; }
+}
+@keyframes sq-copy { from { opacity: 0; translate: 0 26px; } }
+@keyframes sq-word { from { translate: 0 0; } 45% { translate: 0 -9px; } to { translate: 0 0; } }
+@keyframes sq-shine { from { background-position: 100% 0; } to { background-position: 0 0; } }
 @keyframes sq-rise { from { translate: 0 70px; } }
 @keyframes sq-pop-in { from { opacity: 0; scale: .85; } }
 @keyframes sq-float { 50% { translate: 0 -6px; } }
@@ -581,13 +596,20 @@
   .two-card p { margin-top: 14px; font-size: 16px; line-height: 1.7; color: #3a3a3c; flex: 1; }
   /* スマホは端末の絵を低くして、2枚を早く見せる */
   @media (max-width: 860px) {
-    .phones { height: 230px; }
+    .hero-grid { padding-top: 16px; }
+    .hero-copy { padding-bottom: 20px; }
+    .phones { height: 316px; }
+    .ph-front { width: 190px; }
     .hero .badges { display: none; }
     .store-btns { margin-top: 22px; }
     .ph { bottom: auto; top: 0; }
     .ph-back { bottom: auto; top: 34px; }
     .float-games { top: 8px; }
-    .float-auto { bottom: 56px; }
+    .float-auto { top: 196px; bottom: auto; }
+  }
+  @media (max-width: 350px) {
+    .ph-front { width: 174px; }
+    .float-auto { padding: 8px; font-size: 12px; }
   }
 
   /* 本格派: 画像つき4ブロック(PCは画像と文を左右交互) */
@@ -743,12 +765,22 @@
   card.style.display = 'grid';
   [1, 2, 3].forEach(function (i) { set(i, 4); });
   show(0);
+  var t = performance.now();
   function play() {
     [[0, function () { tap(1, 3); }], [220, function () { tap(2, 5); }], [380, function () { tap(2, 6); }], [580, function () { tap(3, 5); }], [850, press], [980, count]]
-      .forEach(function (s) { setTimeout(s[1], 1000 + s[0]); });
+      .forEach(function (s) { setTimeout(s[1], Math.max(250, 1000 - performance.now() + t) + s[0]); });
   }
+  /* 計算ボタンが画面に入ってから始める(スマホは下の入手の帯に隠れる分を除く) */
+  function wait() {
+    var bar = document.querySelector('.dl-bar'), y = ph.parentNode.getBoundingClientRect().top + ph.offsetTop + ph.offsetHeight * .78;
+    var end = innerHeight - (bar && getComputedStyle(bar).position === 'fixed' && bar.offsetHeight ? bar.offsetHeight + 12 : 0);
+    if (y > end) return;
+    removeEventListener('scroll', wait); removeEventListener('resize', wait);
+    play();
+  }
+  function ready() { addEventListener('scroll', wait, { passive: true }); addEventListener('resize', wait); wait(); }
   var im = ph.querySelector('img');
-  if (im.complete) play(); else { im.onload = im.onerror = play; }
+  addEventListener('DOMContentLoaded', function () { if (im.complete) ready(); else { im.onload = im.onerror = ready; } });
 })();
 </script>
 <div class="hero-spacer"></div>
