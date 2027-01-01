@@ -513,6 +513,18 @@
   @media (max-width: 600px) {
     .hero h1 { font-size: 28px; }
   }
+/* 一番上の端末: 打数が入り、ポイントが数え上がる(開いた時に1回だけ)。位置は絵(640×1337)に対する割合 */
+.ph-front { container-type: inline-size; }
+.hp { position: absolute; transform: translate(-50%, -50%); display: grid; place-items: center; background: #fff; color: #000; font-weight: 800; line-height: 1; white-space: nowrap; font-size: 7.2cqw; width: 10.5cqw; height: 8.4cqw; left: 64%; }
+.hp b { display: block; font-weight: inherit; }
+@supports not (width: 1cqw) { .hp { display: none; } }
+.hp-d { font-size: 4cqw; font-weight: 700; width: 9cqw; height: 6cqw; left: 88%; justify-items: end; }
+.hp-d.un { color: #ff3b30; }
+.hp-r { font-size: 4.1cqw; font-weight: 700; width: 20cqw; height: 6cqw; left: 82%; justify-items: end; }
+.hp1 { top: 30.45%; } .hp2 { top: 43%; } .hp3 { top: 51.35%; } .hp4 { top: 59.65%; } .hp-r { top: 88.35%; }
+.hp-tap { position: absolute; width: 11cqw; height: 11cqw; margin: -5.5cqw 0 0 -5.5cqw; border-radius: 50%; background: rgba(20,121,210,.45); opacity: 0; pointer-events: none; }
+.hp-btn { position: absolute; left: 8%; top: 72.3%; width: 84%; height: 5.5%; border-radius: 3cqw; background: #fff; opacity: 0; pointer-events: none; }
+.hp-bit { position: absolute; z-index: 5; left: 50%; top: 35%; width: 8px; height: 12px; border-radius: 2px; pointer-events: none; }
 /* 動き。端末で「視差効果を減らす」をオンにしている人には出さない */
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
@@ -670,13 +682,75 @@
     </div>
     <div class="phones">
       <div class="ph ph-back"><img src="assets/hero_stats.webp" alt="SQOREのメンバー成績画面。いつものメンツとのポイント合計を一覧表示" width="640" height="1353"></div>
-      <div class="ph ph-front"><img src="assets/hero_score.webp" alt="SQOREのスコア入力画面。打数をワンタップで入力しゲームのポイントを自動計算" width="640" height="1337" loading="eager" fetchpriority="high"></div>
+      <div class="ph ph-front"><img src="assets/hero_score.webp" alt="SQOREのスコア入力画面。打数をワンタップで入力しゲームのポイントを自動計算" width="640" height="1337" loading="eager" fetchpriority="high"><span class="hp hp1" aria-hidden="true"><b>3</b></span><span class="hp hp-d hp1 un" aria-hidden="true">−1</span><span class="hp hp2" aria-hidden="true"><b>6</b></span><span class="hp hp-d hp2" aria-hidden="true">+2</span><span class="hp hp3" aria-hidden="true"><b>5</b></span><span class="hp hp-d hp3" aria-hidden="true">+1</span><span class="hp hp-r" aria-hidden="true">+31pt</span></div>
       <div class="float-card float-games"><b>16種類</b>の定番ゲームに対応</div>
-      <div class="float-card float-auto"><b>+180pt</b>計算はぜんぶ自動</div>
+      <div class="float-card float-auto"><b>+31pt</b>計算はぜんぶ自動</div>
     </div>
   </div>
   <svg class="hero-wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C240,8 480,8 720,28 C960,48 1200,58 1440,24 L1440,64 L0,64 Z" fill="#f5f7fa"/></svg>
 </header>
+<script>
+/* 一番上の端末の動き。打数が入る → 計算を押す → +31pt まで数え上がる。1回だけ。動かせない時は最後の姿のまま */
+(function () {
+  var ph = document.querySelector('.ph-front'), card = document.querySelector('.float-auto');
+  if (!ph || !card || !ph.animate || !matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+  var q = function (c) { return ph.querySelector(c); }, pt = card.querySelector('b'), sum = q('.hp-r');
+  var D = { '-1': '−1', 0: '±0', 1: '+1', 2: '+2' };
+  function set(i, n) {
+    q('.hp' + i + ' b').textContent = n;
+    var d = q('.hp-d.hp' + i);
+    d.textContent = D[n - 4];
+    d.classList.toggle('un', n < 4);
+  }
+  function add(cls, box) { var e = document.createElement('i'); e.className = cls; box.appendChild(e); return e; }
+  function gone(e, a) { a.onfinish = function () { e.remove(); }; }
+  function tap(i, n) {
+    var e = add('hp-tap', ph);
+    e.style.left = n < 4 ? '54.6%' : '73.4%';
+    e.style.top = q('.hp' + i).offsetTop + 'px';
+    gone(e, e.animate([{ opacity: 1, transform: 'scale(.5)' }, { opacity: 0, transform: 'scale(1.5)' }], 380));
+    set(i, n);
+    q('.hp' + i + ' b').animate([{ scale: 1.45, color: '#1479d2' }, { scale: 1 }], { duration: 300, easing: 'ease-out' });
+  }
+  function press() {
+    var e = add('hp-btn', ph);
+    gone(e, e.animate([{ opacity: .6 }, { opacity: 0 }], 350));
+  }
+  function burst() {
+    var c = ['#ffd33d', '#1479d2', '#ff5a4f', '#34c759', '#fff'];
+    for (var i = 0; i < 26; i++) {
+      var e = add('hp-bit', card), a = Math.PI * 2 * i / 26, r = 60 + (i * 37) % 60;
+      e.style.background = c[i % 5];
+      var x = Math.cos(a) * r, y = Math.sin(a) * r * .8 - 30;
+      gone(e, e.animate([
+        { transform: 'translate(-50%,-50%) scale(.3)', opacity: 1 },
+        { transform: 'translate(' + x + 'px,' + y + 'px) rotate(' + i * 50 + 'deg)', opacity: 1, offset: .45 },
+        { transform: 'translate(' + x * 1.15 + 'px,' + (y + 70) + 'px) rotate(' + i * 110 + 'deg)', opacity: 0 }
+      ], { duration: 1100, easing: 'cubic-bezier(.15,.7,.4,1)', fill: 'forwards' }));
+    }
+    card.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.28)', offset: .3 }, { transform: 'scale(1)' }], { duration: 480, easing: 'ease-out' });
+  }
+  function show(n) { pt.textContent = (n ? '+' : '') + n + 'pt'; sum.textContent = pt.textContent; }
+  function count() {
+    var t0 = performance.now();
+    (function step(now) {
+      var k = Math.min(1, Math.max(0, (now - t0) / 650));
+      show(Math.round(31 * (1 - Math.pow(1 - k, 2))));
+      if (k < 1) requestAnimationFrame(step); else burst();
+    })(t0);
+  }
+  pt.style.display = 'inline-block'; pt.style.minWidth = '3.4em';
+  card.style.display = 'grid';
+  [1, 2, 3].forEach(function (i) { set(i, 4); });
+  show(0);
+  function play() {
+    [[0, function () { tap(1, 3); }], [220, function () { tap(2, 5); }], [380, function () { tap(2, 6); }], [580, function () { tap(3, 5); }], [850, press], [980, count]]
+      .forEach(function (s) { setTimeout(s[1], 1000 + s[0]); });
+  }
+  var im = ph.querySelector('img');
+  if (im.complete) play(); else { im.onload = im.onerror = play; }
+})();
+</script>
 <div class="hero-spacer"></div>
 <!--TOPNEWS--><a class="top-news" href="news/#2026-12-28-peria"><span class="top-news-label">随時アップデート中</span><time datetime="2026-12-28">12/28</time><span class="top-news-title">ペリアの方式を3つから選べます</span><span class="top-news-arrow" aria-hidden="true">›</span></a><!--/TOPNEWS-->
 <main>
